@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 
+import 'layout_checks.dart';
+
 const _channel = MethodChannel('dev.bynolo/feasibility');
 
 Future<void> main() async {
@@ -15,17 +17,19 @@ Future<void> main() async {
     MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark(),
-      home: ComparisonPage(
-        autorun: config?['autorun'] == true,
-        memoryProbe: config?['memoryProbe'] as String?,
-        hcpp: config?['hcpp'] == true,
-        flutterFirst: config?['flutterFirst'] == true,
-        overlay: config?['overlay'] == true,
-        viewportWidth: (config?['viewportWidth'] as int?) ?? 960,
-        viewportHeight: (config?['viewportHeight'] as int?) ?? 640,
-        texture: config?['texture'] == true,
-        textureChecks: config?['textureChecks'] == true,
-      ),
+      home: config?['layoutChecks'] == true
+          ? const LayoutChecksPage()
+          : ComparisonPage(
+              autorun: config?['autorun'] == true,
+              memoryProbe: config?['memoryProbe'] as String?,
+              hcpp: config?['hcpp'] == true,
+              flutterFirst: config?['flutterFirst'] == true,
+              overlay: config?['overlay'] == true,
+              viewportWidth: (config?['viewportWidth'] as int?) ?? 960,
+              viewportHeight: (config?['viewportHeight'] as int?) ?? 640,
+              texture: config?['texture'] == true,
+              textureChecks: config?['textureChecks'] == true,
+            ),
     ),
   );
 }

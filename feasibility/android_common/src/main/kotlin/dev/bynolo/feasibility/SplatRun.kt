@@ -19,6 +19,9 @@ import java.io.File
 import java.security.MessageDigest
 import java.util.UUID
 import kotlin.math.PI
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.sin
 
 /** The same experiment is compiled unchanged into both hosts. */
 class SplatRun(
@@ -29,13 +32,50 @@ class SplatRun(
     viewportWidthPx: Int = 960,
     viewportHeightPx: Int = 640,
     outputFactory: (() -> SplatOutput)? = null,
+    private val inspectionPose: DoubleArray? = null,
+    benchmarkCase: String = "apartment",
+    private val layoutChecks: Boolean = false,
     private val notify: (Map<String, Any?>) -> Unit,
 ) {
-    val case = JSONObject(context.assets.open("case.json").bufferedReader().use { it.readText() }).apply {
+    val case = JSONObject(context.assets.open(when (benchmarkCase) {
+        "apartment" -> "case.json"
+        "residence" -> "residence-route.json"
+        else -> error("Unknown benchmark case: $benchmarkCase")
+    }).bufferedReader().use { it.readText() }).apply {
         require(viewportWidthPx in 160..960 && viewportHeightPx in 160..1280)
         put("viewport_width_px", viewportWidthPx)
         put("viewport_height_px", viewportHeightPx)
+        if (layoutChecks) {
+            require(benchmarkCase == "residence" && inspectionPose != null)
+            put("functional_only", true)
+        }
+        if (inspectionPose != null) {
+            require(inspectionPose.size == 5 && inspectionPose.all { it.isFinite() })
+            require(inspectionPose[4] in -PI / 2..PI / 2)
+            put("id", "${getString("id")}-inspection")
+            put("inspection_only", true)
+            put("position", JSONArray(inspectionPose.take(3)))
+            put("initial_yaw_radians", inspectionPose[3])
+            put("pitch_radians", inspectionPose[4])
+        }
     }
+    private val routeSettings = case.optJSONObject("route")
+    private val waypoints = routeSettings?.getJSONArray("waypoints")?.let { points ->
+        List(points.length()) { index ->
+            val point = points.getJSONObject(index)
+            val p = point.getJSONArray("position")
+            require(p.length() == 3)
+            doubleArrayOf(point.getDouble("seconds"), p.getDouble(0), p.getDouble(1), p.getDouble(2),
+                point.getDouble("yaw_radians"), point.getDouble("pitch_radians"))
+        }.also { frames ->
+            require(frames.size >= 2 && frames.all { it.all(Double::isFinite) })
+            require(frames.first()[0] == 0.0 && frames.last()[0] == routeSettings.getDouble("period_seconds"))
+            require(frames.zipWithNext().all { (a, b) -> b[0] > a[0] })
+            require((1..5).all { frames.first()[it] == frames.last()[it] })
+        }
+    }
+    private var requestedPose: CameraPose? = null
+    private var sceneLoadRequests = 0
     private val beforeRendererPssKb = Debug.getPss()
     private val output = outputFactory?.invoke() ?: SurfaceViewOutput(context)
     val view: SplatSurfaceView get() = checkNotNull(output.view)
@@ -63,6 +103,11 @@ class SplatRun(
                 if (phase != "loading") return
                 firstGpuFrameMs = SystemClock.elapsedRealtime() - loadStarted
                 setPose(0.0)
+                if (layoutChecks) {
+                    phase = "interactive"
+                    publish()
+                    return
+                }
                 phase = "warmup"
                 publish()
                 handler.postDelayed({
@@ -107,6 +152,7 @@ class SplatRun(
                     sample()
                     handler.postDelayed(sampler, 1000L)
                     publish()
+                    sceneLoadRequests++
                     output.loadWorld(file)
                     handler.postDelayed({
                         if (phase == "loading") finish("failed", "No completed scene frame within 60 seconds")
@@ -119,21 +165,78 @@ class SplatRun(
     }
 
     private fun setPose(seconds: Double) {
+        if (inspectionPose == null && waypoints != null) {
+            val t = seconds % routeSettings!!.getDouble("period_seconds")
+            val index = waypoints.indexOfLast { it[0] <= t }.coerceAtMost(waypoints.lastIndex - 1)
+            val a = waypoints[index]
+            val b = waypoints[index + 1]
+            val u = (t - a[0]) / (b[0] - a[0])
+            // Stop at each anchor; interpolate within each straight segment, never round a doorway corner.
+            val blend = u * u * (3.0 - 2.0 * u)
+            fun lerp(i: Int) = (a[i] + (b[i] - a[i]) * blend).toFloat()
+            val yawDelta = atan2(sin(b[4] - a[4]), cos(b[4] - a[4]))
+            requestedPose = CameraPose(lerp(1), lerp(2), lerp(3),
+                (a[4] + yawDelta * blend + manualYawOffset).toFloat(), lerp(5))
+            output.setPose(requestedPose!!)
+            return
+        }
         val position = case.getJSONArray("position")
         val yaw = case.getDouble("initial_yaw_radians") +
-            2.0 * PI * (seconds % case.getDouble("turn_period_seconds")) / case.getDouble("turn_period_seconds") + manualYawOffset
-        output.setPose(CameraPose(
+            (if (inspectionPose != null) 0.0 else
+                2.0 * PI * (seconds % case.getDouble("turn_period_seconds")) / case.getDouble("turn_period_seconds")) + manualYawOffset
+        requestedPose = CameraPose(
             position.getDouble(0).toFloat(), position.getDouble(1).toFloat(), position.getDouble(2).toFloat(),
             yaw.toFloat(), case.getDouble("pitch_radians").toFloat(),
-        ))
+        )
+        output.setPose(requestedPose!!)
     }
 
     // Functional overlay checks use a separate run; timed comparisons leave this at zero.
     fun lookFromOverlay(deltaYaw: Double) {
         if (released) return
+        if (layoutChecks) { lookForLayoutCheck(deltaYaw, 0.0); return }
         manualYawOffset += deltaYaw
         manualLookEvents++
         setPose(if (routeStarted == 0L) 0.0 else (SystemClock.elapsedRealtime() - routeStarted) / 1000.0)
+    }
+
+    // Harness-only free look; the timed benchmark route remains unchanged.
+    fun lookForLayoutCheck(yawDelta: Double, pitchDelta: Double) {
+        check(layoutChecks)
+        require(yawDelta.isFinite() && pitchDelta.isFinite())
+        if (released || phase != "interactive") return
+        val pose = requestedPose ?: return
+        manualLookEvents++
+        requestedPose = pose.copy(yaw = pose.yaw + yawDelta.toFloat(),
+            pitch = (pose.pitch + pitchDelta.toFloat()).coerceIn(-1.4f, 1.4f))
+        output.setPose(requestedPose!!)
+    }
+
+    fun layoutSnapshot(): JSONObject {
+        check(layoutChecks && !released)
+        val stats = output.readStats()
+        return JSONObject().apply {
+            put("case_id", case.getString("id"))
+            put("scene_sha256", actualSha256 ?: JSONObject.NULL)
+            put("phase", phase)
+            put("scene_load_requests", sceneLoadRequests)
+            put("loaded_splats", stats.loadedSplatCount)
+            put("manual_look_events", manualLookEvents)
+            put("width_px", output.width); put("height_px", output.height)
+            requestedPose?.let { p ->
+                put("position", JSONArray(listOf(p.x, p.y, p.z)))
+                put("yaw", p.yaw); put("pitch", p.pitch)
+            }
+            put("output", output.diagnostics())
+        }
+    }
+
+    fun moveForLayoutCheck() {
+        check(layoutChecks)
+        if (released || phase != "interactive") return
+        val p = requestedPose ?: return
+        requestedPose = p.copy(x = p.x - sin(p.yaw) * 0.25f, z = p.z - cos(p.yaw) * 0.25f)
+        output.setPose(requestedPose!!)
     }
 
     private val route = object : Choreographer.FrameCallback {
@@ -152,7 +255,7 @@ class SplatRun(
 
     private val sampler = object : Runnable {
         override fun run() {
-            if (phase !in listOf("loading", "warmup", "running")) return
+            if (phase !in listOf("loading", "warmup", "running", "interactive")) return
             sample()
             publish()
             handler.postDelayed(this, 1000L)
@@ -166,6 +269,11 @@ class SplatRun(
             put("phase", phase)
             put("since_load_ms", SystemClock.elapsedRealtime() - loadStarted)
             put("route_ms", if (routeStarted == 0L) JSONObject.NULL else SystemClock.elapsedRealtime() - routeStarted)
+            if (waypoints != null) requestedPose?.let { pose ->
+                put("requested_camera_position", JSONArray(listOf(pose.x, pose.y, pose.z)))
+                put("requested_camera_yaw_radians", pose.yaw)
+                put("requested_camera_pitch_radians", pose.pitch)
+            }
             // A zero during a running route is meaningful; do not discard stalls.
             put("sdk_fps", if (stats.fps.isFinite() && stats.fps >= 0) stats.fps else JSONObject.NULL)
             put("sdk_frame_ms_derived_from_fps", if (stats.fps > 0) stats.frameMillis else JSONObject.NULL)
@@ -216,6 +324,7 @@ class SplatRun(
             put("scene_sha256_actual", actualSha256 ?: JSONObject.NULL)
             put("duration_seconds_requested", durationSeconds)
             put("manual_look_events", manualLookEvents)
+            put("scene_load_requests", sceneLoadRequests)
             put("manual_yaw_offset_radians", manualYawOffset)
             put("viewport_width_px_actual", output.width)
             put("viewport_height_px_actual", output.height)
@@ -242,8 +351,22 @@ class SplatRun(
         publish(error)
     }
 
-    fun resume() { if (!released) output.resume() }
+    fun resume() {
+        if (released) return
+        output.resume()
+        if (layoutChecks && phase in listOf("loading", "interactive")) {
+            output.keepAwake(true)
+            handler.removeCallbacks(sampler)
+            handler.postDelayed(sampler, 1000L)
+        }
+    }
     fun pause() {
+        if (layoutChecks) {
+            handler.removeCallbacks(sampler)
+            output.keepAwake(false)
+            if (!released) output.pause()
+            return
+        }
         if (phase in listOf("verifying", "loading", "warmup", "running")) finish("interrupted", "Activity paused")
         if (!released) output.pause()
     }

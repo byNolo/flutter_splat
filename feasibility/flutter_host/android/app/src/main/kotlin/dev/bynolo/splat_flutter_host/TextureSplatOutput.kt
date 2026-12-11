@@ -128,5 +128,7 @@ class TextureSplatOutput(
         put("producer_class", producer.javaClass.name)
         put("crop_rotation_handled", producer.handlesCropAndRotation())
         put("sdk_internal_bridge", true)
+        put("attached", attached)
+        put("resumed", resumed)
     }
 }

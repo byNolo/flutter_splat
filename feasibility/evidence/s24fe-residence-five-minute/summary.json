@@ -1,0 +1,138 @@
+{
+  "case": "residence-room-route-v1",
+  "run_ids": [
+    "3b2f15b01ab54a8cbca21800d369f149",
+    "f082adc52766414a8a6dd820c25ecd6f"
+  ],
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "screen_recording": false,
+  "native": {
+    "samples": 293,
+    "sdk_fps_snapshot_mean": 49.424622334470996,
+    "sdk_fps_snapshot_min": 37.984814,
+    "sdk_fps_snapshots_below_30": 0,
+    "gpu_ms_latest_sample_mean": 10.991210522866897,
+    "pss_mib_mean": 457.05820045861776,
+    "scene_load_requests": 1,
+    "load_to_upload_ms": 448,
+    "load_to_first_gpu_frame_ms": 468,
+    "observed_all_phase_peak_pss_mib": 460.6025390625,
+    "first_60_seconds": {
+      "samples": 58,
+      "sdk_fps_snapshot_mean": 50.656234620689645,
+      "sdk_fps_snapshot_min": 39.988544,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 10.78726088103448,
+      "pss_mib_mean": 457.71383351293105
+    },
+    "last_60_seconds": {
+      "samples": 59,
+      "sdk_fps_snapshot_mean": 49.514402576271195,
+      "sdk_fps_snapshot_min": 41.984924,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 11.065487222033896,
+      "pss_mib_mean": 457.56423795021186
+    },
+    "cycle_1": {
+      "samples": 113,
+      "sdk_fps_snapshot_mean": 50.103157185840686,
+      "sdk_fps_snapshot_min": 39.988544,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 10.888865093805315,
+      "pss_mib_mean": 457.511701465708
+    },
+    "cycle_2": {
+      "samples": 113,
+      "sdk_fps_snapshot_mean": 48.74118579646018,
+      "sdk_fps_snapshot_min": 37.984814,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 11.092928672566375,
+      "pss_mib_mean": 456.31903346238937
+    },
+    "final_partial_cycle": {
+      "samples": 67,
+      "sdk_fps_snapshot_mean": 49.43288935820897,
+      "sdk_fps_snapshot_min": 41.984924,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 10.992268471641788,
+      "pss_mib_mean": 457.5399953358209
+    },
+    "battery_temperature_start_c": 30.9,
+    "battery_temperature_end_c": 30.9,
+    "battery_temperature_max_c": 30.9,
+    "max_thermal_status": 0,
+    "output_diagnostics": {}
+  },
+  "flutter": {
+    "samples": 292,
+    "sdk_fps_snapshot_mean": 59.80367503767123,
+    "sdk_fps_snapshot_min": 56.13438,
+    "sdk_fps_snapshots_below_30": 0,
+    "gpu_ms_latest_sample_mean": 9.799212455136987,
+    "pss_mib_mean": 660.8290146083048,
+    "scene_load_requests": 1,
+    "load_to_upload_ms": 442,
+    "load_to_first_gpu_frame_ms": 460,
+    "observed_all_phase_peak_pss_mib": 671.6923828125,
+    "first_60_seconds": {
+      "samples": 58,
+      "sdk_fps_snapshot_mean": 59.8404654137931,
+      "sdk_fps_snapshot_min": 57.986702,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 9.945428325862073,
+      "pss_mib_mean": 667.3683661099138
+    },
+    "last_60_seconds": {
+      "samples": 59,
+      "sdk_fps_snapshot_mean": 59.91390969491524,
+      "sdk_fps_snapshot_min": 58.066612,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 9.627089444067796,
+      "pss_mib_mean": 662.2595670021186
+    },
+    "cycle_1": {
+      "samples": 113,
+      "sdk_fps_snapshot_mean": 59.796313743362816,
+      "sdk_fps_snapshot_min": 57.986702,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 9.836570453982299,
+      "pss_mib_mean": 661.1980088495575
+    },
+    "cycle_2": {
+      "samples": 112,
+      "sdk_fps_snapshot_mean": 59.73885129464288,
+      "sdk_fps_snapshot_min": 56.13438,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 9.852102061607143,
+      "pss_mib_mean": 659.6110578264509
+    },
+    "final_partial_cycle": {
+      "samples": 67,
+      "sdk_fps_snapshot_mean": 59.9244524328358,
+      "sdk_fps_snapshot_min": 58.066612,
+      "sdk_fps_snapshots_below_30": 0,
+      "gpu_ms_latest_sample_mean": 9.647793204477608,
+      "pss_mib_mean": 662.2426684934702
+    },
+    "battery_temperature_start_c": 30.9,
+    "battery_temperature_end_c": 32.4,
+    "battery_temperature_max_c": 32.4,
+    "max_thermal_status": 0,
+    "output_diagnostics": {
+      "kind": "flutter-surface-producer",
+      "texture_id": 0,
+      "surface_attachments": 1,
+      "surface_cleanups": 0,
+      "scene_load_requests": 1,
+      "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+      "crop_rotation_handled": false,
+      "sdk_internal_bridge": true
+    }
+  },
+  "flutter_minus_native": {
+    "pss_mib_mean": 203.770814149687,
+    "gpu_ms_latest_sample_mean": -1.1919980677299105,
+    "sdk_fps_snapshot_mean": 10.379052703200237
+  },
+  "limitations": "One native-then-Flutter pair. SDK FPS is not presented FPS; GPU samples exclude full Flutter composition and may repeat. PSS peaks are sampled, not exact loading high-water. Different partial-route phases confound first/last-minute comparison; use the two full cycles as well. Not a leak proof or a universal pass/fail threshold."
+}

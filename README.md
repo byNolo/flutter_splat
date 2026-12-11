@@ -31,6 +31,11 @@ evidence, not sustained performance qualification or an architecture commitment.
 - [Memory investigation](feasibility/evidence/s24fe-memory/README.md)
 - [Overlays and viewport resolution](feasibility/evidence/s24fe-overlays/README.md)
 - [Android texture spike](feasibility/evidence/s24fe-texture/README.md)
+- [Apartment scene qualification](feasibility/evidence/s24fe-apartment-inspection/README.md)
+- [Licensed Residence replacement and preparation](feasibility/evidence/residence-preparation/README.md)
+- [Deterministic Residence route and native doorway validation](feasibility/evidence/s24fe-residence-route/README.md)
+- [Five-minute Residence native / Flutter texture baseline](feasibility/evidence/s24fe-residence-five-minute/README.md)
+- [Residence Flutter layouts, gestures and lifecycle](feasibility/evidence/s24fe-residence-layout/README.md)
 - [Texture API and maintenance assessment](feasibility/native-texture-assessment.md)
 
 The texture adapter accesses SDK-internal APIs for the experiment. A supported
@@ -45,7 +50,8 @@ scene files and own downloading, caching, and application UI. Capture, training,
 editing, collision-aware movement, and large-scale streaming are outside the
 initial scope.
 
-The current benchmark fixture is provisional and has conflicting source license
+Residence is the selected traversal fixture, with retained CC BY 4.0 provenance.
+The original Apartment case remains a legacy comparison with unresolved license
 labels. Scene binaries, scene screenshots, APKs, caches, signing material, and
 machine-specific configuration are excluded from version control. See
 [scene provenance and preparation](feasibility/scenes/README.md).

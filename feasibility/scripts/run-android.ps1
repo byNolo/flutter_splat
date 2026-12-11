@@ -7,12 +7,24 @@ param(
     [switch]$FlutterUiFirst,
     [switch]$Overlay,
     [switch]$Texture,
+    [double[]]$InspectionPose,
+    [ValidateSet('Apartment', 'Residence')][string]$Case = 'Apartment',
+    [switch]$LayoutChecks,
     [ValidateRange(160, 960)][int]$ViewportWidth = 960,
     [ValidateRange(160, 1280)][int]$ViewportHeight = 640
 )
 $ErrorActionPreference = 'Stop'
 if (($Hcpp -or $FlutterUiFirst -or $Overlay -or $Texture) -and $Mode -ne 'Flutter') { throw 'Flutter composition options apply only to the Flutter host.' }
 if ($Texture -and $Hcpp) { throw 'Texture and HCPP are separate comparison paths.' }
+if ($LayoutChecks -and ($Mode -ne 'Flutter' -or $Case -ne 'Residence' -or -not $Texture -or -not $Overlay -or $null -ne $InspectionPose)) {
+    throw 'LayoutChecks requires Flutter, Case Residence, Texture and Overlay, without InspectionPose.'
+}
+if ($null -ne $InspectionPose) {
+    if ($Mode -ne 'Native') { throw 'Static scene inspection currently uses the native host.' }
+    if ($InspectionPose.Count -ne 5 -or @($InspectionPose | Where-Object { -not [double]::IsFinite($_) }).Count -gt 0 -or [Math]::Abs($InspectionPose[4]) -gt [Math]::PI / 2) {
+        throw 'InspectionPose requires five finite values: x,y,z,yaw,pitch (radians; pitch within +/- pi/2).'
+    }
+}
 $root = Split-Path -Parent $PSScriptRoot
 if (-not $Serial) {
     $devices = @(& adb devices | Select-String '^\S+\s+device$' | ForEach-Object { ($_.Line -split '\s+')[0] })
@@ -23,7 +35,12 @@ function Invoke-Adb {
     & adb -s $Serial @args
     if ($LASTEXITCODE -ne 0) { throw "adb failed: $args" }
 }
-& (Join-Path $PSScriptRoot 'prepare-scene.ps1')
+$caseFile = if ($Case -eq 'Residence') { 'residence-route.json' } else { 'case.json' }
+$settings = Get-Content -Raw -LiteralPath (Join-Path $root "android_common/src/main/assets/$caseFile") | ConvertFrom-Json
+if ($Case -eq 'Apartment') { & (Join-Path $PSScriptRoot 'prepare-scene.ps1') }
+$localScene = Join-Path $root "scenes/$($settings.scene_file)"
+if (-not (Test-Path -LiteralPath $localScene)) { throw 'Prepared scene missing; see feasibility/evidence/residence-preparation/README.md.' }
+if ((Get-FileHash -LiteralPath $localScene).Hash.ToLowerInvariant() -ne $settings.scene_sha256) { throw 'Prepared scene differs from the selected case.' }
 if ($Mode -eq 'Native') {
     $project = Join-Path $root 'android_native'
     $package = 'dev.bynolo.splat_native'
@@ -57,17 +74,24 @@ $activity = "$package/.MainActivity"
 Invoke-Adb shell am start -S -n $activity
 Start-Sleep -Seconds 3
 Invoke-Adb shell am force-stop $package
-$scenePath = "/sdcard/Android/data/$package/files/scenes/benchmark.spz"
+$scenePath = "/sdcard/Android/data/$package/files/scenes/$($settings.scene_file)"
 Invoke-Adb shell mkdir -p "/sdcard/Android/data/$package/files/scenes"
-Invoke-Adb push (Join-Path $root 'scenes/benchmark.spz') $scenePath
+Invoke-Adb push $localScene $scenePath
 $runId = [Guid]::NewGuid().ToString('N')
 $launchArgs = @('shell', 'am', 'start', '-S', '-n', $activity, '--ez', 'autorun', 'true', '--ei', 'duration_seconds', $DurationSeconds, '--es', 'run_id', $runId)
+$launchArgs += @('--es', 'benchmark_case', $Case.ToLowerInvariant())
 if ($Hcpp) { $launchArgs += @('--ez', 'enable-hcpp-and-surface-control', 'true') }
 if ($FlutterUiFirst) { $launchArgs += @('--ez', 'flutter_first', 'true') }
 if ($Overlay) { $launchArgs += @('--ez', 'overlay', 'true') }
 if ($Texture) { $launchArgs += @('--ez', 'texture', 'true') }
+if ($LayoutChecks) { $launchArgs += @('--ez', 'layout_checks', 'true') }
+if ($null -ne $InspectionPose) { $launchArgs += @('--es', 'inspection_pose', (($InspectionPose | ForEach-Object { $_.ToString('R', [Globalization.CultureInfo]::InvariantCulture) }) -join ',')) }
 $launchArgs += @('--ei', 'viewport_width', $ViewportWidth, '--ei', 'viewport_height', $ViewportHeight)
 Invoke-Adb @launchArgs
+if ($LayoutChecks) {
+    Write-Output 'Residence functional layout screen launched. Use Snapshot to retain events; this mode does not produce a timed benchmark report.'
+    return
+}
 Write-Output "$Mode run $runId started on $Serial for $DurationSeconds seconds. Leave the app foreground."
 $remoteReport = "/sdcard/Android/data/$package/files/results/result.json"
 $deadline = (Get-Date).AddSeconds($DurationSeconds + 120)
@@ -83,6 +107,9 @@ while ((Get-Date) -lt $deadline) {
     Invoke-Adb pull $remoteReport $destination
     Write-Output "Report: $destination"
     if ($report.status -ne 'complete') { throw "Run $($report.status): $($report.error)" }
+    $expectedId = $settings.id
+    if ($null -ne $InspectionPose) { $expectedId += '-inspection' }
+    if ($report.case.id -ne $expectedId -or $report.scene_sha256_actual -ne $settings.scene_sha256) { throw 'Report does not match the selected case; rebuild the APK.' }
     if ($Hcpp -and -not $report.host.StartsWith('flutter-release-hcpp')) {
         throw 'HCPP was requested but unavailable; the saved report identifies the actual fallback host.'
     }

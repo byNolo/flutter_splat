@@ -1,0 +1,54 @@
+{
+  "base_commit": "14ec9a649434a8725fb3c5906fc2e8a80ee7c329",
+  "source_state": "Uncommitted working tree; source hashes and APK hashes identify the measured implementation.",
+  "source_sha256": {
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatRun.kt": "e4a60381e2103f747cf881f7ff2f0057faf465b66e42189fcc84611f9d262f9c",
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatOutput.kt": "3078def55964299a58fde26181578cc608786e5d302a05b130b3f4bbff895c3f",
+    "feasibility/android_common/src/main/assets/case.json": "27802d416320d5eb3cf18795ad0fb080bf4bebb6c62726d27d9481b8bcc66cc8",
+    "feasibility/android_common/src/main/assets/residence-route.json": "6dea60dd64707fdfbb6cc09cb65650e21d7810e5d5237f8b4e67c7e9e93ac967",
+    "feasibility/android_native/app/src/main/kotlin/dev/bynolo/splat_native/MainActivity.kt": "c982c1a654d248c4b82e36740cdb30bcaa0518a324164e1db9a73fb7253a66bb",
+    "feasibility/android_native/app/build.gradle.kts": "732ef4386647ec3f474f57d9f45dc02a1ba18dcc5a2426183ec2849ae3dd4579",
+    "feasibility/android_native/build.gradle.kts": "050e6a75e2cd20fce61521ef6b97203a8bf14b0bce68e17fb6184d06f23aa3d2",
+    "feasibility/android_native/settings.gradle.kts": "f54175313c4402241e2ef7737f48d94a6db58d23f10a95ae7bd5f2579984e024",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/MainActivity.kt": "1e271c7598242c752a521e8a7a533c0cff20acebc2ad07630ac9217ac25dea66",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/TextureSplatOutput.kt": "3b1fa7fc215ec7cf8433285d1bc5ba94c1a93f1f35da651b79312b93ce948f3f",
+    "feasibility/flutter_host/android/app/build.gradle.kts": "b1cc99dd826e1acb0ce911b2bb8d9d377169cf991691bc0e74fb1560ed6e4198",
+    "feasibility/flutter_host/android/settings.gradle.kts": "092ba880c8d4a07591aafc082f45deedc9afcf60c113a4bb3d13cbe1a1fce9de",
+    "feasibility/flutter_host/lib/main.dart": "76dfee2351d492a50ca65b2d5c8eb9b6e4803d623ab32edaff327387d9c217c4",
+    "feasibility/flutter_host/pubspec.lock": "c4354fb4312abfcc5274701fc2025565e8abd17d58027768c131cb43156f6401",
+    "feasibility/scripts/run-android.ps1": "8896dc51c8ddf6f3ebbfca43a3b405a6a55fa1fea4b8b91999f030cdca1f4ebe",
+    "feasibility/scripts/compare.mjs": "aebd91693fc7c9033677844fc3dd53d6b7114b4e2cddd32e60914da2fca5c0c7"
+  },
+  "apks": {
+    "native": {
+      "sha256": "4118a0ae85fb02cb7285a89ee9a7e0c4fcd99bb8c3e22ce36e03a81a737047a1",
+      "splatkit_native_library_sha256": "e30d211af0f0748781fb9645a120064584f402beb5c52217c7375541352d283b"
+    },
+    "flutter": {
+      "sha256": "9ea1848e25facc63a41be89b3d4e710fc347df67bf9742da921723c62dea414e",
+      "splatkit_native_library_sha256": "e30d211af0f0748781fb9645a120064584f402beb5c52217c7375541352d283b"
+    }
+  },
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "flutter_version": {
+    "frameworkVersion": "3.47.7",
+    "channel": "stable",
+    "repositoryUrl": "https://github.com/flutter/flutter.git",
+    "frameworkRevision": "abaf9c523780a608bd46686fd5e53740a07077f8",
+    "frameworkCommitDate": "2026-10-08 09:51:21 -0700",
+    "engineRevision": "deb287481e3ce9468f3434937ced4240a70539ca",
+    "engineContentHash": "d8a2d6c768c334d53e16277f837970ffa1e2de81",
+    "dartSdkVersion": "3.13.5",
+    "devToolsVersion": "2.60.0",
+    "flutterVersion": "3.47.7"
+  },
+  "run_order": [
+    "native",
+    "flutter-texture-overlay"
+  ],
+  "screen_recording": false,
+  "screenshots_during_timed_runs": false,
+  "preflight": "Separate 10-second Flutter texture/overlay visual smoke, before cooldown and timed Flutter measurement.",
+  "power": "USB connected, battery 100%; stay-awake-on-USB enabled only after native measurement, restored after batch; both foreground runs already keep their view awake.",
+  "controls": "No timed-run input. Same scene, route, viewport, render scale, SH, no LOD and fps cap. Clocks, brightness, background services and ambient temperature not locked."
+}

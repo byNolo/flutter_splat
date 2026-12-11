@@ -1,0 +1,267 @@
+{
+  "id": "residence-room-route-v1",
+  "scene_file": "residence-1m.spz",
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "viewport_width_px": 960,
+  "viewport_height_px": 640,
+  "render_scale": 1.0,
+  "sh_degree": 0,
+  "splat_budget": 0,
+  "fps_cap": 60,
+  "vertical_fov_degrees": 65,
+  "position": [
+    5.0,
+    1.5,
+    -3.0
+  ],
+  "initial_yaw_radians": 1.57,
+  "pitch_radians": 0.0,
+  "warmup_seconds": 2,
+  "duration_seconds": 600,
+  "route": {
+    "period_seconds": 116,
+    "interpolation": "smoothstep position and pitch, shortest-arc yaw",
+    "waypoints": [
+      {
+        "seconds": 0,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 2,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 5,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": -1.055,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 15,
+        "position": [
+          8,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": -1.055,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 18,
+        "position": [
+          8,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 30,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 33,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": -2.498,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 39,
+        "position": [
+          13.4,
+          1.5,
+          -3.5
+        ],
+        "yaw_radians": -2.498,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 42,
+        "position": [
+          13.4,
+          1.5,
+          -3.5
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 44,
+        "position": [
+          13.4,
+          1.5,
+          -3.5
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 48,
+        "position": [
+          13.4,
+          1.5,
+          -3.5
+        ],
+        "yaw_radians": 0.644,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 54,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": 0.644,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 58,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": -0.273,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 66,
+        "position": [
+          13.2,
+          1.5,
+          -7.2
+        ],
+        "yaw_radians": -0.273,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 69,
+        "position": [
+          13.2,
+          1.5,
+          -7.2
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 71,
+        "position": [
+          13.2,
+          1.5,
+          -7.2
+        ],
+        "yaw_radians": -1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 75,
+        "position": [
+          13.2,
+          1.5,
+          -7.2
+        ],
+        "yaw_radians": 2.869,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 83,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": 2.869,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 86,
+        "position": [
+          12.5,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 98,
+        "position": [
+          8,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 101,
+        "position": [
+          8,
+          1.5,
+          -4.7
+        ],
+        "yaw_radians": 2.086,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 111,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": 2.086,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 114,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      },
+      {
+        "seconds": 116,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw_radians": 1.57,
+        "pitch_radians": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+12-11 12:30:34.219 32341 32341 I SPLAT_LAYOUT: activity-resumed creates=0 disposals=0
+12-11 12:30:34.309 32341 32341 I SPLAT_TEXTURE: attached generation=1 size=960x640 loads=0
+12-11 12:30:34.309 32341 32341 I SPLAT_TEXTURE: created id=0 size=960x640 crop_rotation=false
+12-11 12:30:34.320 32341 32341 I SPLAT_LAYOUT: created creates=1 disposals=0
+12-11 12:30:34.340 32341 32341 I SPLAT_TEXTURE: detached cleanups=1 loads=0
+12-11 12:30:34.374 32341 32341 I SPLAT_TEXTURE: attached generation=2 size=760x1280 loads=0
+12-11 12:30:34.384 32341 32341 I SPLAT_LAYOUT: viewer-created creates=1 disposals=0
+12-11 12:30:34.399 32341 32341 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 12:30:42.458 32341 32341 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 12:30:44.814 32341 32341 I SPLAT_TEXTURE: detached cleanups=2 loads=1
+12-11 12:30:44.845 32341 32341 I SPLAT_TEXTURE: attached generation=3 size=960x232 loads=1
+12-11 12:30:44.860 32341 32341 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 12:30:50.290 32341 32341 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 12:30:54.545 32341 32341 I SPLAT_LAYOUT: overlay-look creates=1 disposals=0
+12-11 12:30:57.807 32341 32341 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 12:30:58.792 32341 32341 I SPLAT_TEXTURE: detached cleanups=3 loads=1
+12-11 12:30:58.849 32341 32341 I SPLAT_TEXTURE: attached generation=4 size=760x1280 loads=1
+12-11 12:30:58.863 32341 32341 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 12:31:04.197 32341 32341 I SPLAT_LAYOUT: snapshot creates=1 disposals=0

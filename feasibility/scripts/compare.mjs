@@ -8,6 +8,7 @@ if (!native.host.startsWith('native-') || !flutter.host.startsWith('flutter-')) 
   throw new Error('Pass the native report first and the Flutter report second');
 }
 for (const run of [native, flutter]) {
+  if (run.case.inspection_only) throw new Error('Static scene inspections are not benchmark comparisons');
   if (run.status !== 'complete') throw new Error(`Incomplete run: ${run.run_id}`);
   if (run.viewport_width_px_actual !== run.case.viewport_width_px || run.viewport_height_px_actual !== run.case.viewport_height_px) {
     throw new Error(`Viewport does not match case in ${run.host}`);

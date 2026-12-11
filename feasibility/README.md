@@ -75,6 +75,27 @@ still the default. Its SDK-internal bridge is experimental, not a package API.
 
 ## Matched case
 
+For focused Flutter layout and lifecycle checks with Residence, run:
+
+```powershell
+./feasibility/scripts/run-android.ps1 -Mode Flutter -Case Residence -Texture -Overlay -LayoutChecks
+```
+
+This opt-in functional screen tests dedicated/embedded layouts, scroll-first
+activation, overlapping camera controls, resize, rotation and removal/recreation.
+It holds a static camera instead of running a timed route. Snapshot writes
+`files/results/layout-checks.json` in the app's external storage; the launcher
+returns immediately. See the [S24 FE results and limits](evidence/s24fe-residence-layout/README.md).
+
+For the prepared Residence scene, `-Case Residence` selects the shared
+[116-second room-to-room route](evidence/s24fe-residence-route/README.md).
+Use `-DurationSeconds 120` to check one loop and its boundary. Native doorway
+validation passed; sustained and physical Flutter route comparisons remain
+pending at that functional stage. The subsequent
+[five-minute matched native / Flutter texture pair](evidence/s24fe-residence-five-minute/README.md)
+retains sustained route data with overlays and recording off. Omitting `-Case`
+preserves the original Apartment turn below.
+
 `android_common/src/main/assets/case.json` is compiled into both apps:
 
 - 960 × 640 **physical** pixels, render scale 1, 65° vertical field of view.
@@ -108,4 +129,8 @@ GPU timings and process memory as well, with their stated limitations.
 See [scene provenance](scenes/README.md). The first furnished apartment asset is
 provisional because of conflicting source license labels. Scene binaries stay out
 of Git and APKs. A clearly licensed multi-room scene can replace it without changing
-the host architecture.
+the host architecture. The [apartment qualification](evidence/s24fe-apartment-inspection/README.md)
+found substantial rear corridor/room distortion and left licensing unresolved;
+it is not selected as the representative traversal fixture. The existing native
+launcher supports `-InspectionPose x,y,z,yaw,pitch` for static scene checks,
+recorded separately from benchmark comparisons.

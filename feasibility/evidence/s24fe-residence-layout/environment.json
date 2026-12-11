@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "device": "Samsung SM-S721W / S24 FE",
+  "android_api": 37,
+  "flutter": "3.47.7 release",
+  "splatkit": "0.1.0-beta.4",
+  "source_state": "Uncommitted working tree based on 14ec9a6",
+  "gesture_disposal_apk_sha256": "7aa07c6be4ef6a7c0aeb161ef7b64a074b05817074439ce08938a593cc6c6bb7",
+  "failed_gesture_pilot_apk_sha256": "45440f5b703000254c741ac42dcb64098458ecac35c31dc3a6c1d0aa4c668ee3",
+  "rotation_and_smoke_apk_sha256": "c44981e6c015ddca3197b05c5c47cfef1f0230735cd8bea396f52b7daa597694",
+  "source_sha256": {
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatRun.kt": "3a498e1dd8abb7dce4d410bf88a363796c3d4774ec76a7097389cf9b340085a5",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/MainActivity.kt": "8c4544c1c003a79f305847ec0547ddd21dc1f51b6ebbc3c270e08029c186ad52",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/TextureSplatOutput.kt": "58939f1abc1c87cca2e4457f9b21a8e5672776914af28f1640e0d5af7b256516",
+    "feasibility/flutter_host/lib/main.dart": "221abb7bdbd36fa351108ebb17f8d98805fdeb65b0ee7ec8632ac823e5cb6ab4",
+    "feasibility/flutter_host/lib/layout_checks.dart": "e255bf79e2fd9de94062e7f637c2f93bad4e2544eb47738ba9fdd55b3a1dfe1c",
+    "feasibility/scripts/run-android.ps1": "f659fd04bb27f1a979e703ddf8558c60d5aede9bcdd21a94c302db2db2744d31",
+    "feasibility/android_common/src/main/assets/residence-route.json": "6dea60dd64707fdfbb6cc09cb65650e21d7810e5d5237f8b4e67c7e9e93ac967"
+  },
+  "note": "Final source includes functional-mode-only orientation override; gesture/disposal APK differs only by that later Kotlin change. Existing five-minute baseline uses its own retained hashes."
+}

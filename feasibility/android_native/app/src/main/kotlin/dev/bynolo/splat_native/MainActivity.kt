@@ -33,7 +33,9 @@ class MainActivity : Activity() {
         run = SplatRun(this, "native-release", intent.getIntExtra("duration_seconds", 600),
             intent.getStringExtra("run_id") ?: UUID.randomUUID().toString(),
             viewportWidthPx = intent.getIntExtra("viewport_width", 960),
-            viewportHeightPx = intent.getIntExtra("viewport_height", 640)) { state ->
+            viewportHeightPx = intent.getIntExtra("viewport_height", 640),
+            benchmarkCase = intent.getStringExtra("benchmark_case") ?: "apartment",
+            inspectionPose = intent.getStringExtra("inspection_pose")?.split(',')?.map { it.toDouble() }?.toDoubleArray()) { state ->
             status.text = "${state["phase"]}  ${state["elapsedSeconds"]}/${state["durationSeconds"]} s\n" +
                 "SDK FPS ${state["fps"]}  GPU ${state["gpuMs"]} ms\n${state["error"] ?: ""}"
         }

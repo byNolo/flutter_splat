@@ -1,0 +1,22 @@
+{
+  "id": "residence-1m-v1",
+  "scene_file": "residence-1m.spz",
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "viewport_width_px": 960,
+  "viewport_height_px": 640,
+  "render_scale": 1.0,
+  "sh_degree": 0,
+  "splat_budget": 0,
+  "fps_cap": 60,
+  "vertical_fov_degrees": 65,
+  "position": [
+    5.0,
+    1.5,
+    -3.0
+  ],
+  "initial_yaw_radians": 1.57,
+  "pitch_radians": 0.0,
+  "turn_period_seconds": 60,
+  "warmup_seconds": 2,
+  "duration_seconds": 600
+}

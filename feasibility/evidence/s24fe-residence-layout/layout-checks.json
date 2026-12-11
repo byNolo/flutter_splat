@@ -1,0 +1,2776 @@
+{
+  "run_id": "residence-layout-final",
+  "functional_only": true,
+  "device_model": "SM-S721W",
+  "android_api": 37,
+  "events": [
+    {
+      "event": "activity-resumed",
+      "elapsed_ms": 41723422,
+      "creates": 0,
+      "disposals": 0,
+      "pss_kb": 41040,
+      "session": null
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 41723731,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 309625,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": false
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 41723809,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 308806,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 41723819,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 291235,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41732802,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 695724,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "overlay-look",
+      "elapsed_ms": 41736968,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 525176,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 1,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.7700001,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "overlay-look",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "overlay-forward",
+      "elapsed_ms": 41740069,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 524422,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 1,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.7700001,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "overlay-forward",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "explore-drag-ended",
+      "elapsed_ms": 41741462,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 522583,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "explore-drag-ended",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41743993,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 521969,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 41748229,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 507277,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 411,
+        "height_px": 640,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 3,
+          "surface_cleanups": 2,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 640,
+        "visible": true,
+        "compact": true,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 411,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41751344,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 513539,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 411,
+        "height_px": 640,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 3,
+          "surface_cleanups": 2,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 640,
+        "visible": true,
+        "compact": true,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 411,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 41755607,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 540500,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41758823,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 536812,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-switched",
+      "elapsed_ms": 41762899,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 536143,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "layout-switched",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 41762931,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 529986,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41766083,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 526562,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41773089,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 526520,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 85.33333333333346,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41780228,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 612910,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "exploration-activated",
+      "elapsed_ms": 41785775,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 529237,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "exploration-activated",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41788949,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 529557,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 61,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.21333334,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 60,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "explore-drag-ended",
+      "elapsed_ms": 41790514,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 513533,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 134,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "explore-drag-ended",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41793008,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 513793,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 134,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41796733,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 514143,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 134,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41800779,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 514525,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 134,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.3006675,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 58.66666666666677,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "overlay-look",
+      "elapsed_ms": 41804010,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 514777,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 58.66666666666677,
+        "active": true,
+        "render_width": 960,
+        "label": "overlay-look",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41807148,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 515127,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 58.66666666666677,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "exploration-deactivated",
+      "elapsed_ms": 41810404,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 515519,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 58.66666666666677,
+        "active": false,
+        "render_width": 960,
+        "label": "exploration-deactivated",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41813587,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 515819,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 58.66666666666677,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41820265,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 516317,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 709,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 144.00000000000009,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "layout-switched",
+      "elapsed_ms": 41824276,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 516645,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 960,
+        "height_px": 709,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-switched",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 41824322,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 544533,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41827483,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 542121,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 135,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.725333,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 133,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "explore-drag-ended",
+      "elapsed_ms": 41889200,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 526185,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "explore-drag-ended",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41891990,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 526505,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "activity-pausing",
+      "elapsed_ms": 41894180,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 526324,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "activity-paused",
+      "elapsed_ms": 41894193,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 527159,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": false
+        }
+      }
+    },
+    {
+      "event": "activity-resumed",
+      "elapsed_ms": 41896559,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 385090,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41902143,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 524929,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41906417,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 525120,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41913286,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 525444,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 41920734,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 525872,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42105021,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 525923,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 42108783,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 523206,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 207,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.5006676,
+        "pitch": 0.11093305,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 0,
+          "surface_attachments": 7,
+          "surface_cleanups": 6,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 42108811,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 476249,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 42108833,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 357746,
+      "session": null,
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-removed",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42115108,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 251321,
+      "session": null,
+      "ui": {
+        "drag_updates": 205,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 42119485,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 310473,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 1,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": false
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 42119530,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 324708,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 42119547,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 328962,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42127945,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 701595,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 42132508,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 702039,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 42132536,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 647015,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 42132556,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 524033,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42138722,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 246445,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 42142865,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 304993,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 2,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": false
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 42142908,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 292738,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 42142924,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 321001,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42151123,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 699945,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 42155313,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 700355,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 42155343,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 665727,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 42155366,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 420775,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42161577,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 247151,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 42165767,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 305784,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": false
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 42165800,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 303788,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 42165826,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 323500,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "loading",
+        "scene_load_requests": 1,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 760,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "explore-drag-ended",
+      "elapsed_ms": 42167043,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 701114,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 4,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.573375,
+        "pitch": 0.02315625,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 4,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "explore-drag-ended",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42173964,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 701586,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 4,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.573375,
+        "pitch": 0.02315625,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      },
+      "ui": {
+        "drag_updates": 4,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 42187525,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 699918,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 4,
+        "width_px": 760,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.573375,
+        "pitch": 0.02315625,
+        "output": {
+          "kind": "flutter-surface-producer",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+          "crop_rotation_handled": false,
+          "sdk_internal_bridge": true,
+          "attached": true,
+          "resumed": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 42187552,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 684798,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 42187577,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 254427,
+      "session": null,
+      "ui": {
+        "drag_updates": 4,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 42193924,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 247214,
+      "session": null,
+      "ui": {
+        "drag_updates": 4,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 760,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    }
+  ]
+}
