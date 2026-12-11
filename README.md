@@ -4,11 +4,11 @@ Work toward an open-source Flutter package for navigating photorealistic Gaussia
 splat environments on Android and iOS, with native rendering, programmatic camera
 control, and optional Flutter navigation controls.
 
-**Status: Android feasibility work.** This repository contains prototype hosts,
-reproduction scripts, and retained benchmark evidence. It is not yet a reusable
-Flutter package or stable public API; iOS implementation is still pending.
+**Status: Android device and iOS simulator feasibility work.** This repository
+contains prototype hosts, reproduction instructions, and retained evidence.
+A reusable Flutter package and public API are pending.
 
-The experiments use the same SPZ file, SplatKit `0.1.0-beta.4`, physical viewport,
+The Android comparisons use the same SPZ file, SplatKit `0.1.0-beta.4`, physical viewport,
 camera route, and renderer settings in two separately installed apps:
 
 - `feasibility/android_native`: standalone native Android release app; no Flutter.
@@ -17,7 +17,8 @@ camera route, and renderer settings in two separately installed apps:
 - `feasibility/android_common`: shared Kotlin measurement runner and scene settings.
 - `feasibility/evidence`: curated raw device reports and findings.
 
-See [feasibility instructions](feasibility/README.md).
+See the [Android feasibility instructions](feasibility/README.md) and the
+[iOS Residence platform-view check](feasibility/ios_host/README.md).
 
 ## Findings so far
 

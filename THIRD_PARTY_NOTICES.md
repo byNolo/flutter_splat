@@ -10,10 +10,11 @@ The project's MIT license does not replace the licenses of third-party component
   retained in [third_party/flutter/LICENSE](third_party/flutter/LICENSE).
   See [Flutter](https://github.com/flutter/flutter).
 - **SplatKit:** MIT-licensed dependency resolved from Maven Central at
-  `io.github.xget7:splatkit-android:0.1.0-beta.4`. Its native binaries and SDK source
-  are not vendored here. See the [pinned upstream license](https://github.com/Xget7/splatkit/blob/v0.1.0-beta.4/LICENSE).
-- **Benchmark scene:** downloaded separately for local experiments. It is not
-  distributed under the project's MIT license. Its binary and screenshots are
-  excluded; see [provenance and the unresolved license labels](feasibility/scenes/README.md).
+  `io.github.xget7:splatkit-android:0.1.0-beta.4` and SwiftPM at
+  [`splatkit-ios 0.1.0-beta.4`](https://github.com/Xget7/splatkit-ios/releases/tag/v0.1.0-beta.4).
+  See the [pinned upstream license](https://github.com/Xget7/splatkit/blob/v0.1.0-beta.4/LICENSE).
+- **Scene assets:** see the [CC BY 4.0 Residence credit and preparation notice](feasibility/evidence/residence-preparation/README.md)
+  and [legacy Apartment provenance](feasibility/scenes/README.md). Scene binaries
+  and screenshots are excluded from the repository.
 
 Build-time and scene-preparation dependencies remain subject to their own licenses.

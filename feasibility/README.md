@@ -1,5 +1,8 @@
 # First Android feasibility comparison
 
+The separate [iOS Residence feasibility check](ios_host/README.md) uses a native
+UIKit baseline and a Flutter platform view.
+
 One scene, one native host, one Flutter host. There is no plugin API, benchmark
 service, scenario framework, or iOS harness in this first slice.
 

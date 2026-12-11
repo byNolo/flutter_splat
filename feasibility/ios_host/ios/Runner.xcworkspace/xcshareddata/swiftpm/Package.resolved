@@ -1,0 +1,15 @@
+{
+  "originHash" : "5fad209130a6be2e01174f32308a2db71608150bbf11511c633803ccf489752a",
+  "pins" : [
+    {
+      "identity" : "splatkit-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Xget7/splatkit-ios",
+      "state" : {
+        "revision" : "38ab50f7564c4bf567dd089a82d5a6fe8463833d",
+        "version" : "0.1.0-beta.4"
+      }
+    }
+  ],
+  "version" : 3
+}
