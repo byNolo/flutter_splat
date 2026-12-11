@@ -1,0 +1,17 @@
+--------- beginning of main
+12-10 02:14:57.361 18042 18118 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-10 02:14:58.028 18042 18042 I SPLAT_MEMORY: probe=splat surface_control=false
+12-10 02:14:58.151 18042 18363 I SplatKit: validation layers: off
+12-10 02:14:58.207 18042 18363 I SplatKit: Vulkan pipeline cache: loaded 48819 B
+12-10 02:14:58.207 18042 18363 I SplatKit: Vulkan device: Samsung Xclipse 940, API 1.3.304, driver 0x6403003
+12-10 02:14:58.211 18042 18363 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative clustered quad, shared memory 32768 B, workgroup invocations 1024, storage buffer range 4294967295 B, device-local heap 5595201536 B, float16 arithmetic yes, 16-bit storage yes
+12-10 02:14:59.511 18042 18459 I SplatKit: decoded 661466 splats in 844 ms, sh degree 0, bounds y [-18.95, 32.96], reordered in 45 ms
+12-10 02:14:59.888 18042 18363 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-10 02:14:59.888 18042 18363 I SplatKit: pipelines for format 37
+12-10 02:14:59.996 18042 18042 I SplatKit: surface changed to 960x640, display rotation 0
+12-10 02:15:00.062 18042 18363 I SplatKit: Vulkan GPU frame: resident 661466, visible capacity 661466, LOD 0, radix bits 16
+12-10 02:15:00.168 18042 18363 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-10 02:15:00.168 18042 18363 I SplatKit: uploaded 661466 splats in 171 ms, sh degree 0
+12-10 02:15:02.007 18042 18363 I SplatKit: 0.0 fps, gpu 17.4 ms, sort 0.9 ms, cull 1.0 ms, select 0.0 ms, 201895 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.10 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 02:15:04.016 18042 18363 I SplatKit: 60.0 fps, gpu 10.2 ms, sort 0.5 ms, cull 0.7 ms, select 0.0 ms, 177295 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.29 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 02:15:06.017 18042 18363 I SplatKit: 60.0 fps, gpu 10.9 ms, sort 0.7 ms, cull 0.9 ms, select 0.0 ms, 172535 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.50 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped

@@ -1,0 +1,68 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 1570990317 Realtime: 2346732550
+
+** MEMINFO in pid 18470 [dev.bynolo.splat_flutter_host] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap   143951   143920       20       23   144876    40356    27116     8047
+  Dalvik Heap      900      868        8       75     1868    26912     2336    24576
+ Dalvik Other      726      708        0        0     1168                           
+        Stack     1212     1212        0        0     1220                           
+       Ashmem       13        0        0        0      528                           
+    Other dev      380      352       16        0      988                           
+     .so mmap     6028      160     3660       42    28584                           
+    .jar mmap     4668        0     2072        0    28900                           
+    .apk mmap    11004      420    10348        0    12016                           
+    .ttf mmap     3376        0     3172        0     3680                           
+    .dex mmap      506        8      492        0     1284                           
+    .oat mmap      851        0      248        0     9336                           
+    .art mmap     1037      608       88       98    14256                           
+   Other mmap     4479        4     4368        0     5204                           
+   EGL mtrack    54775    54775        0        0    54775                           
+    GL mtrack   346560   346560        0        0   346560                           
+      Unknown     7575     7480       72       12     8256                           
+        TOTAL   588291   557075    24564      250   663499    67268    29452    32623
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     1564                          16124
+         Native Heap:   143920                         144876
+                Code:    20580                          83832
+               Stack:     1212                           1220
+            Graphics:   401335                         401335
+       Private Other:    13028
+              System:     6652
+             Unknown:                                   16112
+ 
+           TOTAL PSS:   588291            TOTAL RSS:   663499       TOTAL SWAP PSS:      250
+ 
+ Objects
+               Views:        6         ViewRootImpl:        1
+         AppContexts:        6           Activities:        1
+              Assets:       35        AssetManagers:        0
+       Local Binders:       22        Proxy Binders:       75
+       Parcel memory:        9         Parcel count:       37
+    Death Recipients:        0             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      333                             30
+ Other (nonmalloced):      101                             74
+ 
+ Mapped Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+              Unique:        0                              0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+ 
+ Asset Allocations
+    : 1K
+ 

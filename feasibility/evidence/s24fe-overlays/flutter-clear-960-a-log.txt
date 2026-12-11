@@ -1,0 +1,24 @@
+--------- beginning of main
+12-10 15:17:36.657 23876 23904 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-10 15:17:36.915 23876 23876 I SPLAT_MEMORY: probe=splat surface_control=false
+12-10 15:17:36.928 23876 23923 I SplatKit: validation layers: off
+12-10 15:17:36.938 23876 23923 I SplatKit: Vulkan pipeline cache: loaded 48819 B
+12-10 15:17:36.938 23876 23923 I SplatKit: Vulkan device: Samsung Xclipse 940, API 1.3.304, driver 0x6403003
+12-10 15:17:36.938 23876 23923 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative clustered quad, shared memory 32768 B, workgroup invocations 1024, storage buffer range 4294967295 B, device-local heap 5595201536 B, float16 arithmetic yes, 16-bit storage yes
+12-10 15:17:36.995 23876 23923 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-10 15:17:36.995 23876 23923 I SplatKit: pipelines for format 37
+12-10 15:17:37.003 23876 23876 I SplatKit: surface changed to 960x640, display rotation 0
+12-10 15:17:37.175 23876 23932 I SplatKit: decoded 661466 splats in 124 ms, sh degree 0, bounds y [-18.95, 32.96], reordered in 30 ms
+12-10 15:17:37.207 23876 23923 I SplatKit: Vulkan GPU frame: resident 661466, visible capacity 661466, LOD 0, radix bits 16
+12-10 15:17:37.253 23876 23923 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-10 15:17:37.253 23876 23923 I SplatKit: uploaded 661466 splats in 73 ms, sh degree 0
+12-10 15:17:39.015 23876 23923 I SplatKit: 0.0 fps, gpu 18.1 ms, sort 0.9 ms, cull 1.1 ms, select 0.0 ms, 201895 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.10 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:41.057 23876 23923 I SplatKit: 60.0 fps, gpu 10.3 ms, sort 0.6 ms, cull 0.8 ms, select 0.0 ms, 177016 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.29 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:43.083 23876 23923 I SplatKit: 50.0 fps, gpu 10.0 ms, sort 0.6 ms, cull 0.8 ms, select 0.0 ms, 172855 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.50 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:45.133 23876 23923 I SplatKit: 52.3 fps, gpu 11.0 ms, sort 0.7 ms, cull 1.1 ms, select 0.0 ms, 160958 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.71 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:47.199 23876 23923 I SplatKit: 44.5 fps, gpu 10.0 ms, sort 0.6 ms, cull 1.0 ms, select 0.0 ms, 140217 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.93 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:49.232 23876 23923 I SplatKit: 52.3 fps, gpu 10.5 ms, sort 0.5 ms, cull 1.0 ms, select 0.0 ms, 117253 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.14 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:51.267 23876 23923 I SplatKit: 44.6 fps, gpu 9.7 ms, sort 0.6 ms, cull 1.0 ms, select 0.0 ms, 115622 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.35 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:53.332 23876 23923 I SplatKit: 50.3 fps, gpu 10.1 ms, sort 0.6 ms, cull 1.0 ms, select 0.0 ms, 117323 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:55.366 23876 23923 I SplatKit: 50.3 fps, gpu 10.1 ms, sort 0.7 ms, cull 1.0 ms, select 0.0 ms, 124111 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.78 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 15:17:57.382 23876 23923 I SplatKit: 44.0 fps, gpu 10.1 ms, sort 0.7 ms, cull 1.1 ms, select 0.0 ms, 131742 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 4.00 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped

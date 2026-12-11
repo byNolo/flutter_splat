@@ -1,0 +1,27 @@
+--------- beginning of main
+12-10 02:04:29.186  9581  9581 I flutter : [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+12-10 02:04:29.186  9581  9581 I flutter :     The application opted out of Impeller by either using the
+12-10 02:04:29.186  9581  9581 I flutter :     `--no-enable-impeller` flag or the
+12-10 02:04:29.186  9581  9581 I flutter :     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+12-10 02:04:29.186  9581  9581 I flutter :     These options are going to go away in an upcoming Flutter release. Remove
+12-10 02:04:29.186  9581  9581 I flutter :     the explicit opt-out. If you need to opt-out, please report a bug describing
+12-10 02:04:29.186  9581  9581 I flutter :     the issue.
+12-10 02:04:29.186  9581  9581 I flutter : 
+12-10 02:04:29.186  9581  9581 I flutter :     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+12-10 02:04:29.186  9581  9581 I flutter : 
+12-10 02:04:29.258  9581  9581 I SPLAT_MEMORY: probe=splat surface_control=false
+12-10 02:04:29.269  9581  9637 I SplatKit: validation layers: off
+12-10 02:04:29.275  9581  9637 I SplatKit: Vulkan pipeline cache: loaded 48819 B
+12-10 02:04:29.275  9581  9637 I SplatKit: Vulkan device: Samsung Xclipse 940, API 1.3.304, driver 0x6403003
+12-10 02:04:29.276  9581  9637 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative clustered quad, shared memory 32768 B, workgroup invocations 1024, storage buffer range 4294967295 B, device-local heap 5595201536 B, float16 arithmetic yes, 16-bit storage yes
+12-10 02:04:29.404  9581  9637 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-10 02:04:29.404  9581  9637 I SplatKit: pipelines for format 37
+12-10 02:04:29.412  9581  9581 I SplatKit: surface changed to 960x640, display rotation 0
+12-10 02:04:29.466  9581  9640 I SplatKit: decoded 661466 splats in 128 ms, sh degree 0, bounds y [-18.95, 32.96], reordered in 32 ms
+12-10 02:04:29.501  9581  9637 I SplatKit: Vulkan GPU frame: resident 661466, visible capacity 661466, LOD 0, radix bits 16
+12-10 02:04:29.544  9581  9637 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-10 02:04:29.544  9581  9637 I SplatKit: uploaded 661466 splats in 63 ms, sh degree 0
+12-10 02:04:31.463  9581  9637 I SplatKit: 0.0 fps, gpu 16.0 ms, sort 0.8 ms, cull 0.8 ms, select 0.0 ms, 201895 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.10 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 02:04:33.531  9581  9637 I SplatKit: 58.1 fps, gpu 10.3 ms, sort 0.6 ms, cull 0.8 ms, select 0.0 ms, 177313 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.31 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 02:04:35.598  9581  9637 I SplatKit: 60.0 fps, gpu 10.9 ms, sort 0.7 ms, cull 1.1 ms, select 0.0 ms, 171486 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.52 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 02:04:37.647  9581  9637 I SplatKit: 52.3 fps, gpu 12.0 ms, sort 0.7 ms, cull 1.1 ms, select 0.0 ms, 159131 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.74 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped

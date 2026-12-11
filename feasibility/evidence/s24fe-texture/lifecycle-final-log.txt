@@ -1,0 +1,27 @@
+--------- beginning of main
+12-10 22:25:36.135 16106 16135 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-10 22:25:36.423 16106 16156 I SplatKit: validation layers: off
+12-10 22:25:36.432 16106 16156 I SplatKit: Vulkan pipeline cache: loaded 48819 B
+12-10 22:25:36.432 16106 16156 I SplatKit: Vulkan device: Samsung Xclipse 940, API 1.3.304, driver 0x6403003
+12-10 22:25:36.433 16106 16156 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative clustered quad, shared memory 32768 B, workgroup invocations 1024, storage buffer range 4294967295 B, device-local heap 5595201536 B, float16 arithmetic yes, 16-bit storage yes
+12-10 22:25:36.447 16106 16156 I SplatKit: Swapchain 960x640, 0 quarter turns, 10 images, format 37, present mode 2
+12-10 22:25:36.447 16106 16156 I SplatKit: pipelines for format 37
+12-10 22:25:36.458 16106 16106 I SPLAT_TEXTURE: attached generation=1 size=960x640 loads=0
+12-10 22:25:36.458 16106 16106 I SPLAT_TEXTURE: created id=0 size=960x640 crop_rotation=false
+12-10 22:25:36.678 16106 16164 I SplatKit: decoded 661466 splats in 126 ms, sh degree 0, bounds y [-18.95, 32.96], reordered in 29 ms
+12-10 22:25:36.720 16106 16156 I SplatKit: Vulkan GPU frame: resident 661466, visible capacity 661466, LOD 0, radix bits 16
+12-10 22:25:36.841 16106 16156 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-10 22:25:36.841 16106 16156 I SplatKit: uploaded 661466 splats in 148 ms, sh degree 0
+12-10 22:25:38.469 16106 16156 I SplatKit: 0.0 fps, gpu 18.0 ms, sort 0.9 ms, cull 1.1 ms, select 0.0 ms, 201895 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.10 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:40.478 16106 16156 I SplatKit: 60.0 fps, gpu 10.4 ms, sort 0.6 ms, cull 0.8 ms, select 0.0 ms, 178875 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.27 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:42.488 16106 16156 I SplatKit: 60.0 fps, gpu 8.9 ms, sort 0.5 ms, cull 0.7 ms, select 0.0 ms, 173826 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.48 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:44.489 16106 16156 I SplatKit: 60.0 fps, gpu 9.4 ms, sort 0.5 ms, cull 0.8 ms, select 0.0 ms, 162455 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.69 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:46.505 16106 16156 I SplatKit: 60.0 fps, gpu 9.2 ms, sort 0.5 ms, cull 0.8 ms, select 0.0 ms, 147060 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 2.90 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:48.523 16106 16156 I SplatKit: 60.0 fps, gpu 8.9 ms, sort 0.5 ms, cull 0.7 ms, select 0.0 ms, 118867 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.11 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:50.469 16106 16106 I SPLAT_TEXTURE: detached cleanups=1 loads=1
+12-10 22:25:51.968 16106 16156 I SplatKit: Swapchain 960x640, 0 quarter turns, 10 images, format 37, present mode 2
+12-10 22:25:51.968 16106 16156 I SplatKit: pipelines for format 37
+12-10 22:25:51.975 16106 16106 I SPLAT_TEXTURE: attached generation=2 size=960x640 loads=1
+12-10 22:25:53.513 16106 16156 I SplatKit: 0.0 fps, gpu 13.3 ms, sort 0.6 ms, cull 0.7 ms, select 0.0 ms, 117252 drawn of 661466 selected of 661466, pos -4.00 1.50 4.00, yaw 3.15 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-10 22:25:57.285 16106 16106 I SPLAT_TEXTURE: detached cleanups=2 loads=1
+12-10 22:25:57.285 16106 16106 I SPLAT_TEXTURE: released id=0 loads=1 attachments=2 cleanups=2

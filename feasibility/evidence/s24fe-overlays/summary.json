@@ -1,0 +1,367 @@
+{
+  "scope": "Physical S24 FE, 30-second camera routes, same scene/settings/aspect ratio; viewer size varies while Flutter window/display stays fixed. SDK GPU times are sampled latest queries; memory is PSS/driver accounting, not exact resident RAM or peak.",
+  "runs": [
+    {
+      "name": "flutter-clear-960-a",
+      "host": "flutter-release-hybrid-ui-first",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 623.4810546875,
+      "mean_sampled_gpu_ms": 10.368777249999999,
+      "max_thermal_status": 0,
+      "start_temperature_c": 30.8,
+      "end_temperature_c": 30.8,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 432.5849609375,
+          "gl_mtrack_mib": 338.6875,
+          "egl_mtrack_mib": 93.8974609375,
+          "total_pss_mib": 617.072265625,
+          "views": 9,
+          "nonmalloced_bitmap_count": 1,
+          "nonmalloced_bitmap_kib": 10124
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 432.5849609375,
+          "gl_mtrack_mib": 338.6875,
+          "egl_mtrack_mib": 93.8974609375,
+          "total_pss_mib": 624.90625,
+          "views": 9,
+          "nonmalloced_bitmap_count": 1,
+          "nonmalloced_bitmap_kib": 10124
+        }
+      ]
+    },
+    {
+      "name": "flutter-overlay-960-a",
+      "host": "flutter-release-hybrid-ui-first-overlay",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 801.4395182291667,
+      "mean_sampled_gpu_ms": 10.771371116666666,
+      "max_thermal_status": 0,
+      "start_temperature_c": 30.8,
+      "end_temperature_c": 30.8,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 607.4287109375,
+          "gl_mtrack_mib": 444.1875,
+          "egl_mtrack_mib": 163.2412109375,
+          "total_pss_mib": 799.662109375,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 607.4287109375,
+          "gl_mtrack_mib": 444.1875,
+          "egl_mtrack_mib": 163.2412109375,
+          "total_pss_mib": 806.3076171875,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        }
+      ]
+    },
+    {
+      "name": "native-960",
+      "host": "native-release",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 396.8365885416667,
+      "mean_sampled_gpu_ms": 10.689838616666666,
+      "max_thermal_status": 0,
+      "start_temperature_c": 30.8,
+      "end_temperature_c": 30.8,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 246.8349609375,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 14.6474609375,
+          "total_pss_mib": 390.83203125,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 246.8349609375,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 14.6474609375,
+          "total_pss_mib": 398.1923828125,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        }
+      ]
+    },
+    {
+      "name": "flutter-overlay-480",
+      "host": "flutter-release-hybrid-ui-first-overlay",
+      "viewport_width": 480,
+      "viewport_height": 320,
+      "pixel_area": 153600,
+      "route_samples": 30,
+      "mean_route_pss_mib": 779.1421549479167,
+      "mean_sampled_gpu_ms": 10.630834600000002,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 31.9,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 598.251953125,
+          "gl_mtrack_mib": 443.4375,
+          "egl_mtrack_mib": 154.814453125,
+          "total_pss_mib": 777.359375,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 598.251953125,
+          "gl_mtrack_mib": 443.4375,
+          "egl_mtrack_mib": 154.814453125,
+          "total_pss_mib": 778.7529296875,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        }
+      ]
+    },
+    {
+      "name": "native-480",
+      "host": "native-release",
+      "viewport_width": 480,
+      "viewport_height": 320,
+      "pixel_area": 153600,
+      "route_samples": 30,
+      "mean_route_pss_mib": 402.70107421875,
+      "mean_sampled_gpu_ms": 10.942117233333335,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 31.9,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 248.3095703125,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 16.1220703125,
+          "total_pss_mib": 398.3759765625,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 248.3095703125,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 16.1220703125,
+          "total_pss_mib": 403.4375,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        }
+      ]
+    },
+    {
+      "name": "flutter-overlay-720",
+      "host": "flutter-release-hybrid-ui-first-overlay",
+      "viewport_width": 720,
+      "viewport_height": 480,
+      "pixel_area": 345600,
+      "route_samples": 30,
+      "mean_route_pss_mib": 792.6283528645833,
+      "mean_sampled_gpu_ms": 13.0606992,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 31.9,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 600.189453125,
+          "gl_mtrack_mib": 443.8125,
+          "egl_mtrack_mib": 156.376953125,
+          "total_pss_mib": 786.353515625,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 600.189453125,
+          "gl_mtrack_mib": 443.8125,
+          "egl_mtrack_mib": 156.376953125,
+          "total_pss_mib": 794.9638671875,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        }
+      ]
+    },
+    {
+      "name": "native-720",
+      "host": "native-release",
+      "viewport_width": 720,
+      "viewport_height": 480,
+      "pixel_area": 345600,
+      "route_samples": 30,
+      "mean_route_pss_mib": 393.79417317708334,
+      "mean_sampled_gpu_ms": 12.948806016666667,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 31.9,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 244.9208984375,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 12.7333984375,
+          "total_pss_mib": 388.5458984375,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 244.9208984375,
+          "gl_mtrack_mib": 232.1875,
+          "egl_mtrack_mib": 12.7333984375,
+          "total_pss_mib": 395.150390625,
+          "views": 9,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        }
+      ]
+    },
+    {
+      "name": "flutter-overlay-960-b",
+      "host": "flutter-release-hybrid-ui-first-overlay",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 797.86337890625,
+      "mean_sampled_gpu_ms": 10.720360583333331,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 31.9,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 601.853515625,
+          "gl_mtrack_mib": 443.5625,
+          "egl_mtrack_mib": 158.291015625,
+          "total_pss_mib": 791.458984375,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 601.853515625,
+          "gl_mtrack_mib": 443.5625,
+          "egl_mtrack_mib": 158.291015625,
+          "total_pss_mib": 799.9326171875,
+          "views": 10,
+          "nonmalloced_bitmap_count": 2,
+          "nonmalloced_bitmap_kib": 20249
+        }
+      ]
+    },
+    {
+      "name": "flutter-clear-960-b",
+      "host": "flutter-release-hybrid-ui-first",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 617.13759765625,
+      "mean_sampled_gpu_ms": 10.624186250000001,
+      "max_thermal_status": 0,
+      "start_temperature_c": 31.9,
+      "end_temperature_c": 33.1,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 427.634765625,
+          "gl_mtrack_mib": 338.6875,
+          "egl_mtrack_mib": 88.947265625,
+          "total_pss_mib": 610.3671875,
+          "views": 9,
+          "nonmalloced_bitmap_count": 1,
+          "nonmalloced_bitmap_kib": 10124
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 427.634765625,
+          "gl_mtrack_mib": 338.6875,
+          "egl_mtrack_mib": 88.947265625,
+          "total_pss_mib": 618.5751953125,
+          "views": 9,
+          "nonmalloced_bitmap_count": 1,
+          "nonmalloced_bitmap_kib": 10124
+        }
+      ]
+    },
+    {
+      "name": "hcpp-overlay-960",
+      "host": "flutter-release-hcpp-ui-first-overlay",
+      "viewport_width": 960,
+      "viewport_height": 640,
+      "pixel_area": 614400,
+      "route_samples": 30,
+      "mean_route_pss_mib": 724.8421223958334,
+      "mean_sampled_gpu_ms": 10.945331933333332,
+      "max_thermal_status": 0,
+      "start_temperature_c": 33.1,
+      "end_temperature_c": 33.1,
+      "snapshots": [
+        {
+          "nominal_seconds_after_launch": 10,
+          "graphics_mib": 532.0927734375,
+          "gl_mtrack_mib": 443.1875,
+          "egl_mtrack_mib": 88.9052734375,
+          "total_pss_mib": 723.234375,
+          "views": 8,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        },
+        {
+          "nominal_seconds_after_launch": 22,
+          "graphics_mib": 532.0927734375,
+          "gl_mtrack_mib": 443.1875,
+          "egl_mtrack_mib": 88.9052734375,
+          "total_pss_mib": 730.4306640625,
+          "views": 8,
+          "nonmalloced_bitmap_count": 0,
+          "nonmalloced_bitmap_kib": 0
+        }
+      ]
+    }
+  ],
+  "functional_checks": {
+    "classic_hybrid": {
+      "report": "overlay-functional.json",
+      "events": 3,
+      "yaw_offset_radians": 0.6
+    },
+    "hcpp": {
+      "report": "hcpp-overlay-functional.json",
+      "events": 3,
+      "yaw_offset_radians": 0.6
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "scope": "S24 FE memory investigation; matched scene and viewport; 60-second routes; PSS and sampled SDK timing limits apply",
+  "runs": [
+    {
+      "name": "native-1",
+      "host": "native-release",
+      "route_samples": 60,
+      "mean_route_pss_mib": 311.7636393229167,
+      "mean_gpu_ms_latest_sample": 10.961303299999999,
+      "mean_sdk_fps_snapshot": 48.487198716666676,
+      "load_to_first_gpu_frame_ms": 5078,
+      "loaded_snapshot": {
+        "total_pss_mib": 305.9580078125,
+        "graphics_mib": 251.7861328125,
+        "gl_mtrack_mib": 232.1875,
+        "egl_mtrack_mib": 19.5986328125,
+        "views": 9
+      }
+    },
+    {
+      "name": "native-2",
+      "host": "native-release",
+      "route_samples": 59,
+      "mean_route_pss_mib": 399.54171080508473,
+      "mean_gpu_ms_latest_sample": 10.848349483050846,
+      "mean_sdk_fps_snapshot": 50.652476474576275,
+      "load_to_first_gpu_frame_ms": 221,
+      "loaded_snapshot": {
+        "total_pss_mib": 393.60546875,
+        "graphics_mib": 246.8349609375,
+        "gl_mtrack_mib": 232.1875,
+        "egl_mtrack_mib": 14.6474609375,
+        "views": 9
+      }
+    },
+    {
+      "name": "hybrid-1",
+      "host": "flutter-release-hybrid",
+      "route_samples": 59,
+      "mean_route_pss_mib": 776.1597093485169,
+      "mean_gpu_ms_latest_sample": 10.803610305084746,
+      "mean_sdk_fps_snapshot": 49.6026915762712,
+      "load_to_first_gpu_frame_ms": 376,
+      "loaded_snapshot": {
+        "total_pss_mib": 769.458984375,
+        "graphics_mib": 602.103515625,
+        "gl_mtrack_mib": 443.8125,
+        "egl_mtrack_mib": 158.291015625,
+        "views": 10
+      }
+    },
+    {
+      "name": "hybrid-2",
+      "host": "flutter-release-hybrid",
+      "route_samples": 59,
+      "mean_route_pss_mib": 792.5532805879237,
+      "mean_gpu_ms_latest_sample": 10.727940313559321,
+      "mean_sdk_fps_snapshot": 51.094468322033904,
+      "load_to_first_gpu_frame_ms": 301,
+      "loaded_snapshot": {
+        "total_pss_mib": 784.431640625,
+        "graphics_mib": 602.228515625,
+        "gl_mtrack_mib": 443.9375,
+        "egl_mtrack_mib": 158.291015625,
+        "views": 10
+      }
+    },
+    {
+      "name": "hcpp-1",
+      "host": "flutter-release-hcpp",
+      "route_samples": 59,
+      "mean_route_pss_mib": 695.8692233845339,
+      "mean_gpu_ms_latest_sample": 10.988250220338982,
+      "mean_sdk_fps_snapshot": 47.06524498305083,
+      "load_to_first_gpu_frame_ms": 360,
+      "loaded_snapshot": {
+        "total_pss_mib": 705.125,
+        "graphics_mib": 498.3896484375,
+        "gl_mtrack_mib": 439.1875,
+        "egl_mtrack_mib": 59.2021484375,
+        "views": 8
+      }
+    },
+    {
+      "name": "hcpp-2",
+      "host": "flutter-release-hcpp",
+      "route_samples": 59,
+      "mean_route_pss_mib": 700.4777211334746,
+      "mean_gpu_ms_latest_sample": 10.780088694915257,
+      "mean_sdk_fps_snapshot": 48.44641025423728,
+      "load_to_first_gpu_frame_ms": 365,
+      "loaded_snapshot": {
+        "total_pss_mib": 692.8564453125,
+        "graphics_mib": 513.6162109375,
+        "gl_mtrack_mib": 439.5625,
+        "egl_mtrack_mib": 74.0537109375,
+        "views": 8
+      }
+    },
+    {
+      "name": "skia",
+      "host": "flutter-release-hybrid",
+      "route_samples": 59,
+      "mean_route_pss_mib": 511.178859904661,
+      "mean_gpu_ms_latest_sample": 10.653588364406778,
+      "mean_sdk_fps_snapshot": 49.86634930508474,
+      "load_to_first_gpu_frame_ms": 252,
+      "loaded_snapshot": {
+        "total_pss_mib": 506.3125,
+        "graphics_mib": 311.6904296875,
+        "gl_mtrack_mib": 247.51171875,
+        "egl_mtrack_mib": 64.1787109375,
+        "views": 10
+      }
+    },
+    {
+      "name": "flutter-first-1",
+      "host": "flutter-release-hybrid-flutter-first",
+      "route_samples": 59,
+      "mean_route_pss_mib": 720.3700013241526,
+      "mean_gpu_ms_latest_sample": 11.039905372881357,
+      "mean_sdk_fps_snapshot": 47.05183108474575,
+      "load_to_first_gpu_frame_ms": 8423,
+      "loaded_snapshot": {
+        "total_pss_mib": 734.28515625,
+        "graphics_mib": 595.6572265625,
+        "gl_mtrack_mib": 439.9375,
+        "egl_mtrack_mib": 155.7197265625,
+        "views": 10
+      }
+    },
+    {
+      "name": "ui-first-1",
+      "host": "flutter-release-hybrid-ui-first",
+      "route_samples": 59,
+      "mean_route_pss_mib": 646.8516783633474,
+      "mean_gpu_ms_latest_sample": 10.892784669491524,
+      "mean_sdk_fps_snapshot": 50.46940401694916,
+      "load_to_first_gpu_frame_ms": 500,
+      "loaded_snapshot": {
+        "total_pss_mib": 648.3583984375,
+        "graphics_mib": 427.634765625,
+        "gl_mtrack_mib": 338.6875,
+        "egl_mtrack_mib": 88.947265625,
+        "views": 9
+      }
+    },
+    {
+      "name": "hybrid-final",
+      "host": "flutter-release-hybrid",
+      "route_samples": 59,
+      "mean_route_pss_mib": 802.9586202330509,
+      "mean_gpu_ms_latest_sample": 10.976013593220339,
+      "mean_sdk_fps_snapshot": 47.9742430338983,
+      "load_to_first_gpu_frame_ms": 1580,
+      "loaded_snapshot": {
+        "total_pss_mib": 797.580078125,
+        "graphics_mib": 602.2236328125,
+        "gl_mtrack_mib": 443.9375,
+        "egl_mtrack_mib": 158.2861328125,
+        "views": 10
+      }
+    },
+    {
+      "name": "ui-first-2",
+      "host": "flutter-release-hybrid-ui-first",
+      "route_samples": 59,
+      "mean_route_pss_mib": 618.2563393802966,
+      "mean_gpu_ms_latest_sample": 10.81834945762712,
+      "mean_sdk_fps_snapshot": 47.98550230508475,
+      "load_to_first_gpu_frame_ms": 261,
+      "loaded_snapshot": {
+        "total_pss_mib": 617.9873046875,
+        "graphics_mib": 432.5849609375,
+        "gl_mtrack_mib": 338.6875,
+        "egl_mtrack_mib": 93.8974609375,
+        "views": 9
+      }
+    }
+  ]
+}
