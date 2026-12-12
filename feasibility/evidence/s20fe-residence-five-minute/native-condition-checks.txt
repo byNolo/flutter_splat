@@ -1,0 +1,2 @@
+2026-12-11T13:25:25.6511262-05:00 Thermal Status: 0   temperature: 307
+2026-12-11T13:26:27.5360364-05:00 Thermal Status: 0   temperature: 310

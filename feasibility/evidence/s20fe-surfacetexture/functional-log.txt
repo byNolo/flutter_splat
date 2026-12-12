@@ -1,0 +1,139 @@
+--------- beginning of main
+12-11 19:08:31.199  5572  5608 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-11 19:08:31.205  5572  5608 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-11 19:08:31.226  5572  5572 I SPLAT_LAYOUT: activity-resumed creates=0 disposals=0
+12-11 19:08:31.341  5572  5630 I SplatKit: validation layers: off
+12-11 19:08:31.347  5572  5630 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:08:31.347  5572  5630 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:08:31.347  5572  5630 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:08:31.352  5572  5630 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:08:31.352  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:08:31.357  5572  5572 I SPLAT_TEXTURE: surface-texture created id=0 size=960x640
+12-11 19:08:31.367  5572  5572 I SPLAT_LAYOUT: created creates=1 disposals=0
+12-11 19:08:31.392  5572  5630 I SplatKit: Swapchain 809x1280, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:08:31.392  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:08:31.407  5572  5572 I SPLAT_LAYOUT: viewer-created creates=1 disposals=0
+12-11 19:08:31.423  5572  5572 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 19:08:31.791  5572  5635 I SplatKit: decoded 1000000 splats in 289 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 69 ms
+12-11 19:08:31.846  5572  5630 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:08:31.911  5572  5630 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:08:31.911  5572  5630 I SplatKit: uploaded 1000000 splats in 114 ms, sh degree 0
+12-11 19:08:33.439  5572  5630 I SplatKit: 0.0 fps, gpu 29.1 ms, sort 1.1 ms, cull 13.0 ms, select 0.0 ms, 69189 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:40.435  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:08:44.065  5572  5572 I SPLAT_LAYOUT: overlay-look creates=1 disposals=0
+12-11 19:08:44.115  5572  5630 I SplatKit: 2.0 fps, gpu 31.4 ms, sort 1.5 ms, cull 13.1 ms, select 0.0 ms, 80816 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.77 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:46.139  5572  5630 I SplatKit: 0.0 fps, gpu 31.4 ms, sort 1.5 ms, cull 13.1 ms, select 0.0 ms, 80816 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.77 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:47.380  5572  5572 I SPLAT_LAYOUT: overlay-forward creates=1 disposals=0
+12-11 19:08:48.687  5572  5630 I SplatKit: 39.4 fps, gpu 15.2 ms, sort 0.4 ms, cull 6.8 ms, select 0.0 ms, 34943 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.42 pitch 0.16, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:48.796  5572  5572 I SPLAT_LAYOUT: explore-drag-ended creates=1 disposals=0
+12-11 19:08:50.713  5572  5630 I SplatKit: 0.0 fps, gpu 14.8 ms, sort 0.4 ms, cull 6.8 ms, select 0.0 ms, 36586 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:51.398  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:08:55.044  5572  5630 I SplatKit: Swapchain 404x640, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:08:55.044  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:08:55.090  5572  5572 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 19:08:55.285  5572  5630 I SplatKit: 2.0 fps, gpu 18.1 ms, sort 0.7 ms, cull 13.0 ms, select 0.0 ms, 36320 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:57.315  5572  5630 I SplatKit: 0.0 fps, gpu 18.1 ms, sort 0.7 ms, cull 13.0 ms, select 0.0 ms, 36320 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:08:58.392  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:02.127  5572  5630 I SplatKit: Swapchain 809x1280, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:09:02.127  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:09:02.170  5572  5572 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 19:09:02.394  5572  5630 I SplatKit: 2.0 fps, gpu 26.5 ms, sort 0.9 ms, cull 13.0 ms, select 0.0 ms, 36586 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:04.427  5572  5630 I SplatKit: 0.0 fps, gpu 26.5 ms, sort 0.9 ms, cull 13.0 ms, select 0.0 ms, 36586 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:05.514  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:09.036  5572  5572 I SPLAT_LAYOUT: layout-switched creates=1 disposals=0
+12-11 19:09:09.041  5572  5630 I SplatKit: Swapchain 960x761, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:09:09.041  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:09:09.056  5572  5572 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 19:09:09.509  5572  5630 I SplatKit: 2.0 fps, gpu 25.8 ms, sort 1.5 ms, cull 13.1 ms, select 0.0 ms, 88959 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:11.541  5572  5630 I SplatKit: 0.0 fps, gpu 25.8 ms, sort 1.5 ms, cull 13.1 ms, select 0.0 ms, 88959 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.33 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:12.537  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:15.945  5572  5572 I SPLAT_LAYOUT: exploration-activated creates=1 disposals=0
+12-11 19:09:19.496  5572  5572 I SPLAT_LAYOUT: overlay-look creates=1 disposals=0
+12-11 19:09:19.670  5572  5630 I SplatKit: 2.0 fps, gpu 24.9 ms, sort 1.3 ms, cull 13.0 ms, select 0.0 ms, 80637 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.53 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:21.702  5572  5630 I SplatKit: 0.0 fps, gpu 24.9 ms, sort 1.3 ms, cull 13.0 ms, select 0.0 ms, 80637 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.53 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:23.099  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:26.775  5572  5572 I SPLAT_LAYOUT: layout-switched creates=1 disposals=0
+12-11 19:09:26.788  5572  5630 I SplatKit: Swapchain 809x1280, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:09:26.788  5572  5630 I SplatKit: pipelines for format 37
+12-11 19:09:26.815  5572  5630 I SplatKit: 1.8 fps, gpu 24.9 ms, sort 1.3 ms, cull 13.0 ms, select 0.0 ms, 80637 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.53 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:26.817  5572  5572 I SPLAT_LAYOUT: layout-resized creates=1 disposals=0
+12-11 19:09:28.849  5572  5630 I SplatKit: 0.0 fps, gpu 25.7 ms, sort 0.9 ms, cull 12.9 ms, select 0.0 ms, 39015 drawn of 1000000 selected of 1000000, pos 4.75 1.50 -2.95, yaw 1.53 pitch 0.20, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:09:30.370  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:31.480  5572  5572 I SPLAT_LAYOUT: activity-pausing creates=1 disposals=0
+12-11 19:09:31.514  5572  5572 I SPLAT_LAYOUT: activity-paused creates=1 disposals=0
+12-11 19:09:34.086  5572  5572 I SPLAT_LAYOUT: activity-resumed creates=1 disposals=0
+12-11 19:09:39.970  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=0
+12-11 19:09:44.245  5572  5572 I SPLAT_LAYOUT: before-dispose creates=1 disposals=0
+12-11 19:09:44.248  5572  5572 I SPLAT_TEXTURE: surface-texture released id=0 loads=1 attachments=6 cleanups=6 consumed=722
+12-11 19:09:44.296  5572  5572 I SPLAT_LAYOUT: disposed creates=1 disposals=1
+12-11 19:09:44.329  5572  5572 I SPLAT_LAYOUT: viewer-removed creates=1 disposals=1
+12-11 19:09:50.867  5572  5572 I SPLAT_LAYOUT: snapshot creates=1 disposals=1
+12-11 19:09:54.922  5572  6991 I SplatKit: validation layers: off
+12-11 19:09:54.942  5572  6991 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:09:54.942  5572  6991 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:09:54.942  5572  6991 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:09:54.950  5572  6991 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:09:54.950  5572  6991 I SplatKit: pipelines for format 37
+12-11 19:09:54.958  5572  5572 I SPLAT_TEXTURE: surface-texture created id=1 size=960x640
+12-11 19:09:54.973  5572  5572 I SPLAT_LAYOUT: created creates=2 disposals=1
+12-11 19:09:54.991  5572  6991 I SplatKit: Swapchain 809x1280, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:09:54.991  5572  6991 I SplatKit: pipelines for format 37
+12-11 19:09:55.011  5572  5572 I SPLAT_LAYOUT: viewer-created creates=2 disposals=1
+12-11 19:09:55.034  5572  5572 I SPLAT_LAYOUT: layout-resized creates=2 disposals=1
+12-11 19:09:55.406  5572  6993 I SplatKit: decoded 1000000 splats in 292 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 70 ms
+12-11 19:09:55.456  5572  6991 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:09:55.521  5572  6991 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:09:55.521  5572  6991 I SplatKit: uploaded 1000000 splats in 105 ms, sh degree 0
+12-11 19:09:57.058  5572  6991 I SplatKit: 0.0 fps, gpu 30.3 ms, sort 1.3 ms, cull 13.1 ms, select 0.0 ms, 69189 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:10:03.563  5572  5572 I SPLAT_LAYOUT: snapshot creates=2 disposals=1
+12-11 19:10:06.917  5572  5572 I SPLAT_LAYOUT: before-dispose creates=2 disposals=1
+12-11 19:10:06.921  5572  5572 I SPLAT_TEXTURE: surface-texture released id=1 loads=1 attachments=2 cleanups=2 consumed=87
+12-11 19:10:06.959  5572  5572 I SPLAT_LAYOUT: disposed creates=2 disposals=2
+12-11 19:10:06.986  5572  5572 I SPLAT_LAYOUT: viewer-removed creates=2 disposals=2
+12-11 19:10:13.345  5572  5572 I SPLAT_LAYOUT: snapshot creates=2 disposals=2
+12-11 19:10:17.211  5572  7301 I SplatKit: validation layers: off
+12-11 19:10:17.220  5572  7301 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:10:17.220  5572  7301 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:10:17.221  5572  7301 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:10:17.227  5572  7301 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:10:17.228  5572  7301 I SplatKit: pipelines for format 37
+12-11 19:10:17.233  5572  5572 I SPLAT_TEXTURE: surface-texture created id=2 size=960x640
+12-11 19:10:17.247  5572  5572 I SPLAT_LAYOUT: created creates=3 disposals=2
+12-11 19:10:17.263  5572  7301 I SplatKit: Swapchain 809x1280, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:10:17.263  5572  7301 I SplatKit: pipelines for format 37
+12-11 19:10:17.283  5572  5572 I SPLAT_LAYOUT: viewer-created creates=3 disposals=2
+12-11 19:10:17.313  5572  5572 I SPLAT_LAYOUT: layout-resized creates=3 disposals=2
+12-11 19:10:17.705  5572  7303 I SplatKit: decoded 1000000 splats in 296 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 84 ms
+12-11 19:10:17.797  5572  7301 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:10:17.862  5572  7301 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:10:17.862  5572  7301 I SplatKit: uploaded 1000000 splats in 143 ms, sh degree 0
+12-11 19:10:19.396  5572  7301 I SplatKit: 0.0 fps, gpu 31.0 ms, sort 1.2 ms, cull 13.1 ms, select 0.0 ms, 69189 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:10:25.635  5572  5572 I SPLAT_LAYOUT: snapshot creates=3 disposals=2
+12-11 19:10:29.207  5572  5572 I SPLAT_LAYOUT: before-dispose creates=3 disposals=2
+12-11 19:10:29.213  5572  5572 I SPLAT_TEXTURE: surface-texture released id=2 loads=1 attachments=2 cleanups=2 consumed=89
+12-11 19:10:29.257  5572  5572 I SPLAT_LAYOUT: disposed creates=3 disposals=3
+12-11 19:10:29.281  5572  5572 I SPLAT_LAYOUT: viewer-removed creates=3 disposals=3
+12-11 19:10:35.571  5572  5572 I SPLAT_LAYOUT: snapshot creates=3 disposals=3
+12-11 19:10:39.369  5572  7904 I SplatKit: validation layers: off
+12-11 19:10:39.379  5572  7904 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:10:39.379  5572  7904 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:10:39.379  5572  7904 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:10:39.386  5572  7904 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:10:39.386  5572  7904 I SplatKit: pipelines for format 37
+12-11 19:10:39.397  5572  5572 I SPLAT_TEXTURE: surface-texture created id=3 size=960x640
+12-11 19:10:39.408  5572  5572 I SPLAT_LAYOUT: created creates=4 disposals=3
+12-11 19:10:39.425  5572  5572 I SPLAT_LAYOUT: viewer-created creates=4 disposals=3
+12-11 19:10:39.455  5572  7904 I SplatKit: Swapchain 809x1280, 0 quarter turns, 3 images, format 37, present mode 2
+12-11 19:10:39.455  5572  7904 I SplatKit: pipelines for format 37
+12-11 19:10:39.473  5572  5572 I SPLAT_LAYOUT: layout-resized creates=4 disposals=3
+12-11 19:10:39.830  5572  7912 I SplatKit: decoded 1000000 splats in 309 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 71 ms
+12-11 19:10:39.950  5572  7904 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:10:40.095  5572  7904 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:10:40.095  5572  7904 I SplatKit: uploaded 1000000 splats in 261 ms, sh degree 0
+12-11 19:10:41.628  5572  7904 I SplatKit: 0.0 fps, gpu 29.6 ms, sort 1.2 ms, cull 13.1 ms, select 0.0 ms, 69189 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:10:47.853  5572  5572 I SPLAT_LAYOUT: snapshot creates=4 disposals=3
+12-11 19:10:51.496  5572  5572 I SPLAT_LAYOUT: before-dispose creates=4 disposals=3
+12-11 19:10:51.503  5572  5572 I SPLAT_TEXTURE: surface-texture released id=3 loads=1 attachments=2 cleanups=2 consumed=91
+12-11 19:10:51.546  5572  5572 I SPLAT_LAYOUT: disposed creates=4 disposals=4
+12-11 19:10:51.575  5572  5572 I SPLAT_LAYOUT: viewer-removed creates=4 disposals=4
+12-11 19:10:57.792  5572  5572 I SPLAT_LAYOUT: snapshot creates=4 disposals=4

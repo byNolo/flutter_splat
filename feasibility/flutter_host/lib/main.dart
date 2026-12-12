@@ -28,6 +28,8 @@ Future<void> main() async {
               viewportWidth: (config?['viewportWidth'] as int?) ?? 960,
               viewportHeight: (config?['viewportHeight'] as int?) ?? 640,
               texture: config?['texture'] == true,
+              textureBackend:
+                  config?['textureBackend'] as String? ?? 'image-reader',
               textureChecks: config?['textureChecks'] == true,
             ),
     ),
@@ -45,6 +47,7 @@ class ComparisonPage extends StatefulWidget {
     this.viewportWidth = 960,
     this.viewportHeight = 640,
     this.texture = false,
+    this.textureBackend = 'image-reader',
     this.textureChecks = false,
   });
   final bool autorun;
@@ -55,6 +58,7 @@ class ComparisonPage extends StatefulWidget {
   final int viewportWidth;
   final int viewportHeight;
   final bool texture;
+  final String textureBackend;
   final bool textureChecks;
   @override
   State<ComparisonPage> createState() => _ComparisonPageState();
@@ -188,7 +192,9 @@ class _ComparisonPageState extends State<ComparisonPage> {
       ),
       Text(
         'Native SplatKit · ${widget.texture
-            ? "SurfaceProducer texture"
+            ? widget.textureBackend == 'surface-texture'
+                  ? "SurfaceTexture texture"
+                  : "SurfaceProducer texture"
             : widget.hcpp
             ? "HCPP"
             : "hybrid composition"}\n$width × $height physical pixels · 60 fps cap',

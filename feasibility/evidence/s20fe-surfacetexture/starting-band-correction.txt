@@ -1,0 +1,1 @@
+Initial cold native run retained separately. Cooling was interrupted between runs; no measured run was interrupted. Accepted batch restarts at a reproducible <=27.0C / thermal0 band, then uses first native running temperature +0.3C upper limit.

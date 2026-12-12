@@ -1,0 +1,26 @@
+"thread","slice","parent","grandparent","n","mean_ms","total_ms"
+"at_flutter_host","waitForever","","",436,33.412000,14567.810000
+"SplatKitRender","QueuePresentKHR","SplatKit submit and present","SplatKit frame",437,19.483000,8514.280000
+"SplatKitRender","queueBuffer","QueuePresentKHR","SplatKit submit and present",437,19.368000,8463.700000
+"SplatKitRender","queueBuffer","queueBuffer","QueuePresentKHR",437,19.161000,8373.260000
+"SplatKitRender","SplatKit wait for frame slot","SplatKit frame","animation",437,0.826000,361.180000
+"1.raster","queueBuffer","eglSwapBuffers","",269,0.596000,160.310000
+"1.raster","queueBuffer","queueBuffer","eglSwapBuffers",269,0.443000,119.180000
+"SplatKitRender","AcquireNextImageKHR","SplatKit wait for frame slot","SplatKit frame",437,0.220000,96.280000
+"GPU completion","waitForever","waiting for GPU completion 442","",1,39.595000,39.600000
+"GPU completion","waitForever","waiting for GPU completion 445","",1,39.441000,39.440000
+"GPU completion","waitForever","waiting for GPU completion 2","",1,39.234000,39.230000
+"GPU completion","waitForever","waiting for GPU completion 450","",1,39.084000,39.080000
+"GPU completion","waitForever","waiting for GPU completion 0","",1,39.022000,39.020000
+"GPU completion","waitForever","waiting for GPU completion 433","",1,38.657000,38.660000
+"GPU completion","waitForever","waiting for GPU completion 446","",1,38.650000,38.650000
+"GPU completion","waitForever","waiting for GPU completion 461","",1,38.186000,38.190000
+"GPU completion","waitForever","waiting for GPU completion 427","",1,38.122000,38.120000
+"GPU completion","waitForever","waiting for GPU completion 437","",1,38.041000,38.040000
+"GPU completion","waitForever","waiting for GPU completion 431","",1,37.879000,37.880000
+"GPU completion","waitForever","waiting for GPU completion 7","",1,37.862000,37.860000
+"GPU completion","waitForever","waiting for GPU completion 457","",1,37.829000,37.830000
+"GPU completion","waitForever","waiting for GPU completion 439","",1,37.768000,37.770000
+"GPU completion","waitForever","waiting for GPU completion 455","",1,37.650000,37.650000
+"GPU completion","waitForever","waiting for GPU completion 421","",1,37.560000,37.560000
+"GPU completion","waitForever","waiting for GPU completion 430","",1,37.553000,37.550000

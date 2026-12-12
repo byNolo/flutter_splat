@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "base_commit": "dd694203d2f8280c1a252fea30646a4a68b95019",
+  "apk_sha256": "c44981e6c015ddca3197b05c5c47cfef1f0230735cd8bea396f52b7daa597694",
+  "device": "SM-G781W / Adreno 650 / Android 13 API33",
+  "flutter_revision": "abaf9c523780a608bd46686fd5e53740a07077f8",
+  "splatkit_revision": "9cb3c047664419a062f21f65e147184c48f330d4",
+  "trace_processor": "Perfetto v59.1-1e9c61e98, official windows-amd64 prebuilt under Windows ARM64 emulation",
+  "trace_processor_sha256": "3acc5aca1c764541033a82ba3bb0a47524b5c3c0aa194eea8d9a7b0cdb346bdc",
+  "capture": "Stock on-device Perfetto v25, 20-second captures beginning about seven seconds after each fresh 40-second run; overlays enabled, no recording/screenshots/input.",
+  "traces": {
+    "texture": {
+      "ignored_local_path": "feasibility/results/s20fe-sync/texture.perfetto-trace",
+      "bytes": 21287872,
+      "sha256": "e042da7373d9ef3c543a608fde55900f3207cb3a61fd322f00374d0750826ff4"
+    },
+    "platform": {
+      "ignored_local_path": "feasibility/results/s20fe-sync/platform.perfetto-trace",
+      "bytes": 31626001,
+      "sha256": "3706650b4eee3019a9e78c828b0806edb68f67dd21385c05531d7c48f9ad0470"
+    }
+  },
+  "limitations": "Single diagnostic pair; overhead from tracing. No GPU hardware execution counters or Java/native stack samples. Platform-view actual height639 vs texture640. AOSP Android13 sources are reference code, not symbolized Samsung firmware.",
+  "restore": "Original USB stay-awake 0 restored; app stopped; task-owned device trace/config files removed."
+}

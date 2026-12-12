@@ -1,0 +1,1 @@
+SELECT p.pid,t.tid,t.name,COUNT(*) AS main_thread_slices FROM slice s JOIN thread_track tr ON tr.id=s.track_id JOIN thread t USING(utid) JOIN process p USING(upid) WHERE (p.name LIKE '%splat_flutter%' OR p.cmdline LIKE '%splat_flutter%') AND t.tid=p.pid GROUP BY t.utid;

@@ -1,0 +1,26 @@
+"thread","slice","parent","grandparent","n","mean_ms","total_ms"
+"SplatKitRender","QueuePresentKHR","SplatKit submit and present","SplatKit frame",756,9.619000,7271.950000
+"SplatKitRender","queueBuffer","QueuePresentKHR","SplatKit submit and present",757,9.544000,7224.750000
+"SplatKitRender","queueBuffer","queueBuffer","QueuePresentKHR",757,9.342000,7071.650000
+"SplatKitRender","waitForever","queueBuffer","queueBuffer",757,8.784000,6649.680000
+"at_flutter_host","waitForever","","",40,14.315000,572.610000
+"SplatKitRender","SplatKit wait for frame slot","SplatKit frame","animation",756,0.493000,372.490000
+"SplatKitRender","AcquireNextImageKHR","SplatKit wait for frame slot","SplatKit frame",756,0.215000,162.910000
+"GPU completion","waitForever","waiting for GPU completion 128","",1,30.552000,30.550000
+"GPU completion","waitForever","waiting for GPU completion 28","",1,30.391000,30.390000
+"GPU completion","waitForever","waiting for GPU completion 110","",1,30.198000,30.200000
+"GPU completion","waitForever","waiting for GPU completion 35","",1,30.055000,30.060000
+"GPU completion","waitForever","waiting for GPU completion 242","",1,29.601000,29.600000
+"GPU completion","waitForever","waiting for GPU completion 100","",1,29.579000,29.580000
+"GPU completion","waitForever","waiting for GPU completion 546","",1,29.564000,29.560000
+"GPU completion","waitForever","waiting for GPU completion 116","",1,29.427000,29.430000
+"GPU completion","waitForever","waiting for GPU completion 31","",1,29.173000,29.170000
+"GPU completion","waitForever","waiting for GPU completion 260","",1,28.968000,28.970000
+"GPU completion","waitForever","waiting for GPU completion 27","",1,28.865000,28.870000
+"GPU completion","waitForever","waiting for GPU completion 259","",1,28.855000,28.850000
+"GPU completion","waitForever","waiting for GPU completion 47","",1,28.837000,28.840000
+"GPU completion","waitForever","waiting for GPU completion 37","",1,28.808000,28.810000
+"GPU completion","waitForever","waiting for GPU completion 245","",1,28.772000,28.770000
+"GPU completion","waitForever","waiting for GPU completion 38","",1,28.742000,28.740000
+"GPU completion","waitForever","waiting for GPU completion 43","",1,28.695000,28.700000
+"GPU completion","waitForever","waiting for GPU completion 39","",1,28.658000,28.660000

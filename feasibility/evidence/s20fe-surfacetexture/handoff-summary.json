@@ -1,0 +1,35 @@
+{
+  "trace-image-reader": {
+    "main_wait_count": 431,
+    "main_wait_total_ms": 14389.58,
+    "native_present_mean_ms": 18.881,
+    "negative_timestamp_drops": 3,
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "diagnostic_only": true
+  },
+  "trace-surface-texture": {
+    "main_wait_count": 0,
+    "main_wait_total_ms": 0.0,
+    "native_present_mean_ms": 9.308,
+    "negative_timestamp_drops": 3,
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "diagnostic_only": true
+  },
+  "trace-platform-view": {
+    "main_wait_count": 80,
+    "main_wait_total_ms": 538.06,
+    "native_present_mean_ms": 9.944,
+    "negative_timestamp_drops": 18,
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "diagnostic_only": true
+  }
+}

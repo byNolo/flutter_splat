@@ -10,7 +10,6 @@ import com.splatkit.LensSettings
 import com.splatkit.SplatStats
 import com.splatkit.SplatSurfaceView
 import com.splatkit.engine.RenderThread
-import dev.bynolo.feasibility.SplatOutput
 import io.flutter.view.TextureRegistry
 import org.json.JSONObject
 import java.io.File
@@ -25,10 +24,10 @@ class TextureSplatOutput(
     registry: TextureRegistry,
     initialWidth: Int,
     initialHeight: Int,
-) : SplatOutput {
+) : FlutterTextureOutput {
     private val thread = RenderThread(activity.cacheDir.absolutePath)
     private val producer = registry.createSurfaceProducer(TextureRegistry.SurfaceLifecycle.resetInBackground)
-    val textureId: Long get() = producer.id()
+    override val textureId: Long get() = producer.id()
     override val width get() = producer.width
     override val height get() = producer.height
     override val gpuDescription get() = thread.gpuDescription
@@ -78,7 +77,7 @@ class TextureSplatOutput(
         Log.i("SPLAT_TEXTURE", "detached cleanups=$cleanups loads=$loads")
     }
 
-    fun resize(width: Int, height: Int) {
+    override fun resize(width: Int, height: Int) {
         check(!released)
         require(width in 160..960 && height in 160..1280)
         detach()

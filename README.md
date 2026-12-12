@@ -6,7 +6,7 @@ control, and optional Flutter navigation controls.
 
 **Status: Android feasibility work.** This repository contains prototype hosts,
 reproduction scripts, and retained benchmark evidence. It is not yet a reusable
-Flutter package or stable public API; iOS implementation is still pending.
+Flutter package or stable public API; physical iOS qualification is still pending.
 
 The experiments use the same SPZ file, SplatKit `0.1.0-beta.4`, physical viewport,
 camera route, and renderer settings in two separately installed apps:
@@ -35,6 +35,10 @@ evidence, not sustained performance qualification or an architecture commitment.
 - [Licensed Residence replacement and preparation](feasibility/evidence/residence-preparation/README.md)
 - [Deterministic Residence route and native doorway validation](feasibility/evidence/s24fe-residence-route/README.md)
 - [Five-minute Residence native / Flutter texture baseline](feasibility/evidence/s24fe-residence-five-minute/README.md)
+- [S20 FE exploratory Residence comparison](feasibility/evidence/s20fe-residence-five-minute/README.md)
+- [S20 FE backend and output-path investigation](feasibility/evidence/s20fe-backend/README.md)
+- [S20 FE texture synchronization traces](feasibility/evidence/s20fe-sync/README.md)
+- [Final S20 FE SurfaceTexture experiment](feasibility/evidence/s20fe-surfacetexture/README.md)
 - [Residence Flutter layouts, gestures and lifecycle](feasibility/evidence/s24fe-residence-layout/README.md)
 - [Texture API and maintenance assessment](feasibility/native-texture-assessment.md)
 

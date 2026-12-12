@@ -20,12 +20,13 @@ import android.os.Build
 
 class MainActivity : FlutterActivity() {
     private var run: SplatRun? = null
-    private var textureOutput: TextureSplatOutput? = null
+    private var textureOutput: FlutterTextureOutput? = null
     private var resumed = false
     private val layoutEvents = JSONArray()
     private var creates = 0
     private var disposals = 0
     private val layoutChecks get() = intent.getBooleanExtra("layout_checks", false)
+    private val textureBackend get() = intent.getStringExtra("texture_backend") ?: "image-reader"
     private fun layoutEvent(label: String, ui: Map<*, *>? = null) {
         if (!layoutChecks) return
         layoutEvents.put(JSONObject().apply {
@@ -62,6 +63,7 @@ class MainActivity : FlutterActivity() {
                     "viewportWidth" to intent.getIntExtra("viewport_width", 960),
                     "viewportHeight" to intent.getIntExtra("viewport_height", 640),
                     "texture" to intent.getBooleanExtra("texture", false),
+                    "textureBackend" to textureBackend,
                     "textureChecks" to intent.getBooleanExtra("texture_checks", false),
                     "layoutChecks" to layoutChecks,
                 ))
@@ -73,12 +75,19 @@ class MainActivity : FlutterActivity() {
                             val width = intent.getIntExtra("viewport_width", 960)
                             val height = intent.getIntExtra("viewport_height", 640)
                             val overlay = if (intent.getBooleanExtra("overlay", false)) "-overlay" else ""
-                            val session = SplatRun(this, "flutter-release-texture$overlay", intent.getIntExtra("duration_seconds", 600),
+                            require(textureBackend in setOf("image-reader", "surface-texture"))
+                            val backend = if (textureBackend == "surface-texture") "-surface-texture" else ""
+                            val session = SplatRun(this, "flutter-release-texture$backend$overlay", intent.getIntExtra("duration_seconds", 600),
                                 intent.getStringExtra("run_id") ?: UUID.randomUUID().toString(), width, height,
                                 benchmarkCase = intent.getStringExtra("benchmark_case") ?: "apartment",
                                 layoutChecks = layoutChecks,
                                 inspectionPose = if (layoutChecks) doubleArrayOf(5.0, 1.5, -3.0, 1.57, 0.0) else null,
-                                outputFactory = { TextureSplatOutput(this, flutterEngine.renderer, width, height).also { textureOutput = it } }) {
+                                outputFactory = {
+                                    (if (textureBackend == "surface-texture")
+                                        SurfaceTextureSplatOutput(this, flutterEngine.renderer, width, height)
+                                    else TextureSplatOutput(this, flutterEngine.renderer, width, height))
+                                        .also { textureOutput = it }
+                                }) {
                                 state -> channel.invokeMethod("status", state)
                             }
                             run = session
