@@ -1,0 +1,35 @@
+--------- beginning of main
+12-11 19:30:19.148 18487 18509 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-11 19:30:19.155 18487 18509 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-11 19:30:19.261 18487 18525 I SplatKit: validation layers: off
+12-11 19:30:19.265 18487 18525 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:30:19.265 18487 18525 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:30:19.265 18487 18525 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:30:19.270 18487 18525 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:30:19.270 18487 18525 I SplatKit: pipelines for format 37
+12-11 19:30:19.274 18487 18487 I SPLAT_TEXTURE: surface-texture created id=0 size=960x640
+12-11 19:30:19.620 18487 18534 I SplatKit: decoded 1000000 splats in 242 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 53 ms
+12-11 19:30:19.668 18487 18525 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:30:19.720 18487 18525 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:30:19.720 18487 18525 I SplatKit: uploaded 1000000 splats in 96 ms, sh degree 0
+12-11 19:30:21.317 18487 18525 I SplatKit: 0.0 fps, gpu 27.5 ms, sort 1.9 ms, cull 13.2 ms, select 0.0 ms, 136288 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:23.353 18487 18525 I SplatKit: 57.1 fps, gpu 15.8 ms, sort 1.2 ms, cull 6.9 ms, select 0.0 ms, 136288 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:25.384 18487 18525 I SplatKit: 55.1 fps, gpu 17.2 ms, sort 1.6 ms, cull 7.1 ms, select 0.0 ms, 200368 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 0.13 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:27.420 18487 18525 I SplatKit: 35.4 fps, gpu 28.1 ms, sort 3.8 ms, cull 7.5 ms, select 0.0 ms, 449459 drawn of 1000000 selected of 1000000, pos 5.03 1.50 -3.02, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:29.486 18487 18525 I SplatKit: 33.5 fps, gpu 29.1 ms, sort 3.6 ms, cull 7.4 ms, select 0.0 ms, 415499 drawn of 1000000 selected of 1000000, pos 5.54 1.50 -3.30, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:31.537 18487 18525 I SplatKit: 35.5 fps, gpu 27.6 ms, sort 3.2 ms, cull 7.3 ms, select 0.0 ms, 364779 drawn of 1000000 selected of 1000000, pos 6.38 1.50 -3.78, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:33.616 18487 18525 I SplatKit: 36.2 fps, gpu 26.3 ms, sort 2.8 ms, cull 7.2 ms, select 0.0 ms, 312903 drawn of 1000000 selected of 1000000, pos 7.28 1.50 -4.29, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:35.670 18487 18525 I SplatKit: 39.4 fps, gpu 25.2 ms, sort 2.3 ms, cull 7.2 ms, select 0.0 ms, 268870 drawn of 1000000 selected of 1000000, pos 7.90 1.50 -4.64, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:37.699 18487 18525 I SplatKit: 39.4 fps, gpu 24.8 ms, sort 2.4 ms, cull 7.2 ms, select 0.0 ms, 270844 drawn of 1000000 selected of 1000000, pos 8.00 1.50 -4.70, yaw -1.17 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:39.742 18487 18525 I SplatKit: 35.5 fps, gpu 27.3 ms, sort 2.6 ms, cull 7.2 ms, select 0.0 ms, 303431 drawn of 1000000 selected of 1000000, pos 8.00 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:41.776 18487 18525 I SplatKit: 37.4 fps, gpu 26.4 ms, sort 2.4 ms, cull 7.2 ms, select 0.0 ms, 284781 drawn of 1000000 selected of 1000000, pos 8.33 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:43.820 18487 18525 I SplatKit: 39.4 fps, gpu 23.6 ms, sort 1.9 ms, cull 7.4 ms, select 0.0 ms, 226317 drawn of 1000000 selected of 1000000, pos 9.18 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:45.854 18487 18525 I SplatKit: 45.3 fps, gpu 20.0 ms, sort 1.3 ms, cull 7.2 ms, select 0.0 ms, 153782 drawn of 1000000 selected of 1000000, pos 10.28 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:47.881 18487 18525 I SplatKit: 49.2 fps, gpu 15.9 ms, sort 0.8 ms, cull 6.8 ms, select 0.0 ms, 92965 drawn of 1000000 selected of 1000000, pos 11.38 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:49.910 18487 18525 I SplatKit: 53.2 fps, gpu 15.6 ms, sort 0.7 ms, cull 6.8 ms, select 0.0 ms, 64313 drawn of 1000000 selected of 1000000, pos 12.20 1.50 -4.70, yaw -1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:51.934 18487 18525 I SplatKit: 51.2 fps, gpu 16.3 ms, sort 0.6 ms, cull 6.7 ms, select 0.0 ms, 55586 drawn of 1000000 selected of 1000000, pos 12.50 1.50 -4.70, yaw -1.58 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:53.972 18487 18525 I SplatKit: 55.2 fps, gpu 14.1 ms, sort 0.6 ms, cull 7.0 ms, select 0.0 ms, 59484 drawn of 1000000 selected of 1000000, pos 12.50 1.50 -4.70, yaw -2.33 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:56.005 18487 18525 I SplatKit: 51.2 fps, gpu 14.6 ms, sort 0.7 ms, cull 6.8 ms, select 0.0 ms, 68355 drawn of 1000000 selected of 1000000, pos 12.60 1.50 -4.57, yaw -2.50 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:30:58.026 18487 18525 I SplatKit: 55.1 fps, gpu 15.3 ms, sort 0.6 ms, cull 9.2 ms, select 0.0 ms, 46808 drawn of 1000000 selected of 1000000, pos 13.00 1.50 -4.03, yaw -2.50 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:31:00.065 18487 18525 I SplatKit: 51.2 fps, gpu 13.2 ms, sort 0.5 ms, cull 8.0 ms, select 0.0 ms, 34568 drawn of 1000000 selected of 1000000, pos 13.36 1.50 -3.55, yaw -2.50 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:31:01.814 18487 18487 I SPLAT_BENCH: flutter-release-texture-surface-texture-overlay complete s20fe-st-trace-trace-surface-texture-2a4eae2b /storage/emulated/0/Android/data/dev.bynolo.splat_flutter_host/files/results/result.json

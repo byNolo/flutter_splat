@@ -1,0 +1,1960 @@
+{
+  "run_id": "s20fe-surfacetexture-functional",
+  "functional_only": true,
+  "device_model": "SM-G781W",
+  "android_api": 33,
+  "events": [
+    {
+      "event": "activity-resumed",
+      "elapsed_ms": 21524609,
+      "creates": 0,
+      "disposals": 0,
+      "pss_kb": 50092,
+      "session": null
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 21524749,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 93295,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 0,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": false,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 21524790,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 131338,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 3,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21524804,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 133395,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 4,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21533814,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 228865,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 30,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "overlay-look",
+      "elapsed_ms": 21537426,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 233545,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 1,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.7700001,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 76,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "overlay-look",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "overlay-forward",
+      "elapsed_ms": 21540737,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 234487,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 1,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.7700001,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 119,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "overlay-forward",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "explore-drag-ended",
+      "elapsed_ms": 21542175,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 237089,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 180,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "explore-drag-ended",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21544778,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 237493,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 188,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21548443,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 220438,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 404,
+        "height_px": 640,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 3,
+          "surface_cleanups": 2,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 235,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 640,
+        "visible": true,
+        "compact": true,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 404,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21551758,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 213383,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 404,
+        "height_px": 640,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 3,
+          "surface_cleanups": 2,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 277,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 640,
+        "visible": true,
+        "compact": true,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 404,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21555528,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 222627,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 322,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21558865,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 226083,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 361,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-switched",
+      "elapsed_ms": 21562413,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 227432,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 4,
+          "surface_cleanups": 3,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 404,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "layout-switched",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21562436,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 224647,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 404,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "layout-resized",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21565892,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 222420,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 447,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": false,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "exploration-activated",
+      "elapsed_ms": 21569297,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 223585,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 759,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.330001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 490,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "exploration-activated",
+        "look_taps": 1,
+        "embedded": true
+      }
+    },
+    {
+      "event": "overlay-look",
+      "elapsed_ms": 21572875,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 224611,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 507,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "overlay-look",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21576451,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 227907,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 551,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 761,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": true
+      }
+    },
+    {
+      "event": "layout-switched",
+      "elapsed_ms": 21580132,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 228783,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 960,
+        "height_px": 761,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 5,
+          "surface_cleanups": 4,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 595,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-switched",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21580189,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 229327,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 595,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21583726,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 231687,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 632,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "activity-pausing",
+      "elapsed_ms": 21584851,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 232143,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 669,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "activity-paused",
+      "elapsed_ms": 21584872,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 232367,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 669,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": false,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "activity-resumed",
+      "elapsed_ms": 21587457,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 170391,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 670,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21593326,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 207333,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 680,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 21597601,
+      "creates": 1,
+      "disposals": 0,
+      "pss_kb": 231033,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 760,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          4.754944,
+          1.5,
+          -2.9505277
+        ],
+        "yaw": 1.530001,
+        "pitch": 0.19999973,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 0,
+          "surface_attachments": 6,
+          "surface_cleanups": 5,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 722,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 21597640,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 186677,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 21597702,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 149577,
+      "session": null,
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-removed",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21604224,
+      "creates": 1,
+      "disposals": 1,
+      "pss_kb": 150092,
+      "session": null,
+      "ui": {
+        "drag_updates": 758,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 2,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 21608349,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 159723,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 1,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 0,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": false,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 21608389,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 165375,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 2,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21608411,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 165723,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 2,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21616913,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 242758,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 45,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 21620272,
+      "creates": 2,
+      "disposals": 1,
+      "pss_kb": 238584,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 1,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 87,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 21620312,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 186660,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 21620362,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 149560,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21626706,
+      "creates": 2,
+      "disposals": 2,
+      "pss_kb": 150001,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 21630624,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 156869,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 2,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 0,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": false,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 21630659,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 164465,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 1,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21630686,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 164669,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 2,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21638990,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 241057,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 46,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 21642561,
+      "creates": 3,
+      "disposals": 2,
+      "pss_kb": 242021,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 2,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 89,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 21642604,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 185717,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 21642659,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 148377,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21648930,
+      "creates": 3,
+      "disposals": 3,
+      "pss_kb": 146875,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "created",
+      "elapsed_ms": 21652788,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 151477,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "idle",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 3,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 0,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": false,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "viewer-created",
+      "elapsed_ms": 21652805,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 151981,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": null,
+        "phase": "verifying",
+        "scene_load_requests": 0,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 960,
+        "height_px": 640,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 3,
+          "surface_attachments": 1,
+          "surface_cleanups": 0,
+          "scene_load_requests": 0,
+          "consumption_callbacks": 0,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 640,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 960,
+        "label": "viewer-created",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "layout-resized",
+      "elapsed_ms": 21652850,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 159238,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "loading",
+        "scene_load_requests": 1,
+        "loaded_splats": 0,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 1,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "layout-resized",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21661210,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 232928,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 48,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      },
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": true,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "before-dispose",
+      "elapsed_ms": 21664848,
+      "creates": 4,
+      "disposals": 3,
+      "pss_kb": 233684,
+      "session": {
+        "case_id": "residence-room-route-v1-inspection",
+        "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+        "phase": "interactive",
+        "scene_load_requests": 1,
+        "loaded_splats": 1000000,
+        "manual_look_events": 0,
+        "width_px": 809,
+        "height_px": 1280,
+        "position": [
+          5,
+          1.5,
+          -3
+        ],
+        "yaw": 1.57,
+        "pitch": 0,
+        "output": {
+          "kind": "flutter-surface-texture",
+          "texture_id": 3,
+          "surface_attachments": 2,
+          "surface_cleanups": 1,
+          "scene_load_requests": 1,
+          "consumption_callbacks": 91,
+          "producer_class": "v7",
+          "attached": true,
+          "resumed": true,
+          "sdk_internal_bridge": true
+        }
+      }
+    },
+    {
+      "event": "disposed",
+      "elapsed_ms": 21664895,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 181812,
+      "session": null
+    },
+    {
+      "event": "viewer-removed",
+      "elapsed_ms": 21664947,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 144736,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "viewer-removed",
+        "look_taps": 0,
+        "embedded": false
+      }
+    },
+    {
+      "event": "snapshot",
+      "elapsed_ms": 21671151,
+      "creates": 4,
+      "disposals": 4,
+      "pss_kb": 144985,
+      "session": null,
+      "ui": {
+        "drag_updates": 0,
+        "render_height": 1280,
+        "visible": false,
+        "compact": false,
+        "scroll_offset": 0,
+        "active": true,
+        "render_width": 809,
+        "label": "snapshot",
+        "look_taps": 0,
+        "embedded": false
+      }
+    }
+  ]
+}

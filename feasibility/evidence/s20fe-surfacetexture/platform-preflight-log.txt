@@ -1,0 +1,23 @@
+--------- beginning of main
+12-11 19:07:30.705  4963  4996 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-11 19:07:30.712  4963  4996 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-11 19:07:31.258  4963  5023 I SplatKit: validation layers: off
+12-11 19:07:31.267  4963  5023 I SplatKit: Vulkan pipeline cache: loaded 121885 B
+12-11 19:07:31.267  4963  5023 I SplatKit: Vulkan device: Adreno (TM) 650, API 1.1.128, driver 0x801f6000
+12-11 19:07:31.267  4963  5023 I SplatKit: Vulkan capabilities: subgroup 64, compute subgroup ops basic vote arithmetic ballot shuffle shuffle_relative, shared memory 32768 B, workgroup invocations 1024, storage buffer range 536870912 B, device-local heap 5901381632 B, float16 arithmetic yes, 16-bit storage yes
+12-11 19:07:31.292  4963  5023 I SplatKit: Swapchain 960x640, 0 quarter turns, 4 images, format 37, present mode 2
+12-11 19:07:31.293  4963  5023 I SplatKit: pipelines for format 37
+12-11 19:07:31.296  4963  4963 I SplatKit: surface changed to 960x640, display rotation 0
+12-11 19:07:31.678  4963  5063 I SplatKit: decoded 1000000 splats in 249 ms, sh degree 0, bounds y [-4.88, 5.83], reordered in 54 ms
+12-11 19:07:31.841  4963  5023 I SplatKit: Vulkan GPU frame: resident 1000000, visible capacity 1000000, LOD 0, radix bits 16
+12-11 19:07:31.945  4963  5023 I SplatKit: Vulkan policy: 16-bit sort keys, 1.00px LOD error, 0 LOD splat limit
+12-11 19:07:31.945  4963  5023 I SplatKit: uploaded 1000000 splats in 256 ms, sh degree 0
+12-11 19:07:33.484  4963  5023 I SplatKit: 0.0 fps, gpu 29.2 ms, sort 2.6 ms, cull 13.3 ms, select 0.0 ms, 136288 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:35.545  4963  5023 I SplatKit: 55.3 fps, gpu 15.5 ms, sort 1.2 ms, cull 6.9 ms, select 0.0 ms, 136288 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 1.57 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:37.571  4963  5023 I SplatKit: 59.1 fps, gpu 16.8 ms, sort 1.7 ms, cull 7.1 ms, select 0.0 ms, 198493 drawn of 1000000 selected of 1000000, pos 5.00 1.50 -3.00, yaw 0.18 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:39.645  4963  5023 I SplatKit: 34.3 fps, gpu 28.2 ms, sort 3.9 ms, cull 7.5 ms, select 0.0 ms, 449566 drawn of 1000000 selected of 1000000, pos 5.03 1.50 -3.02, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:41.717  4963  5023 I SplatKit: 34.3 fps, gpu 28.0 ms, sort 3.6 ms, cull 7.4 ms, select 0.0 ms, 416289 drawn of 1000000 selected of 1000000, pos 5.53 1.50 -3.30, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:43.731  4963  5023 I SplatKit: 35.4 fps, gpu 27.6 ms, sort 3.2 ms, cull 7.3 ms, select 0.0 ms, 365554 drawn of 1000000 selected of 1000000, pos 6.38 1.50 -3.78, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:45.788  4963  5023 I SplatKit: 37.4 fps, gpu 26.3 ms, sort 2.8 ms, cull 7.2 ms, select 0.0 ms, 314845 drawn of 1000000 selected of 1000000, pos 7.25 1.50 -4.28, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:47.824  4963  5023 I SplatKit: 39.4 fps, gpu 25.1 ms, sort 2.3 ms, cull 7.2 ms, select 0.0 ms, 269984 drawn of 1000000 selected of 1000000, pos 7.88 1.50 -4.63, yaw -1.05 pitch 0.00, fly, submitted frames, p95 0.0 ms, 1% low 0.0 fps, 0 dropped
+12-11 19:07:49.039  4963  4963 I SPLAT_BENCH: flutter-release-hybrid-overlay complete 3a2abb7e95674288b5f9c7e00816bacf /storage/emulated/0/Android/data/dev.bynolo.splat_flutter_host/files/results/result.json

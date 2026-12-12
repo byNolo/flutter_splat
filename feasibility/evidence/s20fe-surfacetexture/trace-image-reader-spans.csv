@@ -1,0 +1,11 @@
+"thread","slice","count","total_ms","mean_ms","max_ms"
+"at_flutter_host","waitForever",431,14389.580000,33.386000,39.866000
+"GPU completion","waitForever",561,10513.920000,18.741000,40.462000
+"SplatKitRender","QueuePresentKHR",431,8137.720000,18.881000,73.093000
+"SplatKitRender","SplatKit wait for frame slot",432,410.090000,0.949000,25.359000
+"1.raster","eglSwapBuffers",254,299.260000,1.178000,6.158000
+"SplatKitRender","AcquireNextImageKHR",432,104.400000,0.242000,1.902000
+"SplatKitRender","dequeueBuffer",864,90.190000,0.104000,1.069000
+"1.raster","dequeueBuffer",508,41.300000,0.081000,0.445000
+"SplatKitRender","waitForever",431,23.590000,0.055000,11.566000
+"1.raster","waitForever",254,3.130000,0.012000,0.033000

@@ -1,0 +1,46 @@
+"thread","slice","count","total_ms","mean_ms","max_ms"
+"SplatKitRender","queueBuffer",874,16836.970000,19.264000,85.201000
+"at_flutter_host","waitForever",436,14567.810000,33.412000,40.019000
+"SplatKitRender","animation",688,11361.210000,16.513000,86.861000
+"SplatKitRender","SplatKit frame",688,11212.990000,16.298000,86.753000
+"GPU completion","waitForever",575,10368.950000,18.033000,39.595000
+"SplatKitRender","SplatKit submit and present",437,8622.580000,19.731000,85.496000
+"SplatKitRender","QueuePresentKHR",437,8514.280000,19.483000,85.250000
+"SplatKitRender","SplatKit wait for frame slot",437,361.180000,0.826000,29.371000
+"1.raster","eglSwapBuffers",269,283.550000,1.054000,3.293000
+"1.raster","queueBuffer",538,279.490000,0.520000,2.797000
+"SplatKitRender","SplatKit encode compute",437,208.810000,0.478000,1.971000
+"at_flutter_host","animation",546,155.490000,0.285000,1.672000
+"SplatKitRender","AcquireNextImageKHR",437,96.280000,0.220000,1.461000
+"SplatKitRender","Choreographer#scheduleVsyncLocked",688,96.150000,0.140000,0.856000
+"SplatKitRender","Choreographer#doFrame 921785",1,86.900000,86.896000,86.896000
+"1.raster","onFrameAvailable - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#1(f:0,a:1)",259,85.680000,0.331000,1.515000
+"SplatKitRender","dequeueBuffer",874,81.840000,0.094000,0.852000
+"SplatKitRender","Choreographer#doFrame 921749",1,74.540000,74.540000,74.540000
+"SplatKitRender","Choreographer#doFrame 921677",1,72.910000,72.913000,72.913000
+"at_flutter_host","Choreographer#scheduleVsyncLocked",546,72.590000,0.133000,0.612000
+"SplatKitRender","Choreographer#doFrame 926031",1,72.580000,72.577000,72.577000
+"SplatKitRender","Choreographer#doFrame 925887",1,71.400000,71.404000,71.404000
+"SplatKitRender","Choreographer#doFrame 922072",1,71.270000,71.272000,71.272000
+"SplatKitRender","Choreographer#doFrame 927903",1,71.020000,71.024000,71.024000
+"SplatKitRender","Choreographer#doFrame 925923",1,71.010000,71.012000,71.012000
+"SplatKitRender","Choreographer#doFrame 925995",1,70.770000,70.774000,70.774000
+"SplatKitRender","Choreographer#doFrame 922188",1,70.660000,70.664000,70.664000
+"SplatKitRender","Choreographer#doFrame 921713",1,70.530000,70.529000,70.529000
+"SplatKitRender","Choreographer#doFrame 925959",1,70.440000,70.436000,70.436000
+"SplatKitRender","Choreographer#doFrame 922533",1,70.400000,70.401000,70.401000
+"SplatKitRender","QueueSubmit",437,70.320000,0.161000,1.107000
+"SplatKitRender","Choreographer#doFrame 921419",1,69.980000,69.980000,69.980000
+"SplatKitRender","Choreographer#doFrame 922641",1,69.920000,69.920000,69.920000
+"SplatKitRender","Choreographer#doFrame 922461",1,69.750000,69.749000,69.749000
+"SplatKitRender","Choreographer#doFrame 922224",1,69.640000,69.637000,69.637000
+"SplatKitRender","Choreographer#doFrame 925657",1,69.610000,69.610000,69.610000
+"SplatKitRender","Choreographer#doFrame 927939",1,69.510000,69.512000,69.512000
+"SplatKitRender","Choreographer#doFrame 927544",1,68.880000,68.877000,68.877000
+"SplatKitRender","Choreographer#doFrame 922425",1,68.300000,68.295000,68.295000
+"SplatKitRender","Choreographer#doFrame 927975",1,68.150000,68.149000,68.149000
+"SplatKitRender","Choreographer#doFrame 928183",1,68.080000,68.075000,68.075000
+"SplatKitRender","Choreographer#doFrame 922108",1,68.000000,67.998000,67.998000
+"SplatKitRender","Choreographer#doFrame 922605",1,67.810000,67.807000,67.807000
+"SplatKitRender","Choreographer#doFrame 928047",1,67.670000,67.674000,67.674000
+"SplatKitRender","Choreographer#doFrame 922152",1,67.600000,67.602000,67.602000

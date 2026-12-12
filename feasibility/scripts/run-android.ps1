@@ -7,6 +7,7 @@ param(
     [switch]$FlutterUiFirst,
     [switch]$Overlay,
     [switch]$Texture,
+    [ValidateSet('ImageReader', 'SurfaceTexture')][string]$TextureBackend = 'ImageReader',
     [double[]]$InspectionPose,
     [ValidateSet('Apartment', 'Residence')][string]$Case = 'Apartment',
     [switch]$LayoutChecks,
@@ -16,6 +17,9 @@ param(
 $ErrorActionPreference = 'Stop'
 if (($Hcpp -or $FlutterUiFirst -or $Overlay -or $Texture) -and $Mode -ne 'Flutter') { throw 'Flutter composition options apply only to the Flutter host.' }
 if ($Texture -and $Hcpp) { throw 'Texture and HCPP are separate comparison paths.' }
+if ($TextureBackend -eq 'SurfaceTexture' -and ($Mode -ne 'Flutter' -or -not $Texture)) {
+    throw 'SurfaceTexture requires Mode Flutter and Texture; backend selection is explicit.'
+}
 if ($LayoutChecks -and ($Mode -ne 'Flutter' -or $Case -ne 'Residence' -or -not $Texture -or -not $Overlay -or $null -ne $InspectionPose)) {
     throw 'LayoutChecks requires Flutter, Case Residence, Texture and Overlay, without InspectionPose.'
 }
@@ -83,7 +87,10 @@ $launchArgs += @('--es', 'benchmark_case', $Case.ToLowerInvariant())
 if ($Hcpp) { $launchArgs += @('--ez', 'enable-hcpp-and-surface-control', 'true') }
 if ($FlutterUiFirst) { $launchArgs += @('--ez', 'flutter_first', 'true') }
 if ($Overlay) { $launchArgs += @('--ez', 'overlay', 'true') }
-if ($Texture) { $launchArgs += @('--ez', 'texture', 'true') }
+if ($Texture) {
+    $backend = if ($TextureBackend -eq 'SurfaceTexture') { 'surface-texture' } else { 'image-reader' }
+    $launchArgs += @('--ez', 'texture', 'true', '--es', 'texture_backend', $backend)
+}
 if ($LayoutChecks) { $launchArgs += @('--ez', 'layout_checks', 'true') }
 if ($null -ne $InspectionPose) { $launchArgs += @('--es', 'inspection_pose', (($InspectionPose | ForEach-Object { $_.ToString('R', [Globalization.CultureInfo]::InvariantCulture) }) -join ',')) }
 $launchArgs += @('--ei', 'viewport_width', $ViewportWidth, '--ei', 'viewport_height', $ViewportHeight)
@@ -110,11 +117,18 @@ while ((Get-Date) -lt $deadline) {
     $expectedId = $settings.id
     if ($null -ne $InspectionPose) { $expectedId += '-inspection' }
     if ($report.case.id -ne $expectedId -or $report.scene_sha256_actual -ne $settings.scene_sha256) { throw 'Report does not match the selected case; rebuild the APK.' }
+    if ($report.viewport_width_px_actual -ne $ViewportWidth -or $report.viewport_height_px_actual -ne $ViewportHeight) {
+        throw 'Actual render-buffer dimensions do not match the requested viewport; this run is not accepted.'
+    }
     if ($Hcpp -and -not $report.host.StartsWith('flutter-release-hcpp')) {
         throw 'HCPP was requested but unavailable; the saved report identifies the actual fallback host.'
     }
     if ($Texture -and -not $report.host.StartsWith('flutter-release-texture')) {
         throw 'Texture was requested but the saved report does not identify a texture output.'
+    }
+    if ($Texture) {
+        $expectedOutput = if ($TextureBackend -eq 'SurfaceTexture') { 'flutter-surface-texture' } else { 'flutter-surface-producer' }
+        if ($report.output_diagnostics.kind -ne $expectedOutput) { throw 'Actual texture backend differs from the requested backend.' }
     }
     return
 }

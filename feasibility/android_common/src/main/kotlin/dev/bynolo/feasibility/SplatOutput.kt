@@ -29,14 +29,16 @@ interface SplatOutput {
 
 class SurfaceViewOutput(context: Context) : SplatOutput {
     override val view = SplatSurfaceView(context)
-    override val width get() = view.width
-    override val height get() = view.height
+    // Render-buffer dimensions can differ from rounded platform-widget bounds.
+    override val width get() = view.holder.surfaceFrame.width()
+    override val height get() = view.holder.surfaceFrame.height()
     override val gpuDescription get() = view.gpuDescription
     override var listener: SplatSurfaceView.Listener?
         get() = view.listener
         set(value) { view.listener = value }
 
     override fun configure(settings: JSONObject) {
+        view.holder.setFixedSize(settings.getInt("viewport_width_px"), settings.getInt("viewport_height_px"))
         view.touchLookEnabled = false
         view.sourceFrame = CoordinateFrame.RUB
         view.renderScale = settings.getDouble("render_scale").toFloat()
@@ -54,4 +56,9 @@ class SurfaceViewOutput(context: Context) : SplatOutput {
     override fun resume() = view.resume()
     override fun pause() = view.pause()
     override fun release() = view.release()
+    override fun diagnostics() = JSONObject().apply {
+        put("kind", "surface-view")
+        put("buffer_width_px", width); put("buffer_height_px", height)
+        put("layout_width_px", view.width); put("layout_height_px", view.height)
+    }
 }

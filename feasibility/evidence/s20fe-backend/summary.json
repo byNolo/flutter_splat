@@ -1,0 +1,90 @@
+{
+  "impeller-gles": {
+    "host": "flutter-release-texture-overlay",
+    "samples": 116,
+    "mean_sdk_fps": 28.00074788793105,
+    "minimum_sdk_fps": 17.161028,
+    "minimum_positive_sdk_fps": 17.161028,
+    "snapshots_below_30": 81,
+    "zero_snapshots": 0,
+    "mean_latest_gpu_ms": 26.27835658620689,
+    "mean_pss_mib": 224.06940328663794,
+    "max_pss_mib": 331.97265625,
+    "load_to_first_gpu_frame_ms": 498,
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "viewport_matches_request": true,
+    "first_running_temp_c": 25.7,
+    "last_running_temp_c": 26.4,
+    "max_thermal": 0.0,
+    "output": {
+      "kind": "flutter-surface-producer",
+      "texture_id": 0,
+      "surface_attachments": 1,
+      "surface_cleanups": 0,
+      "scene_load_requests": 1,
+      "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+      "crop_rotation_handled": false,
+      "sdk_internal_bridge": true,
+      "attached": true,
+      "resumed": false
+    }
+  },
+  "skia-gles": {
+    "host": "flutter-release-texture-overlay",
+    "samples": 116,
+    "mean_sdk_fps": 26.30316993103448,
+    "minimum_sdk_fps": 17.72598,
+    "minimum_positive_sdk_fps": 17.72598,
+    "snapshots_below_30": 94,
+    "zero_snapshots": 0,
+    "mean_latest_gpu_ms": 28.369869068965524,
+    "mean_pss_mib": 217.94478212553878,
+    "max_pss_mib": 323.9453125,
+    "load_to_first_gpu_frame_ms": 453,
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "viewport_matches_request": true,
+    "first_running_temp_c": 25.9,
+    "last_running_temp_c": 26.3,
+    "max_thermal": 0.0,
+    "output": {
+      "kind": "flutter-surface-producer",
+      "texture_id": 0,
+      "surface_attachments": 1,
+      "surface_cleanups": 0,
+      "scene_load_requests": 1,
+      "producer_class": "io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer",
+      "crop_rotation_handled": false,
+      "sdk_internal_bridge": true,
+      "attached": true,
+      "resumed": false
+    }
+  },
+  "platform-view": {
+    "host": "flutter-release-hybrid-overlay",
+    "samples": 118,
+    "mean_sdk_fps": 46.914139830508496,
+    "minimum_sdk_fps": 0.0,
+    "minimum_positive_sdk_fps": 30.478748,
+    "snapshots_below_30": 1,
+    "zero_snapshots": 1,
+    "mean_latest_gpu_ms": 20.14254861864406,
+    "mean_pss_mib": 228.45603813559322,
+    "max_pss_mib": 352.2177734375,
+    "load_to_first_gpu_frame_ms": 642,
+    "actual_viewport": [
+      960,
+      639
+    ],
+    "viewport_matches_request": false,
+    "first_running_temp_c": 25.9,
+    "last_running_temp_c": 27.7,
+    "max_thermal": 0.0,
+    "output": {}
+  }
+}

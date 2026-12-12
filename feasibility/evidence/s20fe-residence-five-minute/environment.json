@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-11",
+  "base_commit": "dd694203d2f8280c1a252fea30646a4a68b95019",
+  "device_model": "SM-G781W",
+  "soc": "SM8250",
+  "android_api": 33,
+  "android_release": "13",
+  "gpu": "Adreno (TM) 650, Vulkan 1.1.128",
+  "splatkit_version": "0.1.0-beta.4",
+  "flutter_version": "3.47.7 release",
+  "flutter_backend": "OpenGLES fallback reported after Vulkan initialization in retained preflight log",
+  "case_id": "residence-room-route-v1",
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "apks": {
+    "flutter": {
+      "native_libraries": {
+        "lib/arm64-v8a/libsplatkit.so": "e30d211af0f0748781fb9645a120064584f402beb5c52217c7375541352d283b"
+      },
+      "apk_sha256": "c44981e6c015ddca3197b05c5c47cfef1f0230735cd8bea396f52b7daa597694"
+    },
+    "native": {
+      "native_libraries": {
+        "lib/arm64-v8a/libsplatkit.so": "e30d211af0f0748781fb9645a120064584f402beb5c52217c7375541352d283b"
+      },
+      "apk_sha256": "a5797574884e1fab31a6b470923de9c6b0855139f70586cfca229a7cb863a255"
+    }
+  },
+  "source_sha256": {
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatRun.kt": "3a498e1dd8abb7dce4d410bf88a363796c3d4774ec76a7097389cf9b340085a5",
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatOutput.kt": "3078def55964299a58fde26181578cc608786e5d302a05b130b3f4bbff895c3f",
+    "feasibility/android_common/src/main/assets/residence-route.json": "6dea60dd64707fdfbb6cc09cb65650e21d7810e5d5237f8b4e67c7e9e93ac967",
+    "feasibility/android_native/app/src/main/kotlin/dev/bynolo/splat_native/MainActivity.kt": "c982c1a654d248c4b82e36740cdb30bcaa0518a324164e1db9a73fb7253a66bb",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/MainActivity.kt": "8c4544c1c003a79f305847ec0547ddd21dc1f51b6ebbc3c270e08029c186ad52",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/TextureSplatOutput.kt": "58939f1abc1c87cca2e4457f9b21a8e5672776914af28f1640e0d5af7b256516",
+    "feasibility/flutter_host/lib/main.dart": "221abb7bdbd36fa351108ebb17f8d98805fdeb65b0ee7ec8632ac823e5cb6ab4",
+    "feasibility/flutter_host/lib/layout_checks.dart": "e255bf79e2fd9de94062e7f637c2f93bad4e2544eb47738ba9fdd55b3a1dfe1c",
+    "feasibility/scripts/run-android.ps1": "f659fd04bb27f1a979e703ddf8558c60d5aede9bcdd21a94c302db2db2744d31"
+  },
+  "run_order": [
+    "native",
+    "flutter-texture-overlay"
+  ],
+  "duration_seconds": 300,
+  "screen_recording": false,
+  "screenshots_during_timed_runs": false,
+  "visual_confirmation": "User confirmed upright scene, route movement and visible Look 0 overlay during separate Flutter preflight; ADB screenshots hung and attempts were stopped before timed runs.",
+  "power": "USB connected and charging; original stay_on_while_plugged_in=0, temporarily set to 2 for the batch and restored afterward.",
+  "controls": "Same local scene, route, 960x640 physical viewport, SH0, render scale 1, no LOD, 60fps cap. No timed-run camera input. Brightness, clocks, ambient temperature and background services not locked.",
+  "preflight": "15-second telemetry smoke and separate 60-second visual confirmation; excluded from matched measurements.",
+  "starting_conditions": "Prelaunch battery 30.2C native / 30.4C Flutter, thermal status 0. First running snapshots 29.9C / 30.2C. Native began after 4m44s cooldown; Flutter after 20s cooldown. Temperature and status logs retained.",
+  "role": "Exploratory older-device reference; not a required 30fps release gate."
+}

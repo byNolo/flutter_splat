@@ -1,0 +1,14 @@
+--------- beginning of main
+12-11 13:51:16.320  8813  8813 I flutter : [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+12-11 13:51:16.320  8813  8813 I flutter :     The application opted out of Impeller by either using the
+12-11 13:51:16.320  8813  8813 I flutter :     `--no-enable-impeller` flag or the
+12-11 13:51:16.320  8813  8813 I flutter :     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+12-11 13:51:16.320  8813  8813 I flutter :     These options are going to go away in an upcoming Flutter release. Remove
+12-11 13:51:16.320  8813  8813 I flutter :     the explicit opt-out. If you need to opt-out, please report a bug describing
+12-11 13:51:16.320  8813  8813 I flutter :     the issue.
+12-11 13:51:16.320  8813  8813 I flutter : 
+12-11 13:51:16.320  8813  8813 I flutter :     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+12-11 13:51:16.320  8813  8813 I flutter : 
+12-11 13:51:16.517  8813  8813 I SPLAT_TEXTURE: attached generation=1 size=960x640 loads=0
+12-11 13:51:16.517  8813  8813 I SPLAT_TEXTURE: created id=0 size=960x640 crop_rotation=false
+12-11 13:51:34.302  8813  8813 I SPLAT_BENCH: flutter-release-texture-overlay complete s20fe-skia-preflight-60628009 /storage/emulated/0/Android/data/dev.bynolo.splat_flutter_host/files/results/result.json

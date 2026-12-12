@@ -1,0 +1,7 @@
+"metric","value"
+"trace_span_seconds",20.002428
+
+"name","severity","value"
+"trace_sorter_negative_timestamp_dropped","error",3
+
+"pid","tid","name","n","total_ms","mean_ms"

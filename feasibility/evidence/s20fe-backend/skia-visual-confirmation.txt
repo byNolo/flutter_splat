@@ -1,0 +1,1 @@
+User confirmed during Skia control: scene upright and moving beneath the visible Look 0 overlay, without touching the phone.

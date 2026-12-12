@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "base_commit": "dd694203d2f8280c1a252fea30646a4a68b95019",
+  "apk_sha256": "c44981e6c015ddca3197b05c5c47cfef1f0230735cd8bea396f52b7daa597694",
+  "flutter_revision": "abaf9c523780a608bd46686fd5e53740a07077f8",
+  "device_model": "SM-G781W",
+  "android_api": 33,
+  "gpu": "Adreno 650",
+  "duration_seconds": 120,
+  "run_order": [
+    "skia-preflight-15s",
+    "impeller-gles-texture",
+    "skia-gles-texture",
+    "impeller-gles-platform-view"
+  ],
+  "engine_flags": {
+    "impeller_gles": {
+      "texture": true,
+      "overlay": true,
+      "enable-impeller": true
+    },
+    "skia_gles": {
+      "texture": true,
+      "overlay": true,
+      "enable-impeller": false
+    },
+    "platform_view": {
+      "overlay": true,
+      "texture": false
+    }
+  },
+  "baseline_preserved": true,
+  "changes": "No source changes or rebuilds. Same APK for all controls. Intent-only Impeller toggle; default selection for platform view.",
+  "limits": "Single short runs in fixed order. The platform view has a 960x639 actual surface against a 960x640 request; not accepted as an exact matched-resolution benchmark. No Vulkan test or driver-policy bypass. No recording/screenshots or timed camera input. No whole-screen presentation timing.",
+  "prior_attempt": "A launch during the source-review turn ran behind the lock screen. No matching report was accepted; not included as a performance sample.",
+  "restore": "stay_on_while_plugged_in restored to original 0; app stopped."
+}

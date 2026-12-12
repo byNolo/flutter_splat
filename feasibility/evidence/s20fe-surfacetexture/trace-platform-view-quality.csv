@@ -1,0 +1,8 @@
+"metric","value"
+"trace_span_seconds",20.029027
+
+"name","severity","value"
+"trace_sorter_negative_timestamp_dropped","error",18
+
+"pid","tid","name","n","total_ms","mean_ms"
+18896,18896,"at_flutter_host",80,538.060000,6.726000

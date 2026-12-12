@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "base_commit": "dd694203d2f8280c1a252fea30646a4a68b95019",
+  "apk_sha256": {
+    "flutter": "e348ea1f3437a89577bc71fdd65637243ad22f4526197793234c2082d7767076",
+    "native": "4ec6ff213b97329fcb47d4ba1e5356889e9d9affcff2b2f5137bc327a85f13ff",
+    "preserved_flutter": "c44981e6c015ddca3197b05c5c47cfef1f0230735cd8bea396f52b7daa597694"
+  },
+  "device": "SM-G781W / Android 13 API33 / Adreno 650",
+  "flutter": "3.47.7 release",
+  "splatkit": "0.1.0-beta.4",
+  "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "case_id": "residence-room-route-v1",
+  "run_order": [
+    "native",
+    "image-reader",
+    "surface-texture",
+    "platform-view"
+  ],
+  "duration_seconds": 120,
+  "viewport": [
+    960,
+    640
+  ],
+  "overlays": "Enabled for every Flutter comparison, untouched during timed measurements.",
+  "controls": "Fresh processes, same scene/route/render settings, normal Flutter driver policy, no screen recording/screenshots/timed input, USB connected. Cool to status0 and upper temperature within0.3C of first native running sample; retain actual starting samples. Brightness/clocks/ambient/background services not locked.",
+  "source_changes": "Opt-in SurfaceTextureEntry adapter; original producer remains default. SurfaceView holder fixed-size rendering and separate layout/buffer dimension diagnostics. No Flutter, shader, JNI or SplatKit renderer edits.",
+  "source_sha256": {
+    "feasibility/android_common/src/main/kotlin/dev/bynolo/feasibility/SplatOutput.kt": "a68b684611f5a664d5c562ed2a20a54715620ee601321f8b9a34653df68af29a",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/MainActivity.kt": "94e4713f0649a53b907db8fa4d586779225b7c5a0a5ec80247c5c57368c7005e",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/TextureSplatOutput.kt": "acf0f226cbf15a806cc685086129a793426d4632f1cc878a36a34f5c0f81478e",
+    "feasibility/flutter_host/lib/main.dart": "b100b5ed87cf2e8c78350165bcd83e11c845fe1acc76205193f471a474094d41",
+    "feasibility/scripts/run-android.ps1": "58314d67fda831bc84f52c051c2ec9f339c0899b42144e4b367d26ab5914d7f0",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/FlutterTextureOutput.kt": "602f69494108b5fc2b23a8332d4a36166afb03a68024ecaddd30547bcc912f18",
+    "feasibility/flutter_host/android/app/src/main/kotlin/dev/bynolo/splat_flutter_host/SurfaceTextureSplatOutput.kt": "0582d04ca0677f29f625465c11670e8be052f5c347ba692ecafc1a823f9c9b90"
+  },
+  "raw_traces": {
+    "trace-image-reader": {
+      "sha256": "b3f523e1b13f0a2a83ee0f49873b64511f54a422fd75173913ea2cfadf5aff1a",
+      "path": "feasibility/results/s20fe-surfacetexture/trace-image-reader.perfetto-trace",
+      "bytes": 21998651
+    },
+    "trace-surface-texture": {
+      "sha256": "e773ced9711757819db3798947ce6a0e22514010129e077ee127e3d03078340d",
+      "path": "feasibility/results/s20fe-surfacetexture/trace-surface-texture.perfetto-trace",
+      "bytes": 35825859
+    },
+    "trace-platform-view": {
+      "sha256": "d28836ee8f60ac1a86d9c2d5c8e5c2b91d3429517172002e34079ee598d0fc44",
+      "path": "feasibility/results/s20fe-surfacetexture/trace-platform-view.perfetto-trace",
+      "bytes": 32687592
+    }
+  },
+  "trace_quality": "Negative timestamp events dropped: ImageReader3, SurfaceTexture3, platform18. No other nonzero loss/overrun reported; caller attribution remains qualified. Raw traces stay ignored, not in Git.",
+  "calibration": "One completed native cold-start reference retained but excluded. Cooling stopped between runs; accepted native was rerun once in a reproducible starting band. Accepted first running temperatures27.1,27.1,27.2,27.3C.",
+  "performance_disposition": "Single fixed-order two-minute matched batch; SurfaceTexture improves mean SDK FPS by82.48% against current ImageReader and is6.47% below native. Mean PSS lower by23.62MiB versus ImageReader and15.52MiB versus platform view. No presented-FPS or universal memory guarantee."
+}

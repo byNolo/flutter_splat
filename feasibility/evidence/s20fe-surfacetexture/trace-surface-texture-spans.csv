@@ -1,0 +1,11 @@
+"thread","slice","count","total_ms","mean_ms","max_ms"
+"GPU completion","waitForever",1470,19428.030000,13.216000,31.207000
+"SplatKitRender","QueuePresentKHR",741,6897.450000,9.308000,25.139000
+"SplatKitRender","waitForever",741,6516.620000,8.794000,24.963000
+"1.raster","eglSwapBuffers",741,1841.280000,2.485000,34.377000
+"1.raster","waitForever",741,1101.820000,1.487000,33.530000
+"SplatKitRender","SplatKit wait for frame slot",742,550.010000,0.741000,36.120000
+"SplatKitRender","dequeueBuffer",1484,546.710000,0.368000,35.818000
+"SplatKitRender","AcquireNextImageKHR",742,346.430000,0.467000,35.897000
+"HWC release","waitForever",21,210.210000,10.010000,15.086000
+"1.raster","dequeueBuffer",1482,120.890000,0.082000,1.334000

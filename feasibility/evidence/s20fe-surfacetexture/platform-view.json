@@ -1,0 +1,2957 @@
+{
+  "schema_version": 1,
+  "run_id": "3517611d5aae47c58389305c5db692c5",
+  "host": "flutter-release-hybrid-overlay",
+  "status": "complete",
+  "error": null,
+  "splatkit_version": "0.1.0-beta.4",
+  "device_model": "SM-G781W",
+  "android_release": "13",
+  "android_api": 33,
+  "gpu_description": "Adreno (TM) 650, Vulkan 1.1.128",
+  "case": {
+    "id": "residence-room-route-v1",
+    "scene_file": "residence-1m.spz",
+    "scene_sha256": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+    "viewport_width_px": 960,
+    "viewport_height_px": 640,
+    "render_scale": 1,
+    "sh_degree": 0,
+    "splat_budget": 0,
+    "fps_cap": 60,
+    "vertical_fov_degrees": 65,
+    "position": [
+      5,
+      1.5,
+      -3
+    ],
+    "initial_yaw_radians": 1.57,
+    "pitch_radians": 0,
+    "warmup_seconds": 2,
+    "duration_seconds": 600,
+    "route": {
+      "period_seconds": 116,
+      "interpolation": "smoothstep position and pitch, shortest-arc yaw",
+      "waypoints": [
+        {
+          "seconds": 0,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 2,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 5,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": -1.055,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 15,
+          "position": [
+            8,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": -1.055,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 18,
+          "position": [
+            8,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 30,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 33,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": -2.498,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 39,
+          "position": [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "yaw_radians": -2.498,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 42,
+          "position": [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 44,
+          "position": [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 48,
+          "position": [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "yaw_radians": 0.644,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 54,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": 0.644,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 58,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": -0.273,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 66,
+          "position": [
+            13.2,
+            1.5,
+            -7.2
+          ],
+          "yaw_radians": -0.273,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 69,
+          "position": [
+            13.2,
+            1.5,
+            -7.2
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 71,
+          "position": [
+            13.2,
+            1.5,
+            -7.2
+          ],
+          "yaw_radians": -1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 75,
+          "position": [
+            13.2,
+            1.5,
+            -7.2
+          ],
+          "yaw_radians": 2.869,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 83,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": 2.869,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 86,
+          "position": [
+            12.5,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 98,
+          "position": [
+            8,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 101,
+          "position": [
+            8,
+            1.5,
+            -4.7
+          ],
+          "yaw_radians": 2.086,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 111,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": 2.086,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 114,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        },
+        {
+          "seconds": 116,
+          "position": [
+            5,
+            1.5,
+            -3
+          ],
+          "yaw_radians": 1.57,
+          "pitch_radians": 0
+        }
+      ]
+    }
+  },
+  "scene_sha256_actual": "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "duration_seconds_requested": 120,
+  "manual_look_events": 0,
+  "scene_load_requests": 1,
+  "manual_yaw_offset_radians": 0,
+  "viewport_width_px_actual": 960,
+  "viewport_height_px_actual": 640,
+  "output_diagnostics": {
+    "kind": "surface-view",
+    "buffer_width_px": 960,
+    "buffer_height_px": 640,
+    "layout_width_px": 960,
+    "layout_height_px": 639
+  },
+  "pss_kb_before_renderer": 75836,
+  "load_to_upload_ms": 622,
+  "load_to_first_gpu_frame_ms": 659,
+  "memory_method": "Debug.getPss sampled at 1 Hz; observed maximum, not exact high-water",
+  "fps_method": "SplatKit Android public SDK snapshots; presentation timing flag and raw frame intervals are not exposed",
+  "gpu_method": "latest completed SDK query; null when zero\/unavailable; samples may repeat",
+  "load_cache_note": "SHA256 verification reads the local file before timed loading in both hosts",
+  "samples": [
+    {
+      "phase": "loading",
+      "since_load_ms": 0,
+      "route_ms": null,
+      "sdk_fps": 0,
+      "sdk_frame_ms_derived_from_fps": null,
+      "gpu_ms_latest": null,
+      "sort_ms_latest": null,
+      "source_splats": 0,
+      "drawn_splats": 0,
+      "loaded_sh_degree": 0,
+      "pss_kb": 164970,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "warmup",
+      "since_load_ms": 1009,
+      "route_ms": null,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 2.8131428,
+      "sdk_frame_ms_derived_from_fps": 355.4743,
+      "gpu_ms_latest": 33.59229,
+      "sort_ms_latest": 2.9134374,
+      "source_splats": 1000000,
+      "drawn_splats": 237816,
+      "loaded_sh_degree": 0,
+      "pss_kb": 357046,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "warmup",
+      "since_load_ms": 2032,
+      "route_ms": null,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 0,
+      "sdk_frame_ms_derived_from_fps": null,
+      "gpu_ms_latest": 27.684427,
+      "sort_ms_latest": 1.9753646,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 357178,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 3044,
+      "route_ms": 385,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 0,
+      "sdk_frame_ms_derived_from_fps": null,
+      "gpu_ms_latest": 27.684427,
+      "sort_ms_latest": 1.9753646,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 352290,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 4085,
+      "route_ms": 1426,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.08379,
+      "sdk_frame_ms_derived_from_fps": 16.925116,
+      "gpu_ms_latest": 15.676823,
+      "sort_ms_latest": 1.2508333,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 351859,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 5120,
+      "route_ms": 2461,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.4112,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.06827,
+      "sdk_frame_ms_derived_from_fps": 16.929562,
+      "gpu_ms_latest": 15.706822,
+      "sort_ms_latest": 1.2473958,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 352164,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 6152,
+      "route_ms": 3493,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 0.28243616,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.11169,
+      "sdk_frame_ms_derived_from_fps": 17.50955,
+      "gpu_ms_latest": 15.176198,
+      "sort_ms_latest": 1.2599479,
+      "source_splats": 1000000,
+      "drawn_splats": 136464,
+      "loaded_sh_degree": 0,
+      "pss_kb": 230939,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 7177,
+      "route_ms": 4518,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": -0.8699357,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.546864,
+      "sdk_frame_ms_derived_from_fps": 20.182913,
+      "gpu_ms_latest": 22.31427,
+      "sort_ms_latest": 2.840729,
+      "source_splats": 1000000,
+      "drawn_splats": 330492,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231107,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 8188,
+      "route_ms": 5529,
+      "requested_camera_position": [
+        5.0227876,
+        1.5,
+        -3.012913
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 35.447224,
+      "sdk_frame_ms_derived_from_fps": 28.210955,
+      "gpu_ms_latest": 28.224844,
+      "sort_ms_latest": 3.8748958,
+      "source_splats": 1000000,
+      "drawn_splats": 451539,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231115,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 9200,
+      "route_ms": 6541,
+      "requested_camera_position": [
+        5.1887255,
+        1.5,
+        -3.1069443
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 35.439182,
+      "sdk_frame_ms_derived_from_fps": 28.217356,
+      "gpu_ms_latest": 28.165676,
+      "sort_ms_latest": 3.817552,
+      "source_splats": 1000000,
+      "drawn_splats": 444895,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231283,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 10236,
+      "route_ms": 7577,
+      "requested_camera_position": [
+        5.4895034,
+        1.5,
+        -3.2773855
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 37.401344,
+      "sdk_frame_ms_derived_from_fps": 26.737007,
+      "gpu_ms_latest": 28.045624,
+      "sort_ms_latest": 3.7602603,
+      "source_splats": 1000000,
+      "drawn_splats": 428398,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231558,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 11264,
+      "route_ms": 8605,
+      "requested_camera_position": [
+        5.883562,
+        1.5,
+        -3.5006852
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 36.20055,
+      "sdk_frame_ms_derived_from_fps": 27.62389,
+      "gpu_ms_latest": 27.856874,
+      "sort_ms_latest": 3.5379167,
+      "source_splats": 1000000,
+      "drawn_splats": 404115,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231734,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 12295,
+      "route_ms": 9636,
+      "requested_camera_position": [
+        6.3324614,
+        1.5,
+        -3.7550614
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 37.41039,
+      "sdk_frame_ms_derived_from_fps": 26.730543,
+      "gpu_ms_latest": 27.927395,
+      "sort_ms_latest": 3.351979,
+      "source_splats": 1000000,
+      "drawn_splats": 377240,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231590,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 13324,
+      "route_ms": 10665,
+      "requested_camera_position": [
+        6.7943907,
+        1.5,
+        -4.0168214
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 35.441154,
+      "sdk_frame_ms_derived_from_fps": 28.215786,
+      "gpu_ms_latest": 27.632656,
+      "sort_ms_latest": 3.100052,
+      "source_splats": 1000000,
+      "drawn_splats": 353796,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231777,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 14334,
+      "route_ms": 11675,
+      "requested_camera_position": [
+        7.218353,
+        1.5,
+        -4.2570667
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 36.212936,
+      "sdk_frame_ms_derived_from_fps": 27.61444,
+      "gpu_ms_latest": 26.849531,
+      "sort_ms_latest": 2.9129167,
+      "source_splats": 1000000,
+      "drawn_splats": 331204,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231777,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 15369,
+      "route_ms": 12710,
+      "requested_camera_position": [
+        7.599131,
+        1.5,
+        -4.472841
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 38.111828,
+      "sdk_frame_ms_derived_from_fps": 26.238573,
+      "gpu_ms_latest": 25.746614,
+      "sort_ms_latest": 2.7067707,
+      "source_splats": 1000000,
+      "drawn_splats": 300847,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231993,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 16401,
+      "route_ms": 13742,
+      "requested_camera_position": [
+        7.86892,
+        1.5,
+        -4.6257215
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.356964,
+      "sdk_frame_ms_derived_from_fps": 24.179724,
+      "gpu_ms_latest": 24.604948,
+      "sort_ms_latest": 2.558125,
+      "source_splats": 1000000,
+      "drawn_splats": 278419,
+      "loaded_sh_degree": 0,
+      "pss_kb": 231977,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 17435,
+      "route_ms": 14776,
+      "requested_camera_position": [
+        7.9953523,
+        1.5,
+        -4.697366
+      ],
+      "requested_camera_yaw_radians": -1.055,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.36158,
+      "sdk_frame_ms_derived_from_fps": 24.177027,
+      "gpu_ms_latest": 24.192968,
+      "sort_ms_latest": 2.4686978,
+      "source_splats": 1000000,
+      "drawn_splats": 263083,
+      "loaded_sh_degree": 0,
+      "pss_kb": 232193,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 18463,
+      "route_ms": 15804,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.1459398,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 43.335876,
+      "sdk_frame_ms_derived_from_fps": 23.07557,
+      "gpu_ms_latest": 25.920156,
+      "sort_ms_latest": 2.2783332,
+      "source_splats": 1000000,
+      "drawn_splats": 261013,
+      "loaded_sh_degree": 0,
+      "pss_kb": 232593,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 19474,
+      "route_ms": 16815,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.3894613,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.387287,
+      "sdk_frame_ms_derived_from_fps": 25.388903,
+      "gpu_ms_latest": 25.762342,
+      "sort_ms_latest": 2.5449998,
+      "source_splats": 1000000,
+      "drawn_splats": 282462,
+      "loaded_sh_degree": 0,
+      "pss_kb": 232801,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 20506,
+      "route_ms": 17847,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.5654978,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 38.108353,
+      "sdk_frame_ms_derived_from_fps": 26.240967,
+      "gpu_ms_latest": 27.680988,
+      "sort_ms_latest": 2.6464062,
+      "source_splats": 1000000,
+      "drawn_splats": 308460,
+      "loaded_sh_degree": 0,
+      "pss_kb": 232809,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 21542,
+      "route_ms": 18883,
+      "requested_camera_position": [
+        8.067227,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 36.2158,
+      "sdk_frame_ms_derived_from_fps": 27.612257,
+      "gpu_ms_latest": 27.377447,
+      "sort_ms_latest": 2.5259376,
+      "source_splats": 1000000,
+      "drawn_splats": 302741,
+      "loaded_sh_degree": 0,
+      "pss_kb": 232989,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 22564,
+      "route_ms": 19905,
+      "requested_camera_position": [
+        8.302713,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.395233,
+      "sdk_frame_ms_derived_from_fps": 25.383781,
+      "gpu_ms_latest": 26.33453,
+      "sort_ms_latest": 2.4554167,
+      "source_splats": 1000000,
+      "drawn_splats": 293580,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233005,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 23589,
+      "route_ms": 20930,
+      "requested_camera_position": [
+        8.667607,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.393204,
+      "sdk_frame_ms_derived_from_fps": 25.38509,
+      "gpu_ms_latest": 26.116146,
+      "sort_ms_latest": 2.3339584,
+      "source_splats": 1000000,
+      "drawn_splats": 275306,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233169,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 24599,
+      "route_ms": 21940,
+      "requested_camera_position": [
+        9.132318,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.381695,
+      "sdk_frame_ms_derived_from_fps": 25.392508,
+      "gpu_ms_latest": 26.374062,
+      "sort_ms_latest": 1.9257812,
+      "source_splats": 1000000,
+      "drawn_splats": 249564,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233309,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 25609,
+      "route_ms": 22950,
+      "requested_camera_position": [
+        9.663223,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.92548,
+      "sdk_frame_ms_derived_from_fps": 23.851845,
+      "gpu_ms_latest": 23.19599,
+      "sort_ms_latest": 1.7391666,
+      "source_splats": 1000000,
+      "drawn_splats": 207024,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233497,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 26631,
+      "route_ms": 23972,
+      "requested_camera_position": [
+        10.228625,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 45.74509,
+      "sdk_frame_ms_derived_from_fps": 21.86027,
+      "gpu_ms_latest": 20.164165,
+      "sort_ms_latest": 1.3879687,
+      "source_splats": 1000000,
+      "drawn_splats": 168655,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233545,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 27654,
+      "route_ms": 24995,
+      "requested_camera_position": [
+        10.794705,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.26786,
+      "sdk_frame_ms_derived_from_fps": 21.156025,
+      "gpu_ms_latest": 19.09599,
+      "sort_ms_latest": 1.1645312,
+      "source_splats": 1000000,
+      "drawn_splats": 138390,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233729,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 28678,
+      "route_ms": 26019,
+      "requested_camera_position": [
+        11.33833,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.15808,
+      "sdk_frame_ms_derived_from_fps": 18.811815,
+      "gpu_ms_latest": 17.113905,
+      "sort_ms_latest": 0.93041664,
+      "source_splats": 1000000,
+      "drawn_splats": 107555,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233824,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 29688,
+      "route_ms": 27029,
+      "requested_camera_position": [
+        11.807392,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.203682,
+      "sdk_frame_ms_derived_from_fps": 19.529846,
+      "gpu_ms_latest": 15.367812,
+      "sort_ms_latest": 0.7068229,
+      "source_splats": 1000000,
+      "drawn_splats": 81769,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233208,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 30697,
+      "route_ms": 28038,
+      "requested_camera_position": [
+        12.17444,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.224285,
+      "sdk_frame_ms_derived_from_fps": 20.315176,
+      "gpu_ms_latest": 15.157708,
+      "sort_ms_latest": 0.6683854,
+      "source_splats": 1000000,
+      "drawn_splats": 69222,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233117,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 31724,
+      "route_ms": 29065,
+      "requested_camera_position": [
+        12.4210005,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.09676,
+      "sdk_frame_ms_derived_from_fps": 17.51413,
+      "gpu_ms_latest": 15.430625,
+      "sort_ms_latest": 0.59729165,
+      "source_splats": 1000000,
+      "drawn_splats": 60007,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233265,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 32758,
+      "route_ms": 30099,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.5724555,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.10272,
+      "sdk_frame_ms_derived_from_fps": 17.5123,
+      "gpu_ms_latest": 15.709739,
+      "sort_ms_latest": 0.5934375,
+      "source_splats": 1000000,
+      "drawn_splats": 55906,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233161,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 33788,
+      "route_ms": 31129,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -1.8623207,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.174316,
+      "sdk_frame_ms_derived_from_fps": 18.806072,
+      "gpu_ms_latest": 15.242708,
+      "sort_ms_latest": 0.5986979,
+      "source_splats": 1000000,
+      "drawn_splats": 55616,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233313,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 34821,
+      "route_ms": 32162,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -2.3182273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.108913,
+      "sdk_frame_ms_derived_from_fps": 17.5104,
+      "gpu_ms_latest": 13.594167,
+      "sort_ms_latest": 0.576875,
+      "source_splats": 1000000,
+      "drawn_splats": 50051,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233249,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 35831,
+      "route_ms": 33172,
+      "requested_camera_position": [
+        12.502127,
+        1.5,
+        -4.6971645
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.128197,
+      "sdk_frame_ms_derived_from_fps": 18.139538,
+      "gpu_ms_latest": 14.559739,
+      "sort_ms_latest": 0.68083334,
+      "source_splats": 1000000,
+      "drawn_splats": 71831,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233333,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 36844,
+      "route_ms": 34185,
+      "requested_camera_position": [
+        12.589179,
+        1.5,
+        -4.581094
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.230644,
+      "sdk_frame_ms_derived_from_fps": 20.312551,
+      "gpu_ms_latest": 14.753124,
+      "sort_ms_latest": 0.7424479,
+      "source_splats": 1000000,
+      "drawn_splats": 70617,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233277,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 37875,
+      "route_ms": 35216,
+      "requested_camera_position": [
+        12.774685,
+        1.5,
+        -4.3337536
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.10463,
+      "sdk_frame_ms_derived_from_fps": 17.511715,
+      "gpu_ms_latest": 13.965156,
+      "sort_ms_latest": 0.7051562,
+      "source_splats": 1000000,
+      "drawn_splats": 64542,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233445,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 38904,
+      "route_ms": 36245,
+      "requested_camera_position": [
+        13.002543,
+        1.5,
+        -4.0299425
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.072186,
+      "sdk_frame_ms_derived_from_fps": 16.92844,
+      "gpu_ms_latest": 13.186563,
+      "sort_ms_latest": 0.6120312,
+      "source_splats": 1000000,
+      "drawn_splats": 49871,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233585,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 39931,
+      "route_ms": 37272,
+      "requested_camera_position": [
+        13.218126,
+        1.5,
+        -3.7424989
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.162136,
+      "sdk_frame_ms_derived_from_fps": 18.81038,
+      "gpu_ms_latest": 13.443802,
+      "sort_ms_latest": 0.6147396,
+      "source_splats": 1000000,
+      "drawn_splats": 43157,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233645,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 40959,
+      "route_ms": 38300,
+      "requested_camera_position": [
+        13.366015,
+        1.5,
+        -3.5453126
+      ],
+      "requested_camera_yaw_radians": -2.498,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.13842,
+      "sdk_frame_ms_derived_from_fps": 18.136175,
+      "gpu_ms_latest": 13.125521,
+      "sort_ms_latest": 0.504375,
+      "source_splats": 1000000,
+      "drawn_splats": 36355,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233677,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 41970,
+      "route_ms": 39311,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -2.4723492,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.171413,
+      "sdk_frame_ms_derived_from_fps": 18.807098,
+      "gpu_ms_latest": 14.732239,
+      "sort_ms_latest": 0.56046873,
+      "source_splats": 1000000,
+      "drawn_splats": 33757,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233769,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 43003,
+      "route_ms": 40344,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -2.1125424,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.119915,
+      "sdk_frame_ms_derived_from_fps": 17.507029,
+      "gpu_ms_latest": 12.946771,
+      "sort_ms_latest": 0.5048958,
+      "source_splats": 1000000,
+      "drawn_splats": 30426,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233705,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 44039,
+      "route_ms": 41380,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -1.6777501,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.174004,
+      "sdk_frame_ms_derived_from_fps": 18.806183,
+      "gpu_ms_latest": 13.635312,
+      "sort_ms_latest": 0.43541667,
+      "source_splats": 1000000,
+      "drawn_splats": 25852,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233813,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 45078,
+      "route_ms": 42419,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.08462,
+      "sdk_frame_ms_derived_from_fps": 16.924877,
+      "gpu_ms_latest": 14.00276,
+      "sort_ms_latest": 0.36124998,
+      "source_splats": 1000000,
+      "drawn_splats": 23665,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233837,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 46111,
+      "route_ms": 43452,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.210083,
+      "sdk_frame_ms_derived_from_fps": 19.527405,
+      "gpu_ms_latest": 15.088333,
+      "sort_ms_latest": 0.3525521,
+      "source_splats": 1000000,
+      "drawn_splats": 23770,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233969,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 47119,
+      "route_ms": 44460,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -1.4945471,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.215073,
+      "sdk_frame_ms_derived_from_fps": 19.525501,
+      "gpu_ms_latest": 14.746406,
+      "sort_ms_latest": 0.37427083,
+      "source_splats": 1000000,
+      "drawn_splats": 23770,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233945,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 48130,
+      "route_ms": 45471,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -0.90197945,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.138664,
+      "sdk_frame_ms_derived_from_fps": 18.136093,
+      "gpu_ms_latest": 14.72552,
+      "sort_ms_latest": 0.48979166,
+      "source_splats": 1000000,
+      "drawn_splats": 41134,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234105,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 49163,
+      "route_ms": 46504,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": -0.06353703,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.234055,
+      "sdk_frame_ms_derived_from_fps": 20.311144,
+      "gpu_ms_latest": 20.255312,
+      "sort_ms_latest": 1.131302,
+      "source_splats": 1000000,
+      "drawn_splats": 121722,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234085,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 50193,
+      "route_ms": 47534,
+      "requested_camera_position": [
+        13.4,
+        1.5,
+        -3.5
+      ],
+      "requested_camera_yaw_radians": 0.5574045,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.35554,
+      "sdk_frame_ms_derived_from_fps": 24.180557,
+      "gpu_ms_latest": 25.901405,
+      "sort_ms_latest": 2.500677,
+      "source_splats": 1000000,
+      "drawn_splats": 285148,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234341,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 51225,
+      "route_ms": 48566,
+      "requested_camera_position": [
+        13.378247,
+        1.5,
+        -3.5290039
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 34.312447,
+      "sdk_frame_ms_derived_from_fps": 29.143944,
+      "gpu_ms_latest": 28.696718,
+      "sort_ms_latest": 3.2949479,
+      "source_splats": 1000000,
+      "drawn_splats": 380959,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234333,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 52258,
+      "route_ms": 49599,
+      "requested_camera_position": [
+        13.24424,
+        1.5,
+        -3.7076795
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 33.491325,
+      "sdk_frame_ms_derived_from_fps": 29.858479,
+      "gpu_ms_latest": 28.977499,
+      "sort_ms_latest": 3.033854,
+      "source_splats": 1000000,
+      "drawn_splats": 371838,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234517,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 53269,
+      "route_ms": 50610,
+      "requested_camera_position": [
+        13.038583,
+        1.5,
+        -3.98189
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 35.45448,
+      "sdk_frame_ms_derived_from_fps": 28.205181,
+      "gpu_ms_latest": 27.0775,
+      "sort_ms_latest": 3.0070312,
+      "source_splats": 1000000,
+      "drawn_splats": 349969,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234581,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 54285,
+      "route_ms": 51626,
+      "requested_camera_position": [
+        12.812701,
+        1.5,
+        -4.283065
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 40.03343,
+      "sdk_frame_ms_derived_from_fps": 24.979124,
+      "gpu_ms_latest": 24.223177,
+      "sort_ms_latest": 2.8597395,
+      "source_splats": 1000000,
+      "drawn_splats": 326563,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234705,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 55298,
+      "route_ms": 52639,
+      "requested_camera_position": [
+        12.618547,
+        1.5,
+        -4.5419364
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.36412,
+      "sdk_frame_ms_derived_from_fps": 24.17554,
+      "gpu_ms_latest": 24.351458,
+      "sort_ms_latest": 2.7858334,
+      "source_splats": 1000000,
+      "drawn_splats": 310162,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234589,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 56336,
+      "route_ms": 53677,
+      "requested_camera_position": [
+        12.508009,
+        1.5,
+        -4.6893215
+      ],
+      "requested_camera_yaw_radians": 0.644,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.39906,
+      "sdk_frame_ms_derived_from_fps": 25.381317,
+      "gpu_ms_latest": 24.880207,
+      "sort_ms_latest": 2.670052,
+      "source_splats": 1000000,
+      "drawn_splats": 299717,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234781,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 57368,
+      "route_ms": 54709,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 0.5697782,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 38.1197,
+      "sdk_frame_ms_derived_from_fps": 26.233154,
+      "gpu_ms_latest": 25.089687,
+      "sort_ms_latest": 2.5964582,
+      "source_splats": 1000000,
+      "drawn_splats": 295303,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234709,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 58378,
+      "route_ms": 55719,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 0.28317788,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.35504,
+      "sdk_frame_ms_derived_from_fps": 24.18085,
+      "gpu_ms_latest": 23.036354,
+      "sort_ms_latest": 2.1559374,
+      "source_splats": 1000000,
+      "drawn_splats": 239848,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234833,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 59390,
+      "route_ms": 56731,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -0.04929593,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.263027,
+      "sdk_frame_ms_derived_from_fps": 21.158188,
+      "gpu_ms_latest": 19.495312,
+      "sort_ms_latest": 1.4865104,
+      "source_splats": 1000000,
+      "drawn_splats": 169827,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234783,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 60407,
+      "route_ms": 57748,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": -0.26237687,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.171455,
+      "sdk_frame_ms_derived_from_fps": 18.807083,
+      "gpu_ms_latest": 18.014479,
+      "sort_ms_latest": 1.2886978,
+      "source_splats": 1000000,
+      "drawn_splats": 142247,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234897,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 61433,
+      "route_ms": 58774,
+      "requested_camera_position": [
+        12.517797,
+        1.5,
+        -4.7635617
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.148537,
+      "sdk_frame_ms_derived_from_fps": 18.132847,
+      "gpu_ms_latest": 17.720364,
+      "sort_ms_latest": 1.235677,
+      "source_splats": 1000000,
+      "drawn_splats": 136503,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234801,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 62457,
+      "route_ms": 59798,
+      "requested_camera_position": [
+        12.5897255,
+        1.5,
+        -5.0204487
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.129044,
+      "sdk_frame_ms_derived_from_fps": 17.50423,
+      "gpu_ms_latest": 17.079687,
+      "sort_ms_latest": 1.2024479,
+      "source_splats": 1000000,
+      "drawn_splats": 129099,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234553,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 63482,
+      "route_ms": 60823,
+      "requested_camera_position": [
+        12.698181,
+        1.5,
+        -5.4077897
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.18743,
+      "sdk_frame_ms_derived_from_fps": 18.801434,
+      "gpu_ms_latest": 15.507447,
+      "sort_ms_latest": 1.0065104,
+      "source_splats": 1000000,
+      "drawn_splats": 112423,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234529,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 64492,
+      "route_ms": 61833,
+      "requested_camera_position": [
+        12.826915,
+        1.5,
+        -5.867553
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.1357,
+      "sdk_frame_ms_derived_from_fps": 18.13707,
+      "gpu_ms_latest": 14.093124,
+      "sort_ms_latest": 0.89630204,
+      "source_splats": 1000000,
+      "drawn_splats": 95449,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234617,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 65522,
+      "route_ms": 62863,
+      "requested_camera_position": [
+        12.96076,
+        1.5,
+        -6.345572
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.111443,
+      "sdk_frame_ms_derived_from_fps": 17.509626,
+      "gpu_ms_latest": 13.745156,
+      "sort_ms_latest": 0.81333333,
+      "source_splats": 1000000,
+      "drawn_splats": 84196,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234561,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 66555,
+      "route_ms": 63896,
+      "requested_camera_position": [
+        13.0795,
+        1.5,
+        -6.769643
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.26196,
+      "sdk_frame_ms_derived_from_fps": 21.158667,
+      "gpu_ms_latest": 13.196718,
+      "sort_ms_latest": 0.72703123,
+      "source_splats": 1000000,
+      "drawn_splats": 73315,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234673,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 67588,
+      "route_ms": 64929,
+      "requested_camera_position": [
+        13.165295,
+        1.5,
+        -7.0760517
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.202156,
+      "sdk_frame_ms_derived_from_fps": 19.530428,
+      "gpu_ms_latest": 14.107448,
+      "sort_ms_latest": 0.69354165,
+      "source_splats": 1000000,
+      "drawn_splats": 57459,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234613,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 68615,
+      "route_ms": 65956,
+      "requested_camera_position": [
+        13.199931,
+        1.5,
+        -7.199753
+      ],
+      "requested_camera_yaw_radians": -0.273,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.23851,
+      "sdk_frame_ms_derived_from_fps": 20.309307,
+      "gpu_ms_latest": 17.413332,
+      "sort_ms_latest": 0.8280729,
+      "source_splats": 1000000,
+      "drawn_splats": 52143,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234753,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 69626,
+      "route_ms": 66967,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -0.5824947,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.072754,
+      "sdk_frame_ms_derived_from_fps": 16.928278,
+      "gpu_ms_latest": 13.373073,
+      "sort_ms_latest": 0.6708854,
+      "source_splats": 1000000,
+      "drawn_splats": 58178,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234765,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 70657,
+      "route_ms": 67998,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -1.225062,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.23738,
+      "sdk_frame_ms_derived_from_fps": 20.309772,
+      "gpu_ms_latest": 14.058958,
+      "sort_ms_latest": 0.71229166,
+      "source_splats": 1000000,
+      "drawn_splats": 57508,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234869,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 71693,
+      "route_ms": 69034,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.171135,
+      "sdk_frame_ms_derived_from_fps": 18.807198,
+      "gpu_ms_latest": 14.990677,
+      "sort_ms_latest": 0.6558854,
+      "source_splats": 1000000,
+      "drawn_splats": 53271,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234657,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 72729,
+      "route_ms": 70070,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.180294,
+      "sdk_frame_ms_derived_from_fps": 18.803957,
+      "gpu_ms_latest": 14.683802,
+      "sort_ms_latest": 0.62630206,
+      "source_splats": 1000000,
+      "drawn_splats": 53029,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234097,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 73755,
+      "route_ms": 71096,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -1.5722933,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.168327,
+      "sdk_frame_ms_derived_from_fps": 18.80819,
+      "gpu_ms_latest": 14.055312,
+      "sort_ms_latest": 0.6011979,
+      "source_splats": 1000000,
+      "drawn_splats": 53029,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234028,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 74764,
+      "route_ms": 72105,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -1.9105905,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.265484,
+      "sdk_frame_ms_derived_from_fps": 21.157087,
+      "gpu_ms_latest": 15.7890625,
+      "sort_ms_latest": 0.5921354,
+      "source_splats": 1000000,
+      "drawn_splats": 42435,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234168,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 75774,
+      "route_ms": 73115,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -2.5701568,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.226315,
+      "sdk_frame_ms_derived_from_fps": 19.521217,
+      "gpu_ms_latest": 16.82755,
+      "sort_ms_latest": 0.9233333,
+      "source_splats": 1000000,
+      "drawn_splats": 95141,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234091,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 76798,
+      "route_ms": 74139,
+      "requested_camera_position": [
+        13.2,
+        1.5,
+        -7.2
+      ],
+      "requested_camera_yaw_radians": -3.18994,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 45.304165,
+      "sdk_frame_ms_derived_from_fps": 22.073027,
+      "gpu_ms_latest": 23.02073,
+      "sort_ms_latest": 1.8918228,
+      "source_splats": 1000000,
+      "drawn_splats": 214290,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234173,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 77829,
+      "route_ms": 75170,
+      "requested_camera_position": [
+        13.19915,
+        1.5,
+        -7.196966
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 37.418617,
+      "sdk_frame_ms_derived_from_fps": 26.724665,
+      "gpu_ms_latest": 27.711353,
+      "sort_ms_latest": 2.9806771,
+      "source_splats": 1000000,
+      "drawn_splats": 340155,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234101,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 78866,
+      "route_ms": 76207,
+      "requested_camera_position": [
+        13.157876,
+        1.5,
+        -7.0495563
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 36.215225,
+      "sdk_frame_ms_derived_from_fps": 27.612696,
+      "gpu_ms_latest": 27.479218,
+      "sort_ms_latest": 2.8640625,
+      "source_splats": 1000000,
+      "drawn_splats": 331511,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234205,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 79895,
+      "route_ms": 77236,
+      "requested_camera_position": [
+        13.0676775,
+        1.5,
+        -6.7274184
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 37.424145,
+      "sdk_frame_ms_derived_from_fps": 26.720718,
+      "gpu_ms_latest": 26.604115,
+      "sort_ms_latest": 2.692604,
+      "source_splats": 1000000,
+      "drawn_splats": 306222,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234109,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 80904,
+      "route_ms": 78245,
+      "requested_camera_position": [
+        12.948297,
+        1.5,
+        -6.3010592
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 39.390656,
+      "sdk_frame_ms_derived_from_fps": 25.386732,
+      "gpu_ms_latest": 25.84599,
+      "sort_ms_latest": 2.4511979,
+      "source_splats": 1000000,
+      "drawn_splats": 273379,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234213,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 81930,
+      "route_ms": 79271,
+      "requested_camera_position": [
+        12.816315,
+        1.5,
+        -5.829697
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.362392,
+      "sdk_frame_ms_derived_from_fps": 24.176552,
+      "gpu_ms_latest": 22.124426,
+      "sort_ms_latest": 2.0664582,
+      "source_splats": 1000000,
+      "drawn_splats": 232747,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234157,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 82967,
+      "route_ms": 80308,
+      "requested_camera_position": [
+        12.684678,
+        1.5,
+        -5.359566
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 43.837147,
+      "sdk_frame_ms_derived_from_fps": 22.811703,
+      "gpu_ms_latest": 21.199375,
+      "sort_ms_latest": 1.8389583,
+      "source_splats": 1000000,
+      "drawn_splats": 199281,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234273,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 83994,
+      "route_ms": 81335,
+      "requested_camera_position": [
+        12.579557,
+        1.5,
+        -4.984134
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.273823,
+      "sdk_frame_ms_derived_from_fps": 21.153357,
+      "gpu_ms_latest": 22.234842,
+      "sort_ms_latest": 1.5548958,
+      "source_splats": 1000000,
+      "drawn_splats": 167194,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234217,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 85018,
+      "route_ms": 82359,
+      "requested_camera_position": [
+        12.512995,
+        1.5,
+        -4.746411
+      ],
+      "requested_camera_yaw_radians": 2.869,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.266987,
+      "sdk_frame_ms_derived_from_fps": 21.156416,
+      "gpu_ms_latest": 20.897343,
+      "sort_ms_latest": 1.4755728,
+      "source_splats": 1000000,
+      "drawn_splats": 149702,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234320,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 86029,
+      "route_ms": 83370,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 2.8195462,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.23708,
+      "sdk_frame_ms_derived_from_fps": 20.309896,
+      "gpu_ms_latest": 20.294947,
+      "sort_ms_latest": 1.4185938,
+      "source_splats": 1000000,
+      "drawn_splats": 153981,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234260,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 87057,
+      "route_ms": 84398,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 2.2940462,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 37.414795,
+      "sdk_frame_ms_derived_from_fps": 26.727394,
+      "gpu_ms_latest": 29.003853,
+      "sort_ms_latest": 3.2345831,
+      "source_splats": 1000000,
+      "drawn_splats": 358591,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234420,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 88088,
+      "route_ms": 85430,
+      "requested_camera_position": [
+        12.5,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.698105,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 32.40768,
+      "sdk_frame_ms_derived_from_fps": 30.856882,
+      "gpu_ms_latest": 31.183176,
+      "sort_ms_latest": 4.0902605,
+      "source_splats": 1000000,
+      "drawn_splats": 481857,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234376,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 89126,
+      "route_ms": 86467,
+      "requested_camera_position": [
+        12.481571,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 30.48947,
+      "sdk_frame_ms_derived_from_fps": 32.79821,
+      "gpu_ms_latest": 32.96807,
+      "sort_ms_latest": 4.415781,
+      "source_splats": 1000000,
+      "drawn_splats": 525742,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234508,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 90156,
+      "route_ms": 87497,
+      "requested_camera_position": [
+        12.311291,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 30.495697,
+      "sdk_frame_ms_derived_from_fps": 32.79151,
+      "gpu_ms_latest": 33.91281,
+      "sort_ms_latest": 4.4071875,
+      "source_splats": 1000000,
+      "drawn_splats": 523057,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234448,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 91168,
+      "route_ms": 88509,
+      "requested_camera_position": [
+        11.996555,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 30.48881,
+      "sdk_frame_ms_derived_from_fps": 32.79892,
+      "gpu_ms_latest": 32.50776,
+      "sort_ms_latest": 4.2790623,
+      "source_splats": 1000000,
+      "drawn_splats": 515501,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234540,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 92179,
+      "route_ms": 89520,
+      "requested_camera_position": [
+        11.56882,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 30.4882,
+      "sdk_frame_ms_derived_from_fps": 32.799576,
+      "gpu_ms_latest": 32.134113,
+      "sort_ms_latest": 4.150781,
+      "source_splats": 1000000,
+      "drawn_splats": 504359,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234464,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 93212,
+      "route_ms": 90553,
+      "requested_camera_position": [
+        11.051865,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 32.397717,
+      "sdk_frame_ms_derived_from_fps": 30.866373,
+      "gpu_ms_latest": 29.932863,
+      "sort_ms_latest": 3.9886458,
+      "source_splats": 1000000,
+      "drawn_splats": 473241,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234532,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 94244,
+      "route_ms": 91585,
+      "requested_camera_position": [
+        10.486983,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 34.30931,
+      "sdk_frame_ms_derived_from_fps": 29.146606,
+      "gpu_ms_latest": 28.55328,
+      "sort_ms_latest": 3.6604166,
+      "source_splats": 1000000,
+      "drawn_splats": 436843,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234468,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 95276,
+      "route_ms": 92617,
+      "requested_camera_position": [
+        9.908057,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 34.300312,
+      "sdk_frame_ms_derived_from_fps": 29.154253,
+      "gpu_ms_latest": 27.314531,
+      "sort_ms_latest": 3.4180207,
+      "source_splats": 1000000,
+      "drawn_splats": 404037,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234587,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 96309,
+      "route_ms": 93650,
+      "requested_camera_position": [
+        9.349433,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 41.349846,
+      "sdk_frame_ms_derived_from_fps": 24.183887,
+      "gpu_ms_latest": 23.463072,
+      "sort_ms_latest": 3.0283332,
+      "source_splats": 1000000,
+      "drawn_splats": 348610,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234547,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 97320,
+      "route_ms": 94661,
+      "requested_camera_position": [
+        8.852228,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 43.324047,
+      "sdk_frame_ms_derived_from_fps": 23.08187,
+      "gpu_ms_latest": 22.46651,
+      "sort_ms_latest": 2.9292707,
+      "source_splats": 1000000,
+      "drawn_splats": 333115,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234699,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 98355,
+      "route_ms": 95696,
+      "requested_camera_position": [
+        8.43571,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 45.279037,
+      "sdk_frame_ms_derived_from_fps": 22.085276,
+      "gpu_ms_latest": 19.161875,
+      "sort_ms_latest": 2.564531,
+      "source_splats": 1000000,
+      "drawn_splats": 289364,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234623,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 99387,
+      "route_ms": 96728,
+      "requested_camera_position": [
+        8.141821,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.264908,
+      "sdk_frame_ms_derived_from_fps": 21.157347,
+      "gpu_ms_latest": 18.413229,
+      "sort_ms_latest": 2.4128644,
+      "source_splats": 1000000,
+      "drawn_splats": 269812,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234711,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 100416,
+      "route_ms": 97757,
+      "requested_camera_position": [
+        8.006246,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.213146,
+      "sdk_frame_ms_derived_from_fps": 20.319775,
+      "gpu_ms_latest": 18.302082,
+      "sort_ms_latest": 2.3510938,
+      "source_splats": 1000000,
+      "drawn_splats": 263097,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234667,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 101449,
+      "route_ms": 98790,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.6583,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.20126,
+      "sdk_frame_ms_derived_from_fps": 19.53077,
+      "gpu_ms_latest": 18.817604,
+      "sort_ms_latest": 2.4584894,
+      "source_splats": 1000000,
+      "drawn_splats": 262879,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234735,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 102458,
+      "route_ms": 99799,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 1.9013909,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.260834,
+      "sdk_frame_ms_derived_from_fps": 21.15917,
+      "gpu_ms_latest": 17.834686,
+      "sort_ms_latest": 2.171354,
+      "source_splats": 1000000,
+      "drawn_splats": 251266,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234747,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 103473,
+      "route_ms": 100814,
+      "requested_camera_position": [
+        8,
+        1.5,
+        -4.7
+      ],
+      "requested_camera_yaw_radians": 2.0796802,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.16399,
+      "sdk_frame_ms_derived_from_fps": 18.809725,
+      "gpu_ms_latest": 17.515572,
+      "sort_ms_latest": 2.140625,
+      "source_splats": 1000000,
+      "drawn_splats": 233260,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234531,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 104486,
+      "route_ms": 101827,
+      "requested_camera_position": [
+        7.9427924,
+        1.5,
+        -4.667582
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.16714,
+      "sdk_frame_ms_derived_from_fps": 18.808609,
+      "gpu_ms_latest": 17.34901,
+      "sort_ms_latest": 2.063073,
+      "source_splats": 1000000,
+      "drawn_splats": 229282,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234479,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 105502,
+      "route_ms": 102843,
+      "requested_camera_position": [
+        7.734023,
+        1.5,
+        -4.5492797
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.130676,
+      "sdk_frame_ms_derived_from_fps": 18.138721,
+      "gpu_ms_latest": 16.833855,
+      "sort_ms_latest": 2.001823,
+      "source_splats": 1000000,
+      "drawn_splats": 220767,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234595,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 106529,
+      "route_ms": 103870,
+      "requested_camera_position": [
+        7.407503,
+        1.5,
+        -4.3642516
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.171844,
+      "sdk_frame_ms_derived_from_fps": 18.806946,
+      "gpu_ms_latest": 16.597187,
+      "sort_ms_latest": 1.8267708,
+      "source_splats": 1000000,
+      "drawn_splats": 207338,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234499,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 107563,
+      "route_ms": 104904,
+      "requested_camera_position": [
+        6.987014,
+        1.5,
+        -4.1259747
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.262177,
+      "sdk_frame_ms_derived_from_fps": 21.15857,
+      "gpu_ms_latest": 16.646875,
+      "sort_ms_latest": 1.7040625,
+      "source_splats": 1000000,
+      "drawn_splats": 191580,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234620,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 108574,
+      "route_ms": 105915,
+      "requested_camera_position": [
+        6.545444,
+        1.5,
+        -3.8757515
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.16031,
+      "sdk_frame_ms_derived_from_fps": 18.811028,
+      "gpu_ms_latest": 16.194738,
+      "sort_ms_latest": 1.601302,
+      "source_splats": 1000000,
+      "drawn_splats": 177846,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234555,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 109609,
+      "route_ms": 106950,
+      "requested_camera_position": [
+        6.078078,
+        1.5,
+        -3.610911
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.188328,
+      "sdk_frame_ms_derived_from_fps": 19.535704,
+      "gpu_ms_latest": 15.854479,
+      "sort_ms_latest": 1.4396875,
+      "source_splats": 1000000,
+      "drawn_splats": 158207,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234727,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 110638,
+      "route_ms": 107979,
+      "requested_camera_position": [
+        5.661274,
+        1.5,
+        -3.3747218
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.101818,
+      "sdk_frame_ms_derived_from_fps": 17.512577,
+      "gpu_ms_latest": 15.503541,
+      "sort_ms_latest": 1.3202083,
+      "source_splats": 1000000,
+      "drawn_splats": 141520,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234607,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 111670,
+      "route_ms": 109011,
+      "requested_camera_position": [
+        5.3125763,
+        1.5,
+        -3.1771264
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.086624,
+      "sdk_frame_ms_derived_from_fps": 17.517239,
+      "gpu_ms_latest": 15.388698,
+      "sort_ms_latest": 1.2133332,
+      "source_splats": 1000000,
+      "drawn_splats": 128122,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234735,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 112692,
+      "route_ms": 110033,
+      "requested_camera_position": [
+        5.079205,
+        1.5,
+        -3.0448828
+      ],
+      "requested_camera_yaw_radians": 2.086,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.128494,
+      "sdk_frame_ms_derived_from_fps": 18.13944,
+      "gpu_ms_latest": 14.785156,
+      "sort_ms_latest": 1.0275,
+      "source_splats": 1000000,
+      "drawn_splats": 117297,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234695,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 113703,
+      "route_ms": 111044,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 2.0858562,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 49.221577,
+      "sdk_frame_ms_derived_from_fps": 20.316294,
+      "gpu_ms_latest": 14.702656,
+      "sort_ms_latest": 1.0944271,
+      "source_splats": 1000000,
+      "drawn_splats": 112483,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234811,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 114733,
+      "route_ms": 112074,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.9377923,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.10181,
+      "sdk_frame_ms_derived_from_fps": 17.512579,
+      "gpu_ms_latest": 14.799427,
+      "sort_ms_latest": 1.0903646,
+      "source_splats": 1000000,
+      "drawn_splats": 115217,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234695,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 115764,
+      "route_ms": 113105,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.6827588,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.177612,
+      "sdk_frame_ms_derived_from_fps": 18.804907,
+      "gpu_ms_latest": 15.26026,
+      "sort_ms_latest": 1.19875,
+      "source_splats": 1000000,
+      "drawn_splats": 130514,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234055,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 116797,
+      "route_ms": 114138,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 59.08709,
+      "sdk_frame_ms_derived_from_fps": 16.924171,
+      "gpu_ms_latest": 15.674427,
+      "sort_ms_latest": 1.231302,
+      "source_splats": 1000000,
+      "drawn_splats": 136001,
+      "loaded_sh_degree": 0,
+      "pss_kb": 233983,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 273
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 117824,
+      "route_ms": 115165,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 53.17424,
+      "sdk_frame_ms_derived_from_fps": 18.806099,
+      "gpu_ms_latest": 15.38625,
+      "sort_ms_latest": 1.2353125,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234103,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 118835,
+      "route_ms": 116176,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 57.098034,
+      "sdk_frame_ms_derived_from_fps": 17.513739,
+      "gpu_ms_latest": 15.400469,
+      "sort_ms_latest": 1.2445313,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234039,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 119845,
+      "route_ms": 117186,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.57,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 51.199947,
+      "sdk_frame_ms_derived_from_fps": 19.531271,
+      "gpu_ms_latest": 15.430989,
+      "sort_ms_latest": 1.2344271,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234128,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 120875,
+      "route_ms": 118216,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 1.5345683,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.141315,
+      "sdk_frame_ms_derived_from_fps": 18.135221,
+      "gpu_ms_latest": 15.41802,
+      "sort_ms_latest": 1.2405729,
+      "source_splats": 1000000,
+      "drawn_splats": 136288,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234147,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 121906,
+      "route_ms": 119247,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": 0.597878,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 55.14027,
+      "sdk_frame_ms_derived_from_fps": 18.135567,
+      "gpu_ms_latest": 15.067708,
+      "sort_ms_latest": 1.2298958,
+      "source_splats": 1000000,
+      "drawn_splats": 131736,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234271,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    },
+    {
+      "phase": "running",
+      "since_load_ms": 122660,
+      "route_ms": 120001,
+      "requested_camera_position": [
+        5,
+        1.5,
+        -3
+      ],
+      "requested_camera_yaw_radians": -0.35452777,
+      "requested_camera_pitch_radians": 0,
+      "sdk_fps": 47.270565,
+      "sdk_frame_ms_derived_from_fps": 21.154814,
+      "gpu_ms_latest": 16.737707,
+      "sort_ms_latest": 1.774427,
+      "source_splats": 1000000,
+      "drawn_splats": 197596,
+      "loaded_sh_degree": 0,
+      "pss_kb": 234235,
+      "thermal_status": 0,
+      "battery_temperature_tenths_c": 284
+    }
+  ]
+}

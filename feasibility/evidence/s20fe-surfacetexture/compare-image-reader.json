@@ -1,0 +1,41 @@
+{
+  "device": "SM-G781W",
+  "case": "residence-room-route-v1",
+  "native": {
+    "route_samples": 118,
+    "unavailable_fps_samples": 0,
+    "sdk_fps_snapshot_mean": 48.823591635593196,
+    "gpu_ms_latest_sample_mean": 20.1679876440678,
+    "route_pss_mib_mean": 162.00592558262713,
+    "observed_peak_pss_mib": 254.0595703125,
+    "load_to_first_gpu_frame_ms": 610,
+    "start_battery_temperature_c": 27.1,
+    "end_battery_temperature_c": 27.9,
+    "max_thermal_status": 0
+  },
+  "flutter": {
+    "route_samples": 115,
+    "unavailable_fps_samples": 0,
+    "sdk_fps_snapshot_mean": 25.02628520000001,
+    "gpu_ms_latest_sample_mean": 28.60431412173913,
+    "route_pss_mib_mean": 239.44920176630436,
+    "observed_peak_pss_mib": 351.384765625,
+    "load_to_first_gpu_frame_ms": 606,
+    "start_battery_temperature_c": 27.1,
+    "end_battery_temperature_c": 27.2,
+    "max_thermal_status": 0
+  },
+  "flutter_minus_native": {
+    "route_samples": -3,
+    "unavailable_fps_samples": 0,
+    "sdk_fps_snapshot_mean": -23.797306435593185,
+    "gpu_ms_latest_sample_mean": 8.43632647767133,
+    "route_pss_mib_mean": 77.44327618367723,
+    "observed_peak_pss_mib": 97.3251953125,
+    "load_to_first_gpu_frame_ms": -4,
+    "start_battery_temperature_c": 0,
+    "end_battery_temperature_c": -0.6999999999999993,
+    "max_thermal_status": 0
+  },
+  "interpretation": "Preliminary matched-host comparison. SDK FPS is not verified whole-screen presentation; GPU values are sampled latest queries; memory peaks are observed 1 Hz PSS, not exact high-water. Review starting temperatures and repeat/alternate order before attributing differences to embedding."
+}

@@ -1,0 +1,7 @@
+"metric","value"
+"trace_span_seconds",20.012221
+
+"name","severity","value"
+
+"pid","tid","name","n","total_ms","mean_ms"
+15969,15969,"at_flutter_host",80,573.150000,7.164000

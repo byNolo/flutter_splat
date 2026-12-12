@@ -1,0 +1,46 @@
+"thread","slice","count","total_ms","mean_ms","max_ms"
+"GPU completion","waitForever",811,19363.720000,23.876000,30.552000
+"SplatKitRender","queueBuffer",1514,14296.400000,9.443000,25.179000
+"SplatKitRender","animation",787,12549.990000,15.947000,27.702000
+"SplatKitRender","SplatKit frame",787,12386.340000,15.739000,27.535000
+"SplatKitRender","SplatKit submit and present",757,7425.630000,9.809000,25.275000
+"SplatKitRender","QueuePresentKHR",757,7286.630000,9.626000,25.210000
+"SplatKitRender","waitForever",757,6649.680000,8.784000,24.900000
+"at_flutter_host","waitForever",80,573.150000,7.164000,45.626000
+"SplatKitRender","SplatKit wait for frame slot",757,373.120000,0.493000,16.398000
+"at_flutter_host","animation",1151,310.740000,0.270000,1.343000
+"SplatKitRender","SplatKit encode compute",757,290.720000,0.384000,1.253000
+"SplatKitRender","onFrameAvailable - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#2(f:0,a:1)",672,284.240000,0.423000,1.824000
+"at_flutter_host","Choreographer#scheduleVsyncLocked",1151,166.640000,0.145000,1.045000
+"SplatKitRender","AcquireNextImageKHR",757,163.360000,0.216000,1.366000
+"SplatKitRender","dequeueBuffer",1514,152.640000,0.101000,1.269000
+"SplatKitRender","Choreographer#scheduleVsyncLocked",788,106.330000,0.135000,1.048000
+"RenderThread","Drawing  0.00  0.00 1080.00 2400.00",20,99.440000,4.972000,9.002000
+"binder:15969_3","releaseBufferCallback - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#2(f:0,a:2)",312,98.910000,0.317000,2.488000
+"SplatKitRender","QueueSubmit",757,85.920000,0.114000,0.735000
+"RenderThread","flush commands",20,54.430000,2.722000,5.339000
+"binder:15969_4","releaseBufferCallback - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#2(f:0,a:2)",217,52.070000,0.240000,3.005000
+"binder:15969_3","releaseBuffer",358,50.590000,0.141000,2.276000
+"binder:15969_2","releaseBufferCallback - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#2(f:0,a:2)",142,47.560000,0.335000,3.687000
+"SplatKitRender","applyGrallocMetadataLocked",757,38.420000,0.051000,0.268000
+"SplatKitRender","acquireBuffer",757,36.820000,0.049000,0.615000
+"SplatKitRender","onFrameAvailable - SurfaceView[dev.bynolo.splat_flutter_host/dev.bynolo.splat_flutter_host.MainActivity]@0#2(f:0,a:2)",85,36.650000,0.431000,1.065000
+"RenderThread","queueBuffer",40,35.340000,0.883000,1.913000
+"at_flutter_host","traversal",20,34.870000,1.743000,5.944000
+"GPU completion","waiting for GPU completion 128",1,30.600000,30.597000,30.597000
+"GPU completion","waiting for GPU completion 28",1,30.400000,30.399000,30.399000
+"GPU completion","waiting for GPU completion 110",1,30.240000,30.237000,30.237000
+"GPU completion","waiting for GPU completion 35",1,30.060000,30.063000,30.063000
+"GPU completion","waiting for GPU completion 242",1,29.610000,29.611000,29.611000
+"GPU completion","waiting for GPU completion 100",1,29.600000,29.604000,29.604000
+"GPU completion","waiting for GPU completion 546",1,29.590000,29.589000,29.589000
+"GPU completion","waiting for GPU completion 116",1,29.460000,29.457000,29.457000
+"GPU completion","waiting for GPU completion 31",1,29.190000,29.187000,29.187000
+"GPU completion","waiting for GPU completion 260",1,28.980000,28.976000,28.976000
+"GPU completion","waiting for GPU completion 27",1,28.880000,28.880000,28.880000
+"GPU completion","waiting for GPU completion 259",1,28.860000,28.862000,28.862000
+"GPU completion","waiting for GPU completion 47",1,28.850000,28.847000,28.847000
+"GPU completion","waiting for GPU completion 37",1,28.820000,28.816000,28.816000
+"GPU completion","waiting for GPU completion 245",1,28.780000,28.783000,28.783000
+"GPU completion","waiting for GPU completion 38",1,28.750000,28.752000,28.752000
+"GPU completion","waiting for GPU completion 43",1,28.700000,28.705000,28.705000

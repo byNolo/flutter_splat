@@ -1,0 +1,2 @@
+--------- beginning of main
+12-11 13:27:42.581 28396 28396 I SPLAT_BENCH: native-release complete 15f5cd45a2334e4f9d2a14fc4a728006 /storage/emulated/0/Android/data/dev.bynolo.splat_native/files/results/result.json

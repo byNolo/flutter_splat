@@ -1,0 +1,6 @@
+--------- beginning of main
+12-11 13:28:47.659 31772 31794 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-11 13:28:47.665 31772 31794 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-11 13:28:48.257 31772 31772 I SPLAT_TEXTURE: attached generation=1 size=960x640 loads=0
+12-11 13:28:48.257 31772 31772 I SPLAT_TEXTURE: created id=0 size=960x640 crop_rotation=false
+12-11 13:33:51.055 31772 31772 I SPLAT_BENCH: flutter-release-texture-overlay complete f10e2fdc129140398c5558cbd9292e92 /storage/emulated/0/Android/data/dev.bynolo.splat_flutter_host/files/results/result.json

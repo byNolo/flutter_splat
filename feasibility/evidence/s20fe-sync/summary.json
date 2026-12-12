@@ -1,0 +1,126 @@
+{
+  "texture": {
+    "diagnostic_only": true,
+    "trace_seconds": 20.063906,
+    "main_thread_waitForever": {
+      "thread": "at_flutter_host",
+      "slice": "waitForever",
+      "count": "436",
+      "total_ms": "14567.810000",
+      "mean_ms": "33.412000",
+      "max_ms": "40.019000"
+    },
+    "main_wait_scheduling": [
+      {
+        "state": "S",
+        "overlapping_intervals": "436",
+        "overlap_ms": "14482.666000"
+      },
+      {
+        "state": "Running",
+        "overlapping_intervals": "873",
+        "overlap_ms": "43.735000"
+      },
+      {
+        "state": "R",
+        "overlapping_intervals": "437",
+        "overlap_ms": "41.405000"
+      }
+    ],
+    "native_presentation": {
+      "thread": "SplatKitRender",
+      "slice": "QueuePresentKHR",
+      "count": "437",
+      "total_ms": "8514.280000",
+      "mean_ms": "19.483000",
+      "max_ms": "85.250000"
+    },
+    "native_frame_slot_including_acquisition": {
+      "thread": "SplatKitRender",
+      "slice": "SplatKit wait for frame slot",
+      "count": "437",
+      "total_ms": "361.180000",
+      "mean_ms": "0.826000",
+      "max_ms": "29.371000"
+    },
+    "native_acquisition": {
+      "thread": "SplatKitRender",
+      "slice": "AcquireNextImageKHR",
+      "count": "437",
+      "total_ms": "96.280000",
+      "mean_ms": "0.220000",
+      "max_ms": "1.461000"
+    },
+    "actual_viewport": [
+      960,
+      640
+    ],
+    "first_to_last_running_temperature_c": [
+      23.4,
+      23.9
+    ],
+    "max_thermal": 0.0
+  },
+  "platform": {
+    "diagnostic_only": true,
+    "trace_seconds": 20.012221,
+    "main_thread_waitForever": {
+      "thread": "at_flutter_host",
+      "slice": "waitForever",
+      "count": "80",
+      "total_ms": "573.150000",
+      "mean_ms": "7.164000",
+      "max_ms": "45.626000"
+    },
+    "main_wait_scheduling": [
+      {
+        "state": "S",
+        "overlapping_intervals": "30",
+        "overlap_ms": "568.059000"
+      },
+      {
+        "state": "Running",
+        "overlapping_intervals": "111",
+        "overlap_ms": "2.543000"
+      },
+      {
+        "state": "R",
+        "overlapping_intervals": "31",
+        "overlap_ms": "2.543000"
+      }
+    ],
+    "native_presentation": {
+      "thread": "SplatKitRender",
+      "slice": "QueuePresentKHR",
+      "count": "757",
+      "total_ms": "7286.630000",
+      "mean_ms": "9.626000",
+      "max_ms": "25.210000"
+    },
+    "native_frame_slot_including_acquisition": {
+      "thread": "SplatKitRender",
+      "slice": "SplatKit wait for frame slot",
+      "count": "757",
+      "total_ms": "373.120000",
+      "mean_ms": "0.493000",
+      "max_ms": "16.398000"
+    },
+    "native_acquisition": {
+      "thread": "SplatKitRender",
+      "slice": "AcquireNextImageKHR",
+      "count": "757",
+      "total_ms": "163.360000",
+      "mean_ms": "0.216000",
+      "max_ms": "1.366000"
+    },
+    "actual_viewport": [
+      960,
+      639
+    ],
+    "first_to_last_running_temperature_c": [
+      23.9,
+      24
+    ],
+    "max_thermal": 0.0
+  }
+}

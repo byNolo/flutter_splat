@@ -99,6 +99,38 @@ pending at that functional stage. The subsequent
 retains sustained route data with overlays and recording off. Omitting `-Case`
 preserves the original Apartment turn below.
 
+The [S20 FE exploratory pair](evidence/s20fe-residence-five-minute/README.md)
+reuses Residence and the same timed settings on Android 13 / Adreno 650. It shows
+a substantial native/Flutter texture throughput gap, with Flutter reporting an
+OpenGLES fallback. This older device remains a reference, not a required 30 fps
+release gate; the cause of the gap is unqualified.
+
+The bounded [backend investigation](evidence/s20fe-backend/README.md) found that
+Flutter deliberately avoids Impeller Vulkan on Adreno 650. A same-APK Skia
+OpenGLES control did not remove the texture slowdown. An existing platform-view
+control was faster with the same fallback, but rendered one pixel shorter than
+requested; it is retained as a qualified observation, not a matched baseline.
+
+The subsequent [synchronization traces](evidence/s20fe-sync/README.md) show
+substantial main-thread fence waiting and increased presentation wall-time in
+the ImageReader texture path. Reference-source review points to image acquisition
+as a plausible blocking point; exact Samsung-driver attribution remains open.
+No Flutter, driver or renderer synchronization changes were made.
+
+The final [SurfaceTexture experiment](evidence/s20fe-surfacetexture/README.md)
+adds a manually selected alternative via supported Flutter APIs:
+
+```powershell
+./feasibility/scripts/run-android.ps1 -Mode Flutter -Case Residence -Texture -TextureBackend SurfaceTexture -Overlay -DurationSeconds 120
+```
+
+ImageReader remains the existing texture default. The original platform-view
+control remains available by omitting `-Texture`. No automatic selection was
+introduced. New SurfaceView controls use fixed-size render buffers and report
+widget bounds separately; the runner now rejects mismatched buffer dimensions.
+Use `-LayoutChecks` with the explicit backend for the existing functional screen.
+The S20 FE investigation is complete for now; iOS is the next priority.
+
 `android_common/src/main/assets/case.json` is compiled into both apps:
 
 - 960 × 640 **physical** pixels, render scale 1, 65° vertical field of view.
