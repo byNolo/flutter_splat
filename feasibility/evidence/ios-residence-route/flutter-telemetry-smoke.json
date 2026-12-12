@@ -1,0 +1,432 @@
+{
+  "build" : "1",
+  "bundle_id" : "dev.bynolo.feasibility.residenceIos",
+  "case" : {
+    "duration_seconds" : 600,
+    "fps_cap" : 60,
+    "id" : "residence-room-route-v1",
+    "initial_yaw_radians" : 1.5700000000000001,
+    "pitch_radians" : 0,
+    "position" : [
+      5,
+      1.5,
+      -3
+    ],
+    "render_scale" : 1,
+    "route" : {
+      "interpolation" : "smoothstep position and pitch, shortest-arc yaw",
+      "period_seconds" : 116,
+      "waypoints" : [
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 0,
+          "yaw_radians" : 1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 2,
+          "yaw_radians" : 1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 5,
+          "yaw_radians" : -1.0549999999999999
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            8,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 15,
+          "yaw_radians" : -1.0549999999999999
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            8,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 18,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 30,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 33,
+          "yaw_radians" : -2.4980000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "seconds" : 39,
+          "yaw_radians" : -2.4980000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "seconds" : 42,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "seconds" : 44,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.4,
+            1.5,
+            -3.5
+          ],
+          "seconds" : 48,
+          "yaw_radians" : 0.64400000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 54,
+          "yaw_radians" : 0.64400000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 58,
+          "yaw_radians" : -0.27300000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.199999999999999,
+            1.5,
+            -7.2000000000000002
+          ],
+          "seconds" : 66,
+          "yaw_radians" : -0.27300000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.199999999999999,
+            1.5,
+            -7.2000000000000002
+          ],
+          "seconds" : 69,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.199999999999999,
+            1.5,
+            -7.2000000000000002
+          ],
+          "seconds" : 71,
+          "yaw_radians" : -1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            13.199999999999999,
+            1.5,
+            -7.2000000000000002
+          ],
+          "seconds" : 75,
+          "yaw_radians" : 2.8690000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 83,
+          "yaw_radians" : 2.8690000000000002
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            12.5,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 86,
+          "yaw_radians" : 1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            8,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 98,
+          "yaw_radians" : 1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            8,
+            1.5,
+            -4.7000000000000002
+          ],
+          "seconds" : 101,
+          "yaw_radians" : 2.0859999999999999
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 111,
+          "yaw_radians" : 2.0859999999999999
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 114,
+          "yaw_radians" : 1.5700000000000001
+        },
+        {
+          "pitch_radians" : 0,
+          "position" : [
+            5,
+            1.5,
+            -3
+          ],
+          "seconds" : 116,
+          "yaw_radians" : 1.5700000000000001
+        }
+      ]
+    },
+    "scene_file" : "residence-1m.spz",
+    "scene_sha256" : "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+    "sh_degree" : 0,
+    "splat_budget" : 0,
+    "vertical_fov_degrees" : 65,
+    "viewport_height_px" : 640,
+    "viewport_width_px" : 960,
+    "warmup_seconds" : 2
+  },
+  "checkpoints" : [
+    {
+      "pitch" : 0,
+      "seconds" : 0.0022845417261123657,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : 1.5700000524520874,
+      "z" : -3
+    },
+    {
+      "pitch" : 0,
+      "seconds" : 1.0022460001055151,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : 1.5700000524520874,
+      "z" : -3
+    },
+    {
+      "pitch" : 0,
+      "seconds" : 2.002243583323434,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : 1.569995641708374,
+      "z" : -3
+    },
+    {
+      "pitch" : 0,
+      "seconds" : 3.0022898751776665,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : 0.88677144050598145,
+      "z" : -3
+    },
+    {
+      "pitch" : 0,
+      "seconds" : 4.0022661667317152,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : -0.37708675861358643,
+      "z" : -3
+    },
+    {
+      "pitch" : 0,
+      "seconds" : 5,
+      "x" : 5,
+      "y" : 1.5,
+      "yaw" : -1.0549999475479126,
+      "z" : -3
+    }
+  ],
+  "duration_seconds" : 5,
+  "gpu" : "Apple iOS simulator GPU, Metal",
+  "hardware_identifier" : "simulator\/iPhone18,1",
+  "host" : "flutter",
+  "ios" : "26.5",
+  "load_request_to_first_gpu_frame_seconds" : 0.2969151665456593,
+  "load_request_to_uploaded_seconds" : 0.21026770817115903,
+  "loaded_splats" : 1000000,
+  "manual_input_count" : 0,
+  "model" : "iPhone",
+  "output" : "CAMetalLayer \/ UiKitView when Flutter",
+  "route" : "residence-room-route-v1",
+  "samples" : [
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 239026176,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 3.7936248779296875,
+      "sdk_present_timing" : true,
+      "seconds" : 0.0022845417261123657,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    },
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 174571520,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 0.11262506991624832,
+      "sdk_present_timing" : true,
+      "seconds" : 1.0022460001055151,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    },
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 166346752,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 0.15404167771339417,
+      "sdk_present_timing" : true,
+      "seconds" : 2.002243583323434,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    },
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 166461440,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 0.14683347940444946,
+      "sdk_present_timing" : true,
+      "seconds" : 3.0022898751776665,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    },
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 159563776,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 0.17712497711181641,
+      "sdk_present_timing" : true,
+      "seconds" : 4.0022661667317152,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    },
+    {
+      "battery_level" : -1,
+      "battery_state" : 0,
+      "height_px" : 1500,
+      "loaded_splats" : 1000000,
+      "low_power_mode" : false,
+      "resident_memory_bytes" : 138067968,
+      "sdk_fps" : 0,
+      "sdk_latest_gpu_ms" : 0.45054149627685547,
+      "sdk_present_timing" : true,
+      "seconds" : 5,
+      "sh_degree" : 0,
+      "thermal_state" : 0,
+      "width_px" : 1206
+    }
+  ],
+  "scene_credit" : "Residence | A Place That Never Existed by Mike Gezin \/ Gezin Studio, https:\/\/superspl.at\/scene\/79758e9e, CC BY 4.0 https:\/\/creativecommons.org\/licenses\/by\/4.0\/. Reduced to one million splats, SH 0, rotated coordinates and converted to SPZ v3.",
+  "scene_load_count" : 1,
+  "scene_sha256" : "69b7ad4b8ba57ff3e3ee59593531958ac2bcf924235dc398d19cdff9e6f49a60",
+  "sdk" : "0.1.0-beta.4",
+  "sh_degree" : 0,
+  "status" : "completed",
+  "version" : "1.0.0"
+}

@@ -1,0 +1,163 @@
+{
+  "background_resume": {
+    "before": {
+      "active": false,
+      "embedded": false,
+      "height_px": 1500,
+      "loads": 1,
+      "manual_inputs": 0,
+      "pitch": 0,
+      "ready": true,
+      "resident_memory_bytes": 154304512,
+      "running": true,
+      "scroll": 0,
+      "session": -5294966109331684456,
+      "text": "First Metal frame: 1000000 splats, SH 0",
+      "visible": true,
+      "width_px": 1206,
+      "x": 5,
+      "y": 1.5,
+      "yaw": 1.5700000524520874,
+      "z": -3
+    },
+    "after": {
+      "active": false,
+      "embedded": false,
+      "height_px": 1500,
+      "loads": 1,
+      "manual_inputs": 0,
+      "pitch": 0,
+      "ready": true,
+      "resident_memory_bytes": 203964416,
+      "running": true,
+      "scroll": 0,
+      "session": -5294966109331684456,
+      "text": "First Metal frame: 1000000 splats, SH 0",
+      "visible": true,
+      "width_px": 1206,
+      "x": 5,
+      "y": 1.5,
+      "yaw": 1.5700000524520874,
+      "z": -3
+    },
+    "same_pose_session_and_load": true
+  },
+  "rotation": {
+    "portrait_before": {
+      "active": false,
+      "embedded": false,
+      "height_px": 1500,
+      "loads": 1,
+      "manual_inputs": 0,
+      "pitch": 0,
+      "ready": true,
+      "resident_memory_bytes": 203964416,
+      "running": true,
+      "scroll": 0,
+      "session": -5294966109331684456,
+      "text": "First Metal frame: 1000000 splats, SH 0",
+      "visible": true,
+      "width_px": 1206,
+      "x": 5,
+      "y": 1.5,
+      "yaw": 1.5700000524520874,
+      "z": -3
+    },
+    "landscape": {
+      "active": false,
+      "embedded": false,
+      "height_px": 1500,
+      "loads": 1,
+      "manual_inputs": 0,
+      "pitch": 0,
+      "ready": true,
+      "resident_memory_bytes": 225607680,
+      "running": true,
+      "scroll": 0,
+      "session": -5294966109331684456,
+      "text": "First Metal frame: 1000000 splats, SH 0",
+      "visible": true,
+      "width_px": 2622,
+      "x": 5,
+      "y": 1.5,
+      "yaw": 1.5700000524520874,
+      "z": -3
+    },
+    "portrait_after": {
+      "active": false,
+      "embedded": false,
+      "height_px": 1500,
+      "loads": 1,
+      "manual_inputs": 0,
+      "pitch": 0,
+      "ready": true,
+      "resident_memory_bytes": 212566016,
+      "running": true,
+      "scroll": 0,
+      "session": -5294966109331684456,
+      "text": "First Metal frame: 1000000 splats, SH 0",
+      "visible": true,
+      "width_px": 1206,
+      "x": 5,
+      "y": 1.5,
+      "yaw": 1.5700000524520874,
+      "z": -3
+    }
+  },
+  "settled_removal_resident_bytes": [
+    221298688,
+    208945152,
+    149929984,
+    165085184
+  ],
+  "settle_seconds": 5,
+  "measurement": "mach_task_basic_info.resident_size",
+  "limitations": "Simulator process resident memory, affected by host paging and concurrent simulator workload. No monotonic removed-state accumulation observed. These snapshots do not establish exact allocation release or physical-device memory.",
+  "doorway_review": {
+    "video_sha256": "c4216c9180776fa6d24d54a491f899a0594c5fad90ab0b08ce88049fa2406fa6",
+    "video_duration_seconds": 129.7416666667,
+    "review_windows_video_seconds": [
+      [
+        8,
+        20
+      ],
+      [
+        37,
+        44
+      ],
+      [
+        53,
+        60
+      ],
+      [
+        63,
+        72
+      ],
+      [
+        80,
+        89
+      ],
+      [
+        89,
+        103
+      ],
+      [
+        102,
+        116
+      ],
+      [
+        118,
+        124
+      ]
+    ],
+    "approximate_route_clock_offset_seconds": 5
+  },
+  "signing": {
+    "team": "KD2S59AH88",
+    "bundle_id": "dev.bynolo.feasibility.residenceIos",
+    "type": "Apple Development",
+    "profile_application_identifier": "KD2S59AH88.*",
+    "profile_expires_utc": "2027-12-12 06:20:34",
+    "uploaded": false
+  }
+}
